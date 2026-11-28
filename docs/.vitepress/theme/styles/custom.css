@@ -1,0 +1,296 @@
+:root {
+  --xl-bg: #FFFFFF;
+  --xl-surface: #F5F7FA;
+  --xl-surface-hover: #EEF2F7;
+  --xl-primary: #3346A8;
+  --xl-primary-dark: #25358A;
+  --xl-primary-soft: rgba(51, 70, 168, 0.08);
+  --xl-text: #182638;
+  --xl-secondary: #64748B;
+  --xl-border: #E2E8F0;
+  --xl-accent: #087F8C;
+  --xl-accent-soft: rgba(8, 127, 140, 0.09);
+  --xl-warning: #D97706;
+  --xl-warning-soft: rgba(217, 119, 6, 0.10);
+  --xl-danger: #DC2626;
+  --xl-danger-soft: rgba(220, 38, 38, 0.09);
+  --xl-success: #059669;
+  --xl-success-soft: rgba(5, 150, 105, 0.10);
+
+  /* Dark Network Observatory tokens */
+  --xl-obs-bg: #0B1324;
+  --xl-obs-surface: #111C33;
+  --xl-obs-border: #1E293B;
+  --xl-obs-text: #E2E8F0;
+  --xl-obs-muted: #94A3B8;
+
+  /* VitePress token overrides */
+  --vp-c-bg: #FFFFFF;
+  --vp-c-bg-alt: #F5F7FA;
+  --vp-c-bg-soft: #F5F7FA;
+  --vp-c-bg-elv: #FFFFFF;
+  --vp-c-text-1: #182638;
+  --vp-c-text-2: #475569;
+  --vp-c-text-3: #64748B;
+  --vp-c-border: #E2E8F0;
+  --vp-c-divider: #E2E8F0;
+  --vp-c-brand-1: #3346A8;
+  --vp-c-brand-2: #25358A;
+  --vp-c-brand-3: #087F8C;
+  --vp-c-brand-soft: rgba(51, 70, 168, 0.08);
+  --vp-font-family-base: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --vp-font-family-mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --vp-layout-max-width: 1480px;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--xl-bg);
+  color: var(--xl-text);
+  font-family: var(--vp-font-family-base);
+  -webkit-font-smoothing: antialiased;
+}
+
+.vp-doc {
+  font-size: 16.5px;
+  line-height: 1.78;
+  color: var(--xl-text);
+}
+
+.vp-doc h1 {
+  font-size: 2rem;
+  line-height: 1.28;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--xl-text);
+  margin-bottom: 1rem;
+}
+
+.vp-doc h2 {
+  font-size: 1.42rem;
+  font-weight: 700;
+  border-top: 1px solid var(--xl-border);
+  padding-top: 1.4rem;
+  margin-top: 2.2rem;
+  color: var(--xl-text);
+}
+
+.vp-doc h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--xl-text);
+}
+
+.vp-doc table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  margin: 1.2rem 0;
+}
+
+.vp-doc th {
+  background: var(--xl-surface);
+  color: var(--xl-text);
+  font-weight: 600;
+  text-align: left;
+}
+
+.vp-doc th,
+.vp-doc td {
+  border: 1px solid var(--xl-border);
+  padding: 9px 12px;
+}
+
+.mono {
+  font-family: var(--vp-font-family-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Fit all 10 primary nav items cleanly on desktop (including 960px-1280px) */
+.VPNavBar .container {
+  max-width: 1480px;
+}
+
+.VPNavBarTitle .logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--xl-border);
+}
+
+@media (min-width: 768px) {
+  .VPNavBarMenu {
+    gap: 0px;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1280px) {
+  .VPNavBar .title {
+    flex-shrink: 0;
+  }
+  .VPNavBarTitle .title {
+    font-size: 14px;
+  }
+  .VPNavBar .content-body {
+    gap: 4px;
+  }
+}
+
+/* Status badges */
+.xl-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.xl-badge--measured { background: var(--xl-success-soft); color: #047857; border-color: rgba(5,150,105,0.22); }
+.xl-badge--observed { background: var(--xl-accent-soft); color: #0E7490; border-color: rgba(8,127,140,0.24); }
+.xl-badge--vendor { background: var(--xl-primary-soft); color: var(--xl-primary); border-color: rgba(51,70,168,0.2); }
+.xl-badge--historical { background: #F1F5F9; color: #475569; border-color: #CBD5E1; }
+.xl-badge--conflict,
+.xl-badge--caution,
+.xl-badge--review { background: var(--xl-warning-soft); color: #B45309; border-color: rgba(217,119,6,0.28); }
+.xl-badge--unknown { background: var(--xl-danger-soft); color: #B91C1C; border-color: rgba(220,38,38,0.25); }
+
+/* Reusable light structural cards */
+.xl-card {
+  background: var(--xl-bg);
+  border: 1px solid var(--xl-border);
+  border-radius: 10px;
+  padding: 18px 20px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.xl-card:hover {
+  border-color: #CBD5E1;
+  box-shadow: 0 4px 14px rgba(24, 38, 56, 0.04);
+}
+
+.xl-surface {
+  background: var(--xl-surface);
+  border: 1px solid var(--xl-border);
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+/* Dark Network Observatory container */
+.xl-observatory {
+  background: var(--xl-obs-bg);
+  color: var(--xl-obs-text);
+  border: 1px solid var(--xl-obs-border);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 1.4rem 0;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.xl-observatory h3,
+.xl-observatory h4 {
+  color: #F8FAFC;
+  margin-top: 0;
+}
+
+.xl-obs-card {
+  background: var(--xl-obs-surface);
+  border: 1px solid var(--xl-obs-border);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.xl-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.xl-dot--ok { background: #10B981; box-shadow: 0 0 8px rgba(16,185,129,0.5); }
+.xl-dot--warn { background: #F59E0B; box-shadow: 0 0 8px rgba(245,158,11,0.45); }
+.xl-dot--err { background: #EF4444; box-shadow: 0 0 8px rgba(239,68,68,0.45); }
+.xl-dot--muted { background: #64748B; }
+
+.xl-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.xl-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.xl-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+
+@media (max-width: 960px) {
+  .xl-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .xl-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .xl-grid-4, .xl-grid-3, .xl-grid-2 { grid-template-columns: 1fr; }
+}
+
+.xl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none !important;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.xl-btn--primary {
+  background: var(--xl-primary);
+  color: #FFFFFF !important;
+}
+.xl-btn--primary:hover {
+  background: var(--xl-primary-dark);
+}
+.xl-btn--outline {
+  background: #FFFFFF;
+  color: var(--xl-text) !important;
+  border-color: var(--xl-border);
+}
+.xl-btn--outline:hover {
+  border-color: var(--xl-primary);
+  color: var(--xl-primary) !important;
+}
+.xl-btn--accent {
+  background: var(--xl-accent);
+  color: #FFFFFF !important;
+}
+
+.xl-input, .xl-select {
+  background: #FFFFFF;
+  border: 1px solid var(--xl-border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  color: var(--xl-text);
+  outline: none;
+}
+.xl-input:focus, .xl-select:focus {
+  border-color: var(--xl-primary);
+  box-shadow: 0 0 0 3px var(--xl-primary-soft);
+}
+
+/* Hide default VitePress local search button when using SearchPanel trigger */
+.VPNavBarSearch {
+  display: flex;
+  align-items: center;
+}

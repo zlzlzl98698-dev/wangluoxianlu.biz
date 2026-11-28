@@ -1,0 +1,62 @@
+[
+  {
+    "term": "IEPL",
+    "fullName": "International Ethernet Private Line",
+    "definition": "国际以太网专线，基于二层以太网透传的跨境企业专线。",
+    "layer": "传输电路层"
+  },
+  {
+    "term": "IPLC",
+    "fullName": "International Private Leased Circuit",
+    "definition": "国际私人租用线路，传统点对点物理或时隙私有电路。",
+    "layer": "传输电路层"
+  },
+  {
+    "term": "BGP",
+    "fullName": "Border Gateway Protocol",
+    "definition": "边界网关协议，用于不同自治系统（AS）之间交换三层 IP 可达路由。",
+    "layer": "路由协议层"
+  },
+  {
+    "term": "ASN",
+    "fullName": "Autonomous System Number",
+    "definition": "自治系统编号，互联网中标识独立路由策略网络实体的唯一编号（如 AS4809）。",
+    "layer": "路由管理层"
+  },
+  {
+    "term": "RTT",
+    "fullName": "Round-Trip Time",
+    "definition": "往返时延，数据包从发送端到接收端并返回确认所需的毫秒耗时。",
+    "layer": "性能指标"
+  },
+  {
+    "term": "Jitter",
+    "fullName": "网络抖动",
+    "definition": "连续数据包往返延迟的波动幅度，高抖动会导致实时语音/会议卡顿。",
+    "layer": "性能指标"
+  },
+  {
+    "term": "Packet Loss",
+    "fullName": "丢包率",
+    "definition": "传输过程中未能到达目标端的数据包占总发送包的百分比。",
+    "layer": "性能指标"
+  },
+  {
+    "term": "Traffic Multiplier",
+    "fullName": "线路倍率",
+    "definition": "商业代理服务按节点成本对消耗流量乘以的计费系数（如 1× 表示真实消耗 1GB 扣除 1GB 额度）。",
+    "layer": "计费规则"
+  },
+  {
+    "term": "Native IP",
+    "fullName": "原生 IP",
+    "definition": "IP 注册国家/地区与当前部署机房物理位置一致的地址资源，不能等同于住宅家宽 IP。",
+    "layer": "IP 属性"
+  },
+  {
+    "term": "Residential IP",
+    "fullName": "住宅 IP",
+    "definition": "分配给本地家庭宽带用户（ISP 接入网）而非商用数据中心的 IP 段。",
+    "layer": "IP 属性"
+  }
+]

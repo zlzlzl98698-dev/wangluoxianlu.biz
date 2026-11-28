@@ -1,0 +1,59 @@
+[
+  {
+    "obsId": "obs-gs-tri-carrier",
+    "brandId": "guangsu",
+    "observedAt": "2026-08-19（归档）",
+    "tool": "MiaoKo 主端 4.3.3 (697) / SC-2.3.1",
+    "backends": [
+      "长沙电信@2Gbps (6线程)",
+      "广西移动@2Gbps (6线程)",
+      "河北联通@2Gbps (6线程)"
+    ],
+    "protocolObserved": "Shadowsocks",
+    "nodeCountObserved": 62,
+    "observedASNs": [
+      "AS32167 (HK)",
+      "AS401243 (JP/SG)",
+      "AS398993 (TW)",
+      "AS138415 (US)",
+      "AS136258 (FR/GB/TH/DE)",
+      "AS206991 (TR)",
+      "AS139923 (MY)"
+    ],
+    "ipTypeObserved": "全部标注“商宽/机房IP”",
+    "udpObserved": "HK/JP/SG/TW/US 多为 Unknown；FR/GB/TH/DE 为 FullCone",
+    "unknownSegments": "用户/测试端至国内中转入口、国内入口至海外落地之间的真实跨境传输段（是否全程 IEPL/IPLC 或隧道中转）无法仅通过 MiaoKo 测速截图证明。",
+    "dataStatus": "observed"
+  },
+  {
+    "obsId": "obs-gs-zhuhai",
+    "brandId": "guangsu",
+    "observedAt": "2026-08-19（归档）",
+    "tool": "MiaoKo 主端 4.3.3 (696) / 4.7.0 ([A14-1] 珠海联通 9Gbps 单线程)",
+    "backends": [
+      "珠海联通 9Gbps 单线程"
+    ],
+    "protocolObserved": "VLESS & AnyTLS",
+    "nodeCountObserved": 70,
+    "observedASNs": [],
+    "ipTypeObserved": "未显示 ASN/IPType 列；存在电信-前置命名节点（如 电信-HK香港01）",
+    "udpObserved": "多为 FullCone（少量 Unknown / RestrictedCone）",
+    "unknownSegments": "该批次协议为 VLESS/AnyTLS（共70节点，含电信专线入口命名），与另一批次 Shadowsocks 62节点属于不同订阅配置版本。",
+    "dataStatus": "observed"
+  },
+  {
+    "obsId": "obs-lingdong-zhuhai",
+    "brandId": "lingdong",
+    "observedAt": "2026-07-20/21",
+    "tool": "珠海联通 9Gbps 后端（60测速 / 60解锁）",
+    "backends": [
+      "珠海联通 9Gbps"
+    ],
+    "protocolObserved": "VLESS",
+    "nodeCountObserved": 60,
+    "observedASNs": [],
+    "ipTypeObserved": "台湾落地在 NF/Disney+ 识别为 ES（西班牙）",
+    "unknownSegments": "缺少国内到海外端到端路由追踪；仅保留文字测试摘要。",
+    "dataStatus": "historical"
+  }
+]

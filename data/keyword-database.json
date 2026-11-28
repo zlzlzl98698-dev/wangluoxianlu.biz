@@ -1,0 +1,2063 @@
+[
+  {
+    "keyword": "网络线路",
+    "variants": [
+      "网络线路类型",
+      "国际网络线路"
+    ],
+    "primaryKeyword": "网络线路",
+    "entityType": "pillar",
+    "entityId": "network",
+    "searchIntent": "informational",
+    "decisionStage": "awareness",
+    "topicCluster": "网络线路核心词",
+    "targetUrl": "/network/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IEPL专线",
+    "variants": [
+      "IEPL",
+      "IEPL是什么",
+      "IEPL线路"
+    ],
+    "primaryKeyword": "IEPL专线",
+    "entityType": "route",
+    "entityId": "iepl",
+    "searchIntent": "informational",
+    "decisionStage": "awareness",
+    "topicCluster": "IEPL知识集群",
+    "targetUrl": "/routes/iepl/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IEPL机场推荐",
+    "variants": [
+      "IEPL机场",
+      "专线机场"
+    ],
+    "primaryKeyword": "IEPL机场推荐",
+    "entityType": "commercial",
+    "entityId": "recommend-iepl",
+    "searchIntent": "commercial",
+    "decisionStage": "decision",
+    "topicCluster": "IEPL商业转化",
+    "targetUrl": "/recommend/iepl/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IPLC专线",
+    "variants": [
+      "IPLC",
+      "IPLC是什么",
+      "IPLC线路"
+    ],
+    "primaryKeyword": "IPLC专线",
+    "entityType": "route",
+    "entityId": "iplc",
+    "searchIntent": "informational",
+    "decisionStage": "awareness",
+    "topicCluster": "IPLC知识集群",
+    "targetUrl": "/routes/iplc/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IEPL与IPLC区别",
+    "variants": [
+      "IEPL和IPLC哪个好"
+    ],
+    "primaryKeyword": "IEPL与IPLC区别",
+    "entityType": "compare",
+    "entityId": "iepl-vs-iplc",
+    "searchIntent": "commercial-investigation",
+    "decisionStage": "consideration",
+    "topicCluster": "专线技术比较",
+    "targetUrl": "/compare/iepl-vs-iplc/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "BGP线路",
+    "variants": [
+      "BGP",
+      "BGP多线"
+    ],
+    "primaryKeyword": "BGP线路",
+    "entityType": "route",
+    "entityId": "bgp",
+    "searchIntent": "informational",
+    "decisionStage": "awareness",
+    "topicCluster": "BGP知识集群",
+    "targetUrl": "/routes/bgp/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "CN2 GIA",
+    "variants": [
+      "电信CN2 GIA",
+      "CN2 GIA线路"
+    ],
+    "primaryKeyword": "CN2 GIA",
+    "entityType": "carrier",
+    "entityId": "cn2-gia",
+    "searchIntent": "informational",
+    "decisionStage": "awareness",
+    "topicCluster": "运营商骨干网络",
+    "targetUrl": "/network/carriers/cn2-gia/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "联通9929",
+    "variants": [
+      "9929线路",
+      "CUII 9929"
+    ],
+    "primaryKeyword": "联通9929",
+    "entityType": "carrier",
+    "entityId": "cu-9929",
+    "searchIntent": "informational",
+    "decisionStage": "awareness",
+    "topicCluster": "运营商骨干网络",
+    "targetUrl": "/network/carriers/9929/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "CMI与CMIN2",
+    "variants": [
+      "CMI",
+      "CMIN2"
+    ],
+    "primaryKeyword": "CMI与CMIN2区别",
+    "entityType": "compare",
+    "entityId": "cmi-vs-cmin2",
+    "searchIntent": "informational",
+    "decisionStage": "consideration",
+    "topicCluster": "运营商比较",
+    "targetUrl": "/compare/network/cmi-vs-cmin2/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "香港节点",
+    "variants": [
+      "香港专线节点",
+      "香港机场节点"
+    ],
+    "primaryKeyword": "香港节点",
+    "entityType": "region",
+    "entityId": "hong-kong",
+    "searchIntent": "informational",
+    "decisionStage": "consideration",
+    "topicCluster": "全球节点地区",
+    "targetUrl": "/regions/hong-kong/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "日本节点",
+    "variants": [
+      "东京节点",
+      "日本机场节点"
+    ],
+    "primaryKeyword": "日本节点",
+    "entityType": "region",
+    "entityId": "japan",
+    "searchIntent": "informational",
+    "decisionStage": "consideration",
+    "topicCluster": "全球节点地区",
+    "targetUrl": "/regions/japan/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "机场推荐",
+    "variants": [
+      "2026机场推荐",
+      "靠谱机场",
+      "稳定机场"
+    ],
+    "primaryKeyword": "2026机场推荐",
+    "entityType": "commercial",
+    "entityId": "recommend",
+    "searchIntent": "commercial",
+    "decisionStage": "decision",
+    "topicCluster": "机场推荐",
+    "targetUrl": "/recommend/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "便宜机场",
+    "variants": [
+      "月付机场",
+      "性价比机场",
+      "不限时机场"
+    ],
+    "primaryKeyword": "便宜机场与套餐成本",
+    "entityType": "commercial",
+    "entityId": "pricing",
+    "searchIntent": "commercial",
+    "decisionStage": "decision",
+    "topicCluster": "价格与套餐",
+    "targetUrl": "/pricing/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云评测",
+    "variants": [
+      "光速云线路",
+      "光速云IEPL",
+      "光速云优惠码",
+      "光速云测速"
+    ],
+    "primaryKeyword": "光速云评测",
+    "entityType": "brand",
+    "entityId": "guangsu",
+    "searchIntent": "commercial-investigation",
+    "decisionStage": "decision",
+    "topicCluster": "品牌深度评测",
+    "targetUrl": "/brands/guangsu/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "Clash Verge Rev教程",
+    "variants": [
+      "Clash Verge下载",
+      "Mihomo配置"
+    ],
+    "primaryKeyword": "Clash Verge Rev使用教程",
+    "entityType": "client",
+    "entityId": "clash-verge-rev",
+    "searchIntent": "informational",
+    "decisionStage": "post-purchase",
+    "topicCluster": "客户端教程",
+    "targetUrl": "/clients/clash-verge-rev/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "ChatGPT机场",
+    "variants": [
+      "Claude机场",
+      "Gemini机场"
+    ],
+    "primaryKeyword": "AI工具网络线路与机场可用性",
+    "entityType": "service",
+    "entityId": "ai",
+    "searchIntent": "commercial-investigation",
+    "decisionStage": "consideration",
+    "topicCluster": "AI与流媒体",
+    "targetUrl": "/services/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "节点超时排查",
+    "variants": [
+      "晚高峰卡顿",
+      "订阅失败"
+    ],
+    "primaryKeyword": "节点超时与线路故障排查",
+    "entityType": "troubleshooting",
+    "entityId": "timeout",
+    "searchIntent": "informational",
+    "decisionStage": "support",
+    "topicCluster": "故障排查",
+    "targetUrl": "/troubleshooting/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "虚假IEPL宣传",
+    "variants": [
+      "机场避坑",
+      "机场跑路替代"
+    ],
+    "primaryKeyword": "如何核实虚假专线宣传",
+    "entityType": "risk",
+    "entityId": "fake-iepl",
+    "searchIntent": "informational",
+    "decisionStage": "consideration",
+    "topicCluster": "风险与替代",
+    "targetUrl": "/risk/fake-iepl-claims/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "同价位机场怎么比较",
+    "variants": [
+      "25元机场对比",
+      "同价格机场怎么选",
+      "机场对比看什么"
+    ],
+    "primaryKeyword": "同价位机场如何比较",
+    "entityType": "comparison-guide",
+    "entityId": "recommend-articles-how-to-compare-same-price-airports",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/recommend/cost-effective/",
+    "targetUrl": "/recommend/articles/how-to-compare-same-price-airports/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "机场节点数量越多越好吗",
+    "variants": [
+      "节点数量与稳定性",
+      "20个节点够用吗",
+      "机场有效节点占比"
+    ],
+    "primaryKeyword": "机场节点数量越多越好吗",
+    "entityType": "knowledge-guide",
+    "entityId": "recommend-articles-node-count-vs-actual-quality",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/recommend/rankings/",
+    "targetUrl": "/recommend/articles/node-count-vs-actual-quality/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "20元以内月付机场怎么选",
+    "variants": [
+      "20元以下真月付",
+      "便宜月付机场限制",
+      "15元月付机场"
+    ],
+    "primaryKeyword": "20元以内月付机场选择条件",
+    "entityType": "pricing-guide",
+    "entityId": "pricing-articles-under-20-yuan-monthly-guide",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/pricing/cheap/",
+    "targetUrl": "/pricing/articles/under-20-yuan-monthly-guide/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "100GB与300GB和500GB套餐怎么选",
+    "variants": [
+      "100GB流量够用吗",
+      "看4K视频每月多少流量",
+      "机场流量估算"
+    ],
+    "primaryKeyword": "100GB、300GB与500GB机场流量怎么选",
+    "entityType": "pricing-guide",
+    "entityId": "pricing-articles-100gb-vs-300gb-vs-500gb",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/pricing/high-traffic/",
+    "targetUrl": "/pricing/articles/100gb-vs-300gb-vs-500gb/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "如何核实机场官网和运营时间",
+    "variants": [
+      "假冒机场官网辨别",
+      "怎么查机场开多久了",
+      "防钓鱼镜像域名"
+    ],
+    "primaryKeyword": "如何核实机场官网真伪与运营年限",
+    "entityType": "verification-guide",
+    "entityId": "brands-articles-verify-founded-year-and-official-domain",
+    "searchIntent": "troubleshooting",
+    "decisionStage": "investigation",
+    "topicCluster": "/brands/official-sites/",
+    "targetUrl": "/brands/articles/verify-founded-year-and-official-domain/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "自研客户端和第三方客户端哪个好",
+    "variants": [
+      "机场专属客户端限制",
+      "不支持Clash的机场能买吗",
+      "通用订阅链接重要性"
+    ],
+    "primaryKeyword": "自研专属客户端与第三方订阅机场优缺点对比",
+    "entityType": "comparison-guide",
+    "entityId": "brands-articles-proprietary-client-vs-third-party-pros-cons",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/brands/reviews/",
+    "targetUrl": "/brands/articles/proprietary-client-vs-third-party-pros-cons/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "VPN协议对比WireGuard与VLESS",
+    "variants": [
+      "VPN协议哪个快",
+      "为什么国际VPN在内地容易断",
+      "传输协议特征对比"
+    ],
+    "primaryKeyword": "WireGuard、OpenVPN与VLESS/Shadowsocks协议核心区别",
+    "entityType": "knowledge-guide",
+    "entityId": "vpn-articles-vpn-protocols-comparison",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/vpn/vs-airport/",
+    "targetUrl": "/vpn/articles/vpn-protocols-comparison/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "VPN与代理客户端能同时运行吗",
+    "variants": [
+      "加速器与Clash冲突",
+      "公司VPN和梯子冲突",
+      "双TUN路由打架"
+    ],
+    "primaryKeyword": "VPN、游戏加速器与代理客户端能否同时运行与冲突排查",
+    "entityType": "howto-guide",
+    "entityId": "vpn-articles-vpn-and-proxy-coexistence-conflict",
+    "searchIntent": "how-to",
+    "decisionStage": "investigation",
+    "topicCluster": "/vpn/accelerator/",
+    "targetUrl": "/vpn/articles/vpn-and-proxy-coexistence-conflict/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "Clash Verge Rev TUN模式怎么设置",
+    "variants": [
+      "Clash Verge TUN无法开启",
+      "Service Mode安装失败",
+      "UWP应用不走代理"
+    ],
+    "primaryKeyword": "Clash Verge Rev TUN模式开启与Service Mode故障修复",
+    "entityType": "howto-guide",
+    "entityId": "clients-articles-clash-verge-rev-tun-setup",
+    "searchIntent": "how-to",
+    "decisionStage": "investigation",
+    "topicCluster": "/clients/clash-verge-rev/",
+    "targetUrl": "/clients/articles/clash-verge-rev-tun-setup/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "Mihomo与原版Clash区别及迁移方案",
+    "variants": [
+      "Clash for Windows停更怎么办",
+      "Clash Meta内核升级",
+      "安全替代Clash客户端"
+    ],
+    "primaryKeyword": "Mihomo与停更原版Clash区别及安全迁移客户端方案",
+    "entityType": "howto-guide",
+    "entityId": "clients-articles-mihomo-vs-legacy-clash-migration",
+    "searchIntent": "how-to",
+    "decisionStage": "investigation",
+    "topicCluster": "/clients/mihomo/",
+    "targetUrl": "/clients/articles/mihomo-vs-legacy-clash-migration/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "同一机场不同节点AI解锁差异原因",
+    "variants": [
+      "香港节点AI受限",
+      "同机场新加坡可用日本失败",
+      "送中漂移原理"
+    ],
+    "primaryKeyword": "为什么同一机场不同节点的ChatGPT与Gemini解锁结果不同",
+    "entityType": "knowledge-guide",
+    "entityId": "services-articles-why-same-brand-nodes-differ-ai",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/services/compatibility/",
+    "targetUrl": "/services/articles/why-same-brand-nodes-differ-ai/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "Netflix自制剧与非自制全剧库区别",
+    "variants": [
+      "奈飞自制剧怎么看出来",
+      "流媒体解锁完整度检测",
+      "Disney+地区漂移"
+    ],
+    "primaryKeyword": "Netflix仅解锁自制剧与完整非自制全剧库判定区别",
+    "entityType": "knowledge-guide",
+    "entityId": "services-articles-netflix-originals-vs-full-library",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/services/netflix/",
+    "targetUrl": "/services/articles/netflix-originals-vs-full-library/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "三网测试机场结果差异原因",
+    "variants": [
+      "广东电信vs河北联通实测差",
+      "国内跨网延迟暴增",
+      "运营商出海回程区别"
+    ],
+    "primaryKeyword": "为什么电信、联通、移动测同一条机场线路结果差距巨大",
+    "entityType": "knowledge-guide",
+    "entityId": "network-articles-carrier-differences-telecom-unicom-cmcc",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/carriers/",
+    "targetUrl": "/network/articles/carrier-differences-telecom-unicom-cmcc/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "低延迟是否代表下载速度快",
+    "variants": [
+      "延迟20ms为什么看视频卡",
+      "单线程vs多线程测速水分",
+      "带宽延迟积BDP"
+    ],
+    "primaryKeyword": "节点延迟低是否一定代表下载速度快？BDP与丢包实测拆解",
+    "entityType": "knowledge-guide",
+    "entityId": "network-articles-latency-vs-throughput-bandwidth",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/lab/latency/",
+    "targetUrl": "/network/articles/latency-vs-throughput-bandwidth/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "如何确认代理设置已经生效",
+    "variants": [
+      "检查当前出口IP",
+      "怎么看网页走的直连还是节点",
+      "分流生效验证"
+    ],
+    "primaryKeyword": "如何确认Clash与Shadowrocket代理分流规则已经真正生效",
+    "entityType": "howto-guide",
+    "entityId": "guides-articles-verify-proxy-effective-checklist",
+    "searchIntent": "how-to",
+    "decisionStage": "investigation",
+    "topicCluster": "/guides/routing-rules/",
+    "targetUrl": "/guides/articles/verify-proxy-effective-checklist/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "订阅更新后节点为空怎么办",
+    "variants": [
+      "订阅返回200但没节点",
+      "UA格式不兼容节点不显示",
+      "Clash节点列表消失"
+    ],
+    "primaryKeyword": "订阅更新成功但节点列表为空或显示Expired怎么排查",
+    "entityType": "troubleshooting-guide",
+    "entityId": "guides-articles-subscription-update-empty-nodes-fix",
+    "searchIntent": "troubleshooting",
+    "decisionStage": "investigation",
+    "topicCluster": "/guides/subscription/",
+    "targetUrl": "/guides/articles/subscription-update-empty-nodes-fix/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "WiFi无法连接节点但流量正常",
+    "variants": [
+      "校园网公司WiFi用不了机场",
+      "光猫防火墙拦截代理",
+      "路由器IPv6导致断流"
+    ],
+    "primaryKeyword": "Wi-Fi下全部节点超时但切换手机流量正常怎么排查",
+    "entityType": "troubleshooting-guide",
+    "entityId": "troubleshooting-articles-wifi-fails-mobile-works-fix",
+    "searchIntent": "troubleshooting",
+    "decisionStage": "investigation",
+    "topicCluster": "/troubleshooting/node-timeout/",
+    "targetUrl": "/troubleshooting/articles/wifi-fails-mobile-works-fix/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "电脑可以连但手机连不上节点",
+    "variants": [
+      "电脑正常小火箭连不上",
+      "安卓后台杀进程断流",
+      "多端并发超限踢下线"
+    ],
+    "primaryKeyword": "同一机场电脑端正常但手机端连不上或频繁断开怎么解决",
+    "entityType": "troubleshooting-guide",
+    "entityId": "troubleshooting-articles-pc-works-phone-fails-diff",
+    "searchIntent": "troubleshooting",
+    "decisionStage": "investigation",
+    "topicCluster": "/troubleshooting/proxy-and-startup/",
+    "targetUrl": "/troubleshooting/articles/pc-works-phone-fails-diff/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "如何确认机场停运还是维护",
+    "variants": [
+      "怎么判断机场跑路了",
+      "机场官网打不开节点还能用吗",
+      "机场停止运营前兆"
+    ],
+    "primaryKeyword": "机场面板打不开：如何区分临时维护、域名被墙与疑似停运",
+    "entityType": "risk-guide",
+    "entityId": "risk-articles-airport-maintenance-vs-exit-scam",
+    "searchIntent": "troubleshooting",
+    "decisionStage": "investigation",
+    "topicCluster": "/risk/brand-status/",
+    "targetUrl": "/risk/articles/airport-maintenance-vs-exit-scam/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "订阅链接泄露风险与付款记录保留",
+    "variants": [
+      "订阅链接能发给别人看吗",
+      "重置订阅URL操作",
+      "机场消费防纠纷记录"
+    ],
+    "primaryKeyword": "机场订阅链接泄露安全风险与预付凭证保留自保指南",
+    "entityType": "risk-guide",
+    "entityId": "risk-articles-subscription-leak-and-payment-records",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/risk/refund-and-annual-risks/",
+    "targetUrl": "/risk/articles/subscription-leak-and-payment-records/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "如何选择网络线路四步法",
+    "variants": [],
+    "primaryKeyword": "如何选择网络线路四步法",
+    "entityType": "guide",
+    "entityId": "guides-how-to-choose-route",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/recommend/",
+    "targetUrl": "/guides/how-to-choose-route/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "如何看懂机场测速截图",
+    "variants": [],
+    "primaryKeyword": "如何看懂机场测速截图",
+    "entityType": "guide",
+    "entityId": "guides-how-to-read-speedtest",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/guides/how-to-read-speedtest/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "ASN查询与IP归属验证方法",
+    "variants": [],
+    "primaryKeyword": "ASN查询与IP归属验证方法",
+    "entityType": "guide",
+    "entityId": "guides-asn-lookup",
+    "searchIntent": "how-to",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/guides/asn-lookup/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "sing-box配置入门与规则架构",
+    "variants": [],
+    "primaryKeyword": "sing-box配置入门与规则架构",
+    "entityType": "guide",
+    "entityId": "guides-sing-box-config",
+    "searchIntent": "how-to",
+    "decisionStage": "investigation",
+    "topicCluster": "/clients/",
+    "targetUrl": "/guides/sing-box-config/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "直连线路与中转线路区别",
+    "variants": [],
+    "primaryKeyword": "直连线路与中转线路区别",
+    "entityType": "route",
+    "entityId": "routes-direct-vs-transit",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/routes/direct-vs-transit/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "企业级专线SD-WAN与个人机场边界",
+    "variants": [],
+    "primaryKeyword": "企业级专线SD-WAN与个人机场边界",
+    "entityType": "route",
+    "entityId": "routes-enterprise",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/routes/enterprise/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IEPL二层透传与分段工作原理",
+    "variants": [],
+    "primaryKeyword": "IEPL二层透传与分段工作原理",
+    "entityType": "route",
+    "entityId": "routes-iepl-how-it-works",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/routes/iepl/",
+    "targetUrl": "/routes/iepl/how-it-works/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IEPL专线声明核实与证明边界",
+    "variants": [],
+    "primaryKeyword": "IEPL专线声明核实与证明边界",
+    "entityType": "route",
+    "entityId": "routes-iepl-evidence",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/routes/iepl/",
+    "targetUrl": "/routes/iepl/evidence/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IEPL专线价格构成与成本解析",
+    "variants": [],
+    "primaryKeyword": "IEPL专线价格构成与成本解析",
+    "entityType": "route",
+    "entityId": "routes-iepl-price",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/routes/iepl/",
+    "targetUrl": "/routes/iepl/price/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "原生IP住宅IP与机房IP区别",
+    "variants": [],
+    "primaryKeyword": "原生IP住宅IP与机房IP区别",
+    "entityType": "route",
+    "entityId": "network-ip-types",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/ip-types/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "网络拓扑结构与实测未知段标注",
+    "variants": [],
+    "primaryKeyword": "网络拓扑结构与实测未知段标注",
+    "entityType": "route",
+    "entityId": "network-topology",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/topology/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "中国电信163与CN2国际网络架构",
+    "variants": [],
+    "primaryKeyword": "中国电信163与CN2国际网络架构",
+    "entityType": "carrier",
+    "entityId": "network-carriers-china-telecom",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/carriers/china-telecom/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "CN2 GT半程优化与163骨干对比",
+    "variants": [],
+    "primaryKeyword": "CN2 GT半程优化与163骨干对比",
+    "entityType": "carrier",
+    "entityId": "network-carriers-cn2-gt",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/carriers/cn2-gt/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "中国联通4837与9929架构差异",
+    "variants": [],
+    "primaryKeyword": "中国联通4837与9929架构差异",
+    "entityType": "carrier",
+    "entityId": "network-carriers-china-unicom",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/carriers/china-unicom/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "联通AS4837民用大带宽出口特征",
+    "variants": [],
+    "primaryKeyword": "联通AS4837民用大带宽出口特征",
+    "entityType": "carrier",
+    "entityId": "network-carriers-4837",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/carriers/4837/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "中国移动CMI与CMIN2国际出口",
+    "variants": [],
+    "primaryKeyword": "中国移动CMI与CMIN2国际出口",
+    "entityType": "carrier",
+    "entityId": "network-carriers-china-mobile",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/carriers/china-mobile/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "移动CMI亚太出口特征与晚高峰",
+    "variants": [],
+    "primaryKeyword": "移动CMI亚太出口特征与晚高峰",
+    "entityType": "carrier",
+    "entityId": "network-carriers-cmi",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/carriers/cmi/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "移动AS58807 CMIN2精品网详解",
+    "variants": [],
+    "primaryKeyword": "移动AS58807 CMIN2精品网详解",
+    "entityType": "carrier",
+    "entityId": "network-carriers-cmin2",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/network/carriers/cmin2/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "台湾节点实测特征与流媒体漂移",
+    "variants": [],
+    "primaryKeyword": "台湾节点实测特征与流媒体漂移",
+    "entityType": "region",
+    "entityId": "regions-taiwan",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/regions/taiwan/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "美国节点跨洋延迟下限与AI用途",
+    "variants": [],
+    "primaryKeyword": "美国节点跨洋延迟下限与AI用途",
+    "entityType": "region",
+    "entityId": "regions-united-states",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/regions/united-states/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "韩国节点东亚高成本与覆盖概况",
+    "variants": [],
+    "primaryKeyword": "韩国节点东亚高成本与覆盖概况",
+    "entityType": "region",
+    "entityId": "regions-korea",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/regions/korea/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "欧洲节点高延迟原因与实测异常",
+    "variants": [],
+    "primaryKeyword": "欧洲节点高延迟原因与实测异常",
+    "entityType": "region",
+    "entityId": "regions-europe",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/regions/europe/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "东南亚节点枢纽作用与实测表现",
+    "variants": [],
+    "primaryKeyword": "东南亚节点枢纽作用与实测表现",
+    "entityType": "region",
+    "entityId": "regions-southeast-asia",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/regions/southeast-asia/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "网络测速方法论与可比性审计原则",
+    "variants": [],
+    "primaryKeyword": "网络测速方法论与可比性审计原则",
+    "entityType": "lab",
+    "entityId": "lab-methodology",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/lab/methodology/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "2026年历史实测报告批次归档",
+    "variants": [],
+    "primaryKeyword": "2026年历史实测报告批次归档",
+    "entityType": "lab",
+    "entityId": "lab-historical-reports",
+    "searchIntent": "informational",
+    "decisionStage": "investigation",
+    "topicCluster": "/network/",
+    "targetUrl": "/lab/historical-reports/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "IEPL专线与BGP中转混合定位差异",
+    "variants": [],
+    "primaryKeyword": "IEPL专线与BGP中转混合定位差异",
+    "entityType": "compare",
+    "entityId": "compare-iepl-vs-bgp",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/",
+    "targetUrl": "/compare/iepl-vs-bgp/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "声明IEPL品牌协议价格横向对比",
+    "variants": [],
+    "primaryKeyword": "声明IEPL品牌协议价格横向对比",
+    "entityType": "compare",
+    "entityId": "compare-iepl-airports",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/",
+    "targetUrl": "/compare/iepl-airports/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "声明IPLC品牌参数与实测横向对比",
+    "variants": [],
+    "primaryKeyword": "声明IPLC品牌参数与实测横向对比",
+    "entityType": "compare",
+    "entityId": "compare-iplc-airports",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/",
+    "targetUrl": "/compare/iplc-airports/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "CN2 GT与CN2 GIA线路对比",
+    "variants": [],
+    "primaryKeyword": "CN2 GT与CN2 GIA线路对比",
+    "entityType": "compare",
+    "entityId": "compare-network-cn2-gt-vs-gia",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/",
+    "targetUrl": "/compare/network/cn2-gt-vs-gia/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "联通9929与4837对比",
+    "variants": [],
+    "primaryKeyword": "联通9929与4837对比",
+    "entityType": "compare",
+    "entityId": "compare-network-9929-vs-4837",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/",
+    "targetUrl": "/compare/network/9929-vs-4837/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "香港节点与日本节点对比选型",
+    "variants": [],
+    "primaryKeyword": "香港节点与日本节点对比选型",
+    "entityType": "compare",
+    "entityId": "compare-regions-hk-vs-jp",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/",
+    "targetUrl": "/compare/regions/hk-vs-jp/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "香港节点与新加坡节点对比选型",
+    "variants": [],
+    "primaryKeyword": "香港节点与新加坡节点对比选型",
+    "entityType": "compare",
+    "entityId": "compare-regions-hk-vs-sg",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/",
+    "targetUrl": "/compare/regions/hk-vs-sg/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与飞猫云对比",
+    "variants": [],
+    "primaryKeyword": "光速云与飞猫云对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-feimao",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-feimao/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与暮光加速对比",
+    "variants": [],
+    "primaryKeyword": "光速云与暮光加速对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-muguang",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-muguang/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与微风网络对比",
+    "variants": [],
+    "primaryKeyword": "光速云与微风网络对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-weifeng",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-weifeng/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与星岛梦对比",
+    "variants": [],
+    "primaryKeyword": "光速云与星岛梦对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-xingdaomeng",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-xingdaomeng/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与二猫云对比",
+    "variants": [],
+    "primaryKeyword": "光速云与二猫云对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-ermao",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-ermao/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与小明Cloud对比",
+    "variants": [],
+    "primaryKeyword": "光速云与小明Cloud对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-xiaoming",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-xiaoming/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与梯子云对比",
+    "variants": [],
+    "primaryKeyword": "光速云与梯子云对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-tiziyun",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-tiziyun/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与唯兔云对比",
+    "variants": [],
+    "primaryKeyword": "光速云与唯兔云对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-weitu",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-weitu/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与Firefly萤火虫对比",
+    "variants": [],
+    "primaryKeyword": "光速云与Firefly萤火虫对比",
+    "entityType": "brand-compare",
+    "entityId": "compare-guangsu-vs-firefly",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-firefly/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云与无忧链接实测对比",
+    "variants": [],
+    "primaryKeyword": "光速云与无忧链接实测对比",
+    "entityType": "brand-compare-new",
+    "entityId": "compare-guangsu-vs-wuyou",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/guangsu-vs-wuyou/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "飞猫云与星岛梦新手老牌对比",
+    "variants": [],
+    "primaryKeyword": "飞猫云与星岛梦新手老牌对比",
+    "entityType": "brand-compare-new",
+    "entityId": "compare-feimao-vs-xingdaomeng",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/feimao-vs-xingdaomeng/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "无忧链接与唯兔云1倍流量对比",
+    "variants": [],
+    "primaryKeyword": "无忧链接与唯兔云1倍流量对比",
+    "entityType": "brand-compare-new",
+    "entityId": "compare-wuyou-vs-weitu",
+    "searchIntent": "comparison",
+    "decisionStage": "investigation",
+    "topicCluster": "/compare/brands/",
+    "targetUrl": "/compare/wuyou-vs-weitu/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光速云评测怎么样",
+    "variants": [
+      "光速云靠谱吗",
+      "光速云好用吗",
+      "光速云测速实况"
+    ],
+    "primaryKeyword": "光速云独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-guangsu",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/guangsu/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "暮光加速套餐价格优惠码官网",
+    "variants": [
+      "暮光加速优惠码",
+      "暮光加速价格",
+      "暮光加速官网"
+    ],
+    "primaryKeyword": "暮光加速套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-muguang",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/muguang/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "暮光加速评测怎么样",
+    "variants": [
+      "暮光加速靠谱吗",
+      "暮光加速好用吗",
+      "暮光加速测速实况"
+    ],
+    "primaryKeyword": "暮光加速独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-muguang",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/muguang/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "飞猫云套餐价格优惠码官网",
+    "variants": [
+      "飞猫云优惠码",
+      "飞猫云价格",
+      "飞猫云官网"
+    ],
+    "primaryKeyword": "飞猫云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-feimao",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/feimao/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "飞猫云评测怎么样",
+    "variants": [
+      "飞猫云靠谱吗",
+      "飞猫云好用吗",
+      "飞猫云测速实况"
+    ],
+    "primaryKeyword": "飞猫云独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-feimao",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/feimao/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "微风网络套餐价格优惠码官网",
+    "variants": [
+      "微风网络优惠码",
+      "微风网络价格",
+      "微风网络官网"
+    ],
+    "primaryKeyword": "微风网络套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-weifeng",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/weifeng/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "微风网络评测怎么样",
+    "variants": [
+      "微风网络靠谱吗",
+      "微风网络好用吗",
+      "微风网络测速实况"
+    ],
+    "primaryKeyword": "微风网络独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-weifeng",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/weifeng/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "大佬云套餐价格优惠码官网",
+    "variants": [
+      "大佬云优惠码",
+      "大佬云价格",
+      "大佬云官网"
+    ],
+    "primaryKeyword": "大佬云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-dalaoyun",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/dalaoyun/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "大佬云评测怎么样",
+    "variants": [
+      "大佬云靠谱吗",
+      "大佬云好用吗",
+      "大佬云测速实况"
+    ],
+    "primaryKeyword": "大佬云独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-dalaoyun",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/dalaoyun/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "星岛梦套餐价格优惠码官网",
+    "variants": [
+      "星岛梦优惠码",
+      "星岛梦价格",
+      "星岛梦官网"
+    ],
+    "primaryKeyword": "星岛梦套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-xingdaomeng",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/xingdaomeng/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "星岛梦评测怎么样",
+    "variants": [
+      "星岛梦靠谱吗",
+      "星岛梦好用吗",
+      "星岛梦测速实况"
+    ],
+    "primaryKeyword": "星岛梦独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-xingdaomeng",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/xingdaomeng/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "隐形人套餐价格优惠码官网",
+    "variants": [
+      "隐形人优惠码",
+      "隐形人价格",
+      "隐形人官网"
+    ],
+    "primaryKeyword": "隐形人套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-yinxingren",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/yinxingren/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "隐形人评测怎么样",
+    "variants": [
+      "隐形人靠谱吗",
+      "隐形人好用吗",
+      "隐形人测速实况"
+    ],
+    "primaryKeyword": "隐形人独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-yinxingren",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/yinxingren/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "小明Cloud套餐价格优惠码官网",
+    "variants": [
+      "小明Cloud优惠码",
+      "小明Cloud价格",
+      "小明Cloud官网"
+    ],
+    "primaryKeyword": "小明Cloud套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-xiaoming",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/xiaoming/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "小明Cloud评测怎么样",
+    "variants": [
+      "小明Cloud靠谱吗",
+      "小明Cloud好用吗",
+      "小明Cloud测速实况"
+    ],
+    "primaryKeyword": "小明Cloud独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-xiaoming",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/xiaoming/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "无忧链接套餐价格优惠码官网",
+    "variants": [
+      "无忧链接优惠码",
+      "无忧链接价格",
+      "无忧链接官网"
+    ],
+    "primaryKeyword": "无忧链接套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-wuyou",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/wuyou/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "无忧链接评测怎么样",
+    "variants": [
+      "无忧链接靠谱吗",
+      "无忧链接好用吗",
+      "无忧链接测速实况"
+    ],
+    "primaryKeyword": "无忧链接独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-wuyou",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/wuyou/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "唯兔云套餐价格优惠码官网",
+    "variants": [
+      "唯兔云优惠码",
+      "唯兔云价格",
+      "唯兔云官网"
+    ],
+    "primaryKeyword": "唯兔云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-weitu",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/weitu/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "唯兔云评测怎么样",
+    "variants": [
+      "唯兔云靠谱吗",
+      "唯兔云好用吗",
+      "唯兔云测速实况"
+    ],
+    "primaryKeyword": "唯兔云独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-weitu",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/weitu/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "Firefly（萤火虫）套餐价格优惠码官网",
+    "variants": [
+      "Firefly（萤火虫）优惠码",
+      "Firefly（萤火虫）价格",
+      "Firefly（萤火虫）官网"
+    ],
+    "primaryKeyword": "Firefly（萤火虫）套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-firefly",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/firefly/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "Firefly（萤火虫）评测怎么样",
+    "variants": [
+      "Firefly（萤火虫）靠谱吗",
+      "Firefly（萤火虫）好用吗",
+      "Firefly（萤火虫）测速实况"
+    ],
+    "primaryKeyword": "Firefly（萤火虫）独立深度评测",
+    "entityType": "brand-review",
+    "entityId": "reviews-firefly",
+    "searchIntent": "commercial investigation",
+    "decisionStage": "investigation",
+    "topicCluster": "/reviews/",
+    "targetUrl": "/reviews/firefly/",
+    "searchVolume": null,
+    "priority": "P0",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "二猫云套餐价格优惠码官网",
+    "variants": [
+      "二猫云优惠码",
+      "二猫云价格",
+      "二猫云官网"
+    ],
+    "primaryKeyword": "二猫云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-ermao",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/ermao/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "宇宙云套餐价格优惠码官网",
+    "variants": [
+      "宇宙云优惠码",
+      "宇宙云价格",
+      "宇宙云官网"
+    ],
+    "primaryKeyword": "宇宙云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-yuzhou",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/yuzhou/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "U1S1套餐价格优惠码官网",
+    "variants": [
+      "U1S1优惠码",
+      "U1S1价格",
+      "U1S1官网"
+    ],
+    "primaryKeyword": "U1S1套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-u1s1",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/u1s1/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "灵猫网络套餐价格优惠码官网",
+    "variants": [
+      "灵猫网络优惠码",
+      "灵猫网络价格",
+      "灵猫网络官网"
+    ],
+    "primaryKeyword": "灵猫网络套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-lingmao",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/lingmao/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "极连云套餐价格优惠码官网",
+    "variants": [
+      "极连云优惠码",
+      "极连云价格",
+      "极连云官网"
+    ],
+    "primaryKeyword": "极连云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-jilian",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/jilian/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "光年梯套餐价格优惠码官网",
+    "variants": [
+      "光年梯优惠码",
+      "光年梯价格",
+      "光年梯官网"
+    ],
+    "primaryKeyword": "光年梯套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-guangnian",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/guangnian/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "一翻云套餐价格优惠码官网",
+    "variants": [
+      "一翻云优惠码",
+      "一翻云价格",
+      "一翻云官网"
+    ],
+    "primaryKeyword": "一翻云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-yifan",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/yifan/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "SOGO云套餐价格优惠码官网",
+    "variants": [
+      "SOGO云优惠码",
+      "SOGO云价格",
+      "SOGO云官网"
+    ],
+    "primaryKeyword": "SOGO云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-sogo",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/sogo/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "可信云套餐价格优惠码官网",
+    "variants": [
+      "可信云优惠码",
+      "可信云价格",
+      "可信云官网"
+    ],
+    "primaryKeyword": "可信云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-kexin",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/kexin/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "速界套餐价格优惠码官网",
+    "variants": [
+      "速界优惠码",
+      "速界价格",
+      "速界官网"
+    ],
+    "primaryKeyword": "速界套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-sujie",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/sujie/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "闪跃套餐价格优惠码官网",
+    "variants": [
+      "闪跃优惠码",
+      "闪跃价格",
+      "闪跃官网"
+    ],
+    "primaryKeyword": "闪跃套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-shanyue",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/shanyue/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "全球云套餐价格优惠码官网",
+    "variants": [
+      "全球云优惠码",
+      "全球云价格",
+      "全球云官网"
+    ],
+    "primaryKeyword": "全球云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-quanqiu",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/quanqiu/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "闪电鼠套餐价格优惠码官网",
+    "variants": [
+      "闪电鼠优惠码",
+      "闪电鼠价格",
+      "闪电鼠官网"
+    ],
+    "primaryKeyword": "闪电鼠套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-shandianshu",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/shandianshu/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "云界线套餐价格优惠码官网",
+    "variants": [
+      "云界线优惠码",
+      "云界线价格",
+      "云界线官网"
+    ],
+    "primaryKeyword": "云界线套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-yunjiexian",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/yunjiexian/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "榴莲云套餐价格优惠码官网",
+    "variants": [
+      "榴莲云优惠码",
+      "榴莲云价格",
+      "榴莲云官网"
+    ],
+    "primaryKeyword": "榴莲云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-liulianyun",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/liulianyun/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "神行加速套餐价格优惠码官网",
+    "variants": [
+      "神行加速优惠码",
+      "神行加速价格",
+      "神行加速官网"
+    ],
+    "primaryKeyword": "神行加速套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-shenxing",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/shenxing/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "环球梯套餐价格优惠码官网",
+    "variants": [
+      "环球梯优惠码",
+      "环球梯价格",
+      "环球梯官网"
+    ],
+    "primaryKeyword": "环球梯套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-huanqiuti",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/huanqiuti/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "梯子云 (LadderCloud)套餐价格优惠码官网",
+    "variants": [
+      "梯子云 (LadderCloud)优惠码",
+      "梯子云 (LadderCloud)价格",
+      "梯子云 (LadderCloud)官网"
+    ],
+    "primaryKeyword": "梯子云 (LadderCloud)套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-tiziyun",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/tiziyun/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "灵动云套餐价格优惠码官网",
+    "variants": [
+      "灵动云优惠码",
+      "灵动云价格",
+      "灵动云官网"
+    ],
+    "primaryKeyword": "灵动云套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-lingdong",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/lingdong/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "浪网 (WaveNet)套餐价格优惠码官网",
+    "variants": [
+      "浪网 (WaveNet)优惠码",
+      "浪网 (WaveNet)价格",
+      "浪网 (WaveNet)官网"
+    ],
+    "primaryKeyword": "浪网 (WaveNet)套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-langwang",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/langwang/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "边缘节点 (EdgeNova)套餐价格优惠码官网",
+    "variants": [
+      "边缘节点 (EdgeNova)优惠码",
+      "边缘节点 (EdgeNova)价格",
+      "边缘节点 (EdgeNova)官网"
+    ],
+    "primaryKeyword": "边缘节点 (EdgeNova)套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-edgenova",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/edgenova/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  },
+  {
+    "keyword": "快狸套餐价格优惠码官网",
+    "variants": [
+      "快狸优惠码",
+      "快狸价格",
+      "快狸官网"
+    ],
+    "primaryKeyword": "快狸套餐与官网入口",
+    "entityType": "brand-commercial",
+    "entityId": "brands-kuaili",
+    "searchIntent": "transactional",
+    "decisionStage": "conversion",
+    "topicCluster": "/brands/",
+    "targetUrl": "/brands/kuaili/",
+    "searchVolume": null,
+    "priority": "P1",
+    "contentStatus": "published"
+  }
+]

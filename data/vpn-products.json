@@ -1,0 +1,13 @@
+[
+  { "vpnId": "nordvpn", "name": "NordVPN", "category": "traditional-vpn", "protocols": ["NordLynx (WireGuard)", "OpenVPN"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开核实定价、服务器地区清单与独立实测数据后再发布详细评测。" },
+  { "vpnId": "expressvpn", "name": "ExpressVPN", "category": "traditional-vpn", "protocols": ["Lightway", "OpenVPN"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开核实定价、服务器地区清单与独立实测数据。" },
+  { "vpnId": "surfshark", "name": "Surfshark", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN", "IKEv2"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开核实定价、服务器地区清单与独立实测数据。" },
+  { "vpnId": "proton-vpn", "name": "Proton VPN", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN", "Stealth"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充开源审计报告核实与实测数据。" },
+  { "vpnId": "mullvad-vpn", "name": "Mullvad VPN", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开基础设施资料与隐私审计引用。" },
+  { "vpnId": "windscribe", "name": "Windscribe", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN", "IKEv2"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充免费额度规则与公开参数核实。" },
+  { "vpnId": "purevpn", "name": "PureVPN", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充当前官方套餐与审计资料。" },
+  { "vpnId": "cyberghost", "name": "CyberGhost", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN", "IKEv2"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开参数核实。" },
+  { "vpnId": "ipvanish", "name": "IPVanish", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开参数核实。" },
+  { "vpnId": "pia", "name": "Private Internet Access", "category": "traditional-vpn", "protocols": ["WireGuard", "OpenVPN"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开参数核实。" },
+  { "vpnId": "tunnelbear", "name": "TunnelBear", "category": "traditional-vpn", "protocols": ["OpenVPN", "IKEv2", "WireGuard"], "affiliateStatus": "none", "dataStatus": "pending-verification", "notes": "待补充公开参数核实。" }
+]

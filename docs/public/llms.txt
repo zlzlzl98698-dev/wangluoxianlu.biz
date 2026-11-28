@@ -1,0 +1,35 @@
+# 网络线路 (Network Route Atlas) - wangluoxianlu.biz
+> 独立中文网络线路技术百科、IEPL/IPLC 专线知识库、全球节点地区数据库、原始性能测速证据与机场品牌独立评测平台（全站 226 页 · 严禁跨口宽绝对排名 · 商业入口与独立评测双轨分离）。
+> 注：本文件仅作为结构化索引与引用导引，所有实测结论与局限均以对应页面原始标注为准。
+
+## 一、核心推荐、价格与独立品牌评测（商业入口 vs 评测决策分离）
+- [首页与全站指南入口](https://wangluoxianlu.biz/)
+- [机场品牌独立深度评测中心（11家第一梯队深评 + 22家档案索引）](https://wangluoxianlu.biz/reviews/)
+- [光速云万字级独立深度评测（三网62节点 + 70节点解锁与冲突审计）](https://wangluoxianlu.biz/reviews/guangsu/)
+- [光速云套餐价格、优惠码 AMM 与官方注册入口](https://wangluoxianlu.biz/brands/guangsu/)
+- [飞猫云独立评测](https://wangluoxianlu.biz/reviews/feimao/) · [微风网络独立评测](https://wangluoxianlu.biz/reviews/weifeng/) · [无忧链接独立评测](https://wangluoxianlu.biz/reviews/wuyou/) · [唯兔云独立评测](https://wangluoxianlu.biz/reviews/weitu/)
+- [星岛梦独立评测](https://wangluoxianlu.biz/reviews/xingdaomeng/) · [暮光加速独立评测](https://wangluoxianlu.biz/reviews/muguang/) · [大佬云独立评测](https://wangluoxianlu.biz/reviews/dalaoyun/) · [隐形人独立评测](https://wangluoxianlu.biz/reviews/yinxingren/)
+- [小明Cloud独立评测](https://wangluoxianlu.biz/reviews/xiaoming/) · [Firefly 萤火虫独立评测](https://wangluoxianlu.biz/reviews/firefly/)
+- [33 家机场品牌商业详情库总览](https://wangluoxianlu.biz/brands/)
+- [机场推荐总览](https://wangluoxianlu.biz/recommend/) · [价格与套餐决策中心](https://wangluoxianlu.biz/pricing/)
+
+## 二、高价值对比与选型实操（横向比较 & 三级指南）
+- [多品牌同口径横向对比器](https://wangluoxianlu.biz/compare/brands/)
+- [光速云 vs 无忧链接](https://wangluoxianlu.biz/compare/guangsu-vs-wuyou/) · [光速云 vs 飞猫云](https://wangluoxianlu.biz/compare/guangsu-vs-feimao/) · [无忧链接 vs 唯兔云](https://wangluoxianlu.biz/compare/wuyou-vs-weitu/) · [飞猫云 vs 星岛梦](https://wangluoxianlu.biz/compare/feimao-vs-xingdaomeng/)
+- [同价位机场如何四步对比？](https://wangluoxianlu.biz/recommend/articles/how-to-compare-same-price-airports/)
+- [20元以内月付机场选择条件与真相](https://wangluoxianlu.biz/pricing/articles/under-20-yuan-monthly-guide/)
+- [自研专属客户端 vs 第三方通用订阅优缺点对比](https://wangluoxianlu.biz/brands/articles/proprietary-client-vs-third-party-pros-cons/)
+
+## 三、线路架构、运营商骨干网与实测实验室
+- [网络线路百科总览](https://wangluoxianlu.biz/routes/) · [IEPL 与 IPLC 核心区别](https://wangluoxianlu.biz/compare/iepl-vs-iplc/) · [IEPL 与 BGP 区别](https://wangluoxianlu.biz/compare/iepl-vs-bgp/)
+- [运营商骨干网与 ASN 数据库](https://wangluoxianlu.biz/network/carriers/)（电信 163/CN2、联通 4837/9929、移动 CMI/CMIN2）
+- [电信/联通/移动测试同一机场为何差距巨大？](https://wangluoxianlu.biz/network/articles/carrier-differences-telecom-unicom-cmcc/)
+- [全球节点地区数据库](https://wangluoxianlu.biz/regions/) · [网络性能测试方法论](https://wangluoxianlu.biz/lab/methodology/) · [历史实测报告汇总](https://wangluoxianlu.biz/lab/historical-reports/)
+
+## 四、客户端教程、AI 解锁、排障与避坑规范
+- [Clash Verge Rev TUN 模式与 Service Mode 开启教程](https://wangluoxianlu.biz/clients/articles/clash-verge-rev-tun-setup/)
+- [如何确认代理与分流规则已经真正生效？](https://wangluoxianlu.biz/guides/articles/verify-proxy-effective-checklist/)
+- [为什么同机场不同节点的 ChatGPT / Gemini 解锁不同？](https://wangluoxianlu.biz/services/articles/why-same-brand-nodes-differ-ai/)
+- [Wi-Fi 节点超时但手机 5G 正常怎么排查？](https://wangluoxianlu.biz/troubleshooting/articles/wifi-fails-mobile-works-fix/)
+- [机场维护、域名被墙与疑似停运判断](https://wangluoxianlu.biz/risk/articles/airport-maintenance-vs-exit-scam/)
+- [线路核实方法](https://wangluoxianlu.biz/verification-methodology/) · [数据来源说明](https://wangluoxianlu.biz/data-sources/) · [推广披露](https://wangluoxianlu.biz/affiliate-disclosure/)

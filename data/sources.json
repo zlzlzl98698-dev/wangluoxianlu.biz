@@ -1,0 +1,75 @@
+[
+  {
+    "sourceId": "src-guangsu-info",
+    "title": "主推光速云品牌信息.txt",
+    "sourceType": "vendor-provided",
+    "collectedAt": "2026-11-28",
+    "file": "机场品牌信息/主推光速云品牌信息.txt",
+    "reliability": "vendor",
+    "notes": "包含光速云开业时间、优惠码 AMM、推广链接、套餐原文与线路/协议声明；其中轻量版月流量摘要(59GB)与明细(69GB)存在冲突。"
+  },
+  {
+    "sourceId": "src-brand-list",
+    "title": "推广机场品牌清单.txt",
+    "sourceType": "vendor-and-historical",
+    "collectedAt": "2026-11-28",
+    "file": "机场品牌信息/推广机场品牌清单.txt",
+    "reliability": "mixed",
+    "notes": "收录32家机场品牌（第一梯队11家、第二梯队18家及末尾补充3家：灵动云、浪网、边缘节点，含Firefly双版本归并）。包含2026-10-19非晚高峰文字测速记录（多品牌数值完全一致，需做重复审计）及2026-08-09历史品牌库记录。"
+  },
+  {
+    "sourceId": "src-clients-doc",
+    "title": "第三方代理客户端.txt",
+    "sourceType": "editorial-reference",
+    "collectedAt": "2026-11-28",
+    "file": "机场品牌信息/第三方代理客户端.txt",
+    "reliability": "documented",
+    "notes": "覆盖 Windows、Android、iOS/iPadOS、macOS、Linux、OpenWrt 六大平台第三方代理客户端分类、内核与维护风险提示。"
+  },
+  {
+    "sourceId": "src-chart-style",
+    "title": "机场品牌图表样式.txt",
+    "sourceType": "design-spec",
+    "collectedAt": "2026-11-28",
+    "file": "机场品牌信息/机场品牌图表样式.txt",
+    "reliability": "mock",
+    "notes": "定义 Dark Network Observatory 数据可视化规范。文中飞猫云示例测速/解锁/拓扑仅为样式示例，禁止作为真实测试数据发布。"
+  },
+  {
+    "sourceId": "src-content-matrix",
+    "title": "内容矩阵.txt",
+    "sourceType": "architecture-spec",
+    "collectedAt": "2026-11-28",
+    "file": "机场品牌信息/内容矩阵.txt",
+    "reliability": "documented",
+    "notes": "定义品牌库数据字段、SEO/GEO规范与内链要求，按项目指令统一迁移至 VitePress 架构。"
+  },
+  {
+    "sourceId": "src-speedtest-2026-08-11",
+    "title": "机场测速实测资料包_2026-08-11_发布整理版_V2.zip",
+    "sourceType": "measured-screenshot-archive",
+    "collectedAt": "2026-08-12",
+    "testedAt": "2026-08-11",
+    "file": "机场测速实测资料包_2026-08-11_发布整理版_V2.zip",
+    "sha256": "22BBBCDF4AE9F2D82DADAD9EFCBB55DBFEE6681720B0032EB31BB92C66F0D9D4",
+    "reliability": "measured",
+    "notes": "包含16家品牌2026-08-11单日不同时段原始PNG测速截图（含光速云、飞猫云、微风、星岛梦、唯兔云、二猫云、宇宙云、U1S1、灵猫网络、极连云、光年梯、一翻云、SOGO云、可信云、速界、全球云、快狸；注：不含暮光加速/大佬云/隐形人/小明Cloud/无忧链接/Firefly/闪跃等，额外包含快狸）。附带无忧链接.jpg 与 无忧链接2.jpg。"
+  },
+  {
+    "sourceId": "src-guangsu-2026-08-19",
+    "title": "光速云测试图解锁图（2026-08-19 归档）",
+    "sourceType": "measured-screenshot-archive",
+    "collectedAt": "2026-08-19",
+    "file": "光速云测试图解锁图/",
+    "reliability": "measured",
+    "notes": "包含5张 MiaoKo 自定义测试截图：长沙电信2Gbps、广西移动2Gbps、河北联通2Gbps 三网62节点测速与ASN/流媒体/AI解锁结果，以及珠海联通9Gbps单线程70节点VLESS/AnyTLS测试截图。"
+  },
+  {
+    "sourceId": "src-public-ietf-standards",
+    "title": "IETF / ITU-T / MEF 公开网络技术标准文档",
+    "sourceType": "public-standard",
+    "collectedAt": "2026-11-28",
+    "reliability": "documented",
+    "notes": "用于界定 BGP (RFC 4271)、AS号机制、Ethernet Private Line (MEF EPL)、SDH/OTN IPLC 租用线路与通用代理协议的技术层级边界。"
+  }
+]

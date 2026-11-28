@@ -1,0 +1,680 @@
+[
+  {
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "muguang",
+    "brandName": "暮光加速",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "客户端兼容模式待核实。"
+  },
+  {
+    "brandId": "feimao",
+    "brandName": "飞猫云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "weifeng",
+    "brandName": "微风网络",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "客户端兼容模式待核实。"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "yinxingren",
+    "brandName": "隐形人",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "xiaoming",
+    "brandName": "小明Cloud",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "wuyou",
+    "brandName": "无忧链接",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly（萤火虫）",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "ermao",
+    "brandName": "二猫云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "yuzhou",
+    "brandName": "宇宙云",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "客户端兼容模式待核实。"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "客户端兼容模式待核实。"
+  },
+  {
+    "brandId": "lingmao",
+    "brandName": "灵猫网络",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "jilian",
+    "brandName": "极连云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "guangnian",
+    "brandName": "光年梯",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "yifan",
+    "brandName": "一翻云",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "sogo",
+    "brandName": "SOGO云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "kexin",
+    "brandName": "可信云",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "sujie",
+    "brandName": "速界",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "shanyue",
+    "brandName": "闪跃",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "quanqiu",
+    "brandName": "全球云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android（仅官方专属端，具体端别以官网为准）"
+    ],
+    "recommendedThirdParty": [],
+    "notes": "该品牌不提供第三方订阅链接，无法直接导入 Clash Verge Rev、Shadowrocket 或 OpenClash。"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云 (LadderCloud)",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "lingdong",
+    "brandName": "灵动云",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "支持第三方订阅导入；配置前请先核实具体订阅格式（Clash YAML / 通用 Base64 / sing-box）。"
+  },
+  {
+    "brandId": "langwang",
+    "brandName": "浪网 (WaveNet)",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "客户端兼容模式待核实。"
+  },
+  {
+    "brandId": "edgenova",
+    "brandName": "边缘节点 (EdgeNova)",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "v2rayN",
+      "v2rayNG"
+    ],
+    "notes": "客户端兼容模式待核实。"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "supportedPlatforms": [
+      "Windows",
+      "macOS",
+      "iOS/iPadOS",
+      "Android",
+      "Linux",
+      "OpenWrt（支持通用订阅导入时适用）"
+    ],
+    "recommendedThirdParty": [
+      "Clash Verge Rev",
+      "FlClash",
+      "v2rayN",
+      "v2rayNG",
+      "Shadowrocket",
+      "Hiddify",
+      "Karing"
+    ],
+    "notes": "客户端兼容模式待核实。"
+  }
+]

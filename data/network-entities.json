@@ -1,0 +1,79 @@
+[
+  {
+    "entityId": "ent-iepl",
+    "name": "IEPL",
+    "category": "专线传输电路",
+    "layer": "L2 Ethernet",
+    "url": "/routes/iepl/"
+  },
+  {
+    "entityId": "ent-iplc",
+    "name": "IPLC",
+    "category": "专线传输电路",
+    "layer": "L1/TDM Circuit",
+    "url": "/routes/iplc/"
+  },
+  {
+    "entityId": "ent-bgp",
+    "name": "BGP",
+    "category": "路由协议",
+    "layer": "L3 Control Plane",
+    "url": "/routes/bgp/"
+  },
+  {
+    "entityId": "ent-cn2-gia",
+    "name": "CN2 GIA",
+    "category": "运营商精品骨干网",
+    "layer": "Carrier Network (AS4809)",
+    "url": "/network/carriers/cn2-gia/"
+  },
+  {
+    "entityId": "ent-cn2-gt",
+    "name": "CN2 GT",
+    "category": "运营商中端承载网",
+    "layer": "Carrier Network (AS4809)",
+    "url": "/network/carriers/cn2-gt/"
+  },
+  {
+    "entityId": "ent-cu-9929",
+    "name": "联通 9929",
+    "category": "运营商精品骨干网",
+    "layer": "Carrier Network (AS9929)",
+    "url": "/network/carriers/9929/"
+  },
+  {
+    "entityId": "ent-cu-4837",
+    "name": "联通 4837",
+    "category": "运营商民用骨干网",
+    "layer": "Carrier Network (AS4837)",
+    "url": "/network/carriers/4837/"
+  },
+  {
+    "entityId": "ent-cmi",
+    "name": "CMI",
+    "category": "运营商国际出口",
+    "layer": "Carrier Network (AS58453)",
+    "url": "/network/carriers/cmi/"
+  },
+  {
+    "entityId": "ent-cmin2",
+    "name": "CMIN2",
+    "category": "运营商精品国际网",
+    "layer": "Carrier Network (AS58807)",
+    "url": "/network/carriers/cmin2/"
+  },
+  {
+    "entityId": "ent-vless",
+    "name": "VLESS",
+    "category": "代理应用层协议",
+    "layer": "Application Proxy Protocol",
+    "url": "/clients/"
+  },
+  {
+    "entityId": "ent-native-ip",
+    "name": "原生 IP",
+    "category": "IP 资源属性",
+    "layer": "IP Allocation / Geolocation",
+    "url": "/network/ip-types/"
+  }
+]

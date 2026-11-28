@@ -1,0 +1,122 @@
+[
+  {
+    "qId": "geo-01",
+    "question": "IEPL是什么？",
+    "answerFirst": "IEPL（International Ethernet Private Line，国际以太网专线）是基于二层以太网封装与隔离通道的跨境企业专网服务，不与普通民用公网共享同一国际拥塞出口。",
+    "targetUrl": "/routes/iepl/"
+  },
+  {
+    "qId": "geo-02",
+    "question": "IPLC是什么？",
+    "answerFirst": "IPLC（International Private Leased Circuit，国际私人租用线路）是传统点对点私有租用电路，通常基于 SDH/OTN 等承载技术提供固定物理路径与极低抖动。",
+    "targetUrl": "/routes/iplc/"
+  },
+  {
+    "qId": "geo-03",
+    "question": "IEPL和IPLC有什么区别？",
+    "answerFirst": "两者都是国际跨境专线，核心区别在于承载技术与灵活性：IPLC 偏重传统点对点 TDM/OTN 电路，部署周期长；IEPL 基于以太网帧透传，更适配现代数据中心互联与灵活带宽扩展。",
+    "targetUrl": "/compare/iepl-vs-iplc/"
+  },
+  {
+    "qId": "geo-04",
+    "question": "IEPL和BGP有什么区别？",
+    "answerFirst": "IEPL 属于传输电路服务，解决“物理/二层跨境通道”；BGP 是三层自治系统路由协议，解决“多线网络选路与故障切换”。两者不是同一层级的互斥替代品。",
+    "targetUrl": "/compare/iepl-vs-bgp/"
+  },
+  {
+    "qId": "geo-05",
+    "question": "IPLC一定比普通线路快吗？",
+    "answerFirst": "不一定。IPLC 提升的是路径隔离度与稳定性，但实际下载速度仍受单端入口带宽、共享复用人数、落地机房出口质量与代理协议开销限制。",
+    "targetUrl": "/routes/iplc/"
+  },
+  {
+    "qId": "geo-06",
+    "question": "BGP线路是什么？",
+    "answerFirst": "BGP（边界网关协议）是互联网自治系统间交换路由的协议。机房所谓 BGP 多线，指同时接入多家运营商并通过 BGP 动态选路，不等于物理跨境专线。",
+    "targetUrl": "/routes/bgp/"
+  },
+  {
+    "qId": "geo-07",
+    "question": "CN2 GT与CN2 GIA有什么区别？",
+    "answerFirst": "两者同属中国电信 AS4809，但 CN2 GT 国内段通常仍走 163 骨干网，晚高峰易拥塞；CN2 GIA 拥有最高优先级独立平面，晚高峰丢包率明显更低。",
+    "targetUrl": "/compare/network/cn2-gt-vs-gia/"
+  },
+  {
+    "qId": "geo-08",
+    "question": "CMI与CMIN2有什么区别？",
+    "answerFirst": "CMI（AS58453）是中国移动传统国际出口网络，体量大但高峰期存在拥塞；CMIN2（AS58807）是定位更高优先级的精品承载网，类似电信 CN2 GIA。",
+    "targetUrl": "/compare/network/cmi-vs-cmin2/"
+  },
+  {
+    "qId": "geo-09",
+    "question": "9929与4837是什么？",
+    "answerFirst": "AS4837 是中国联通大众民用骨干网，带宽充裕价格低；AS9929（CUII）是中国联通政企精品网，拥塞度与跨网丢包率更低。",
+    "targetUrl": "/compare/network/9929-vs-4837/"
+  },
+  {
+    "qId": "geo-10",
+    "question": "三网优化是什么意思？",
+    "answerFirst": "指针对电信、联通、移动三大运营商分别匹配较优跨境去程/回程路径（如分别对标 GIA/9929/CMIN2）的路由组合策略。",
+    "targetUrl": "/network/carriers/"
+  },
+  {
+    "qId": "geo-11",
+    "question": "直连和中转有什么区别？",
+    "answerFirst": "直连由用户宽带直接走运营商公网出境；中转先连接国内或近端入口服务器，再经优化线路或专线转发至海外落地。",
+    "targetUrl": "/routes/direct-vs-transit/"
+  },
+  {
+    "qId": "geo-12",
+    "question": "中转线路一定增加延迟吗？",
+    "answerFirst": "物理跳数增加会带来几毫秒转发处理开销，但当直连公网出现跨洋绕路（如绕美再到日本）时，中转拉直路由反而能大幅降低最终延迟。",
+    "targetUrl": "/routes/direct-vs-transit/"
+  },
+  {
+    "qId": "geo-13",
+    "question": "低延迟是否能够证明某个机场使用IEPL？",
+    "answerFirst": "不能。延迟受物理距离、路由、运营商互联与测试协议影响；例如华南直连优质香港节点同样可达 20–30ms，单一延迟结果无法证明采用 IEPL。",
+    "targetUrl": "/routes/iepl/evidence/"
+  },
+  {
+    "qId": "geo-14",
+    "question": "IP归属能否证明线路类型？",
+    "answerFirst": "不能。IP 归属地和落地 ASN 只能反映出口机房信息，无法直接显示国内入口到海外落地中间是否经过了 IEPL/IPLC 专线。",
+    "targetUrl": "/guides/asn-lookup/"
+  },
+  {
+    "qId": "geo-15",
+    "question": "原生IP与住宅IP有什么区别？",
+    "answerFirst": "原生 IP 指注册地与物理机房位置一致的机房或商宽 IP；住宅 IP 则是分配给真实家庭宽带的接入网 IP。两者在风控评级与价格上差异巨大。",
+    "targetUrl": "/network/ip-types/"
+  },
+  {
+    "qId": "geo-16",
+    "question": "节点数量越多越好吗？",
+    "answerFirst": "不是。大量不可用、高拥塞或同上游复用节点只增加筛选成本，实际体验取决于有效可用节点的带宽冗余与地区覆盖质量。",
+    "targetUrl": "/guides/how-to-choose-route/"
+  },
+  {
+    "qId": "geo-17",
+    "question": "2Gbps带宽代表什么？",
+    "answerFirst": "通常指单台落地或入口服务器的接口峰值容量声明，在共享机场模型下不等于单用户终端必然能跑满 2Gbps。",
+    "targetUrl": "/lab/methodology/"
+  },
+  {
+    "qId": "geo-18",
+    "question": "线路倍率如何计算？",
+    "answerFirst": "实际扣除套餐流量 = 原始传输流量 × 节点倍率。例如 100GB 套餐使用 2× 倍率节点，实际仅可传输 50GB 原始数据。",
+    "targetUrl": "/tools/traffic-multiplier/"
+  },
+  {
+    "qId": "geo-19",
+    "question": "单次测速能否判断长期性能？",
+    "answerFirst": "不能。单次非晚高峰测速只代表测试时刻的瞬时吞吐，无法反映晚高峰 20:00–23:00 拥塞情况与数周以上的长期稳定性。",
+    "targetUrl": "/lab/peak-hour-testing/"
+  },
+  {
+    "qId": "geo-20",
+    "question": "没有测速图的机场应该如何判断？",
+    "answerFirst": "应重点核查其线路描述一致性、协议与客户端生态、计费透明度（是否强制长周期年付、是否有月付试错门槛）以及是否存在同类规格冲突。",
+    "targetUrl": "/tools/route-checklist/"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "routeTypeId": "iepl",
+    "name": "IEPL 专线",
+    "fullName": "International Ethernet Private Line（国际以太网专线）",
+    "layer": "transport-circuit",
+    "category": "企业级二层跨境专线",
+    "summary": "基于以太网帧透传的跨境二层点对点或点对多点专线电路，常见于运营商政企专线与数据中心互联场景。",
+    "advantages": [
+      "端到端二层隔离传输，路径可预期性高于普通公网绕行",
+      "通常不经过拥堵的普通国际民用公网出口，丢包率与抖动在正常负载下较低",
+      "适合跨境企业内网互联、实时音视频与低抖动传输"
+    ],
+    "limitations": [
+      "电路采购成本显著高于普通 BGP 公网带宽",
+      "商业代理服务宣传的 IEPL 往往由多用户共享，实际体验仍受入口宽带、总复用比和落地节点质量影响",
+      "普通用户无法仅凭代理延迟或 IP 归属独立核实整条链路是否为真实 IEPL"
+    ],
+    "relatedEntities": ["iplc", "bgp", "dci"],
+    "url": "/routes/iepl/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "iplc",
+    "name": "IPLC 专线",
+    "fullName": "International Private Leased Circuit（国际私人租用线路）",
+    "layer": "transport-circuit",
+    "category": "传统点对点国际专线",
+    "summary": "点对点的物理或时分复用（SDH/OTN）国际私有租用电路，传统上用于运营商、跨国金融机构及大型企业分支机构互联。",
+    "advantages": [
+      "点对点专属时隙或波长资源，路由路径固定且隔离度高",
+      "在电路未发生物理中断的前提下，延迟波动极小"
+    ],
+    "limitations": [
+      "部署周期长、灵活性低于以太网或软件定义专线，扩容成本高",
+      "在机场商业语境中，IPLC 与 IEPL 常被混用，缺少电路合同或运营商端证据时只能视为品牌声明"
+    ],
+    "relatedEntities": ["iepl", "bgp", "mpls"],
+    "url": "/routes/iplc/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "bgp",
+    "name": "BGP 线路",
+    "fullName": "Border Gateway Protocol（边界网关协议多线互联）",
+    "layer": "routing-protocol",
+    "category": "三层自治系统路由协议",
+    "summary": "互联网自治系统（AS）之间交换可达性路由的核心协议。商业语境中的 BGP 线路通常指机房同时接入多家运营商，通过 BGP 动态选择较优路径。",
+    "advantages": [
+      "支持多运营商（如电信、联通、移动及海外 Tier-1）冗余与故障自动切换",
+      "结合 Anycast 或策略路由可改善不同省份与运营商用户的入口可达性"
+    ],
+    "limitations": [
+      "BGP 本身是路由协议，不等于物理专线或端到端低延迟保证",
+      "普通公网 BGP 在国际出口高峰期仍可能受骨干网拥塞与 QoS 影响"
+    ],
+    "relatedEntities": ["asn", "iepl", "three-net-optimization"],
+    "url": "/routes/bgp/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "cn2-gia",
+    "name": "CN2 GIA",
+    "fullName": "ChinaNet Next Carrying Network - Global Internet Access",
+    "layer": "carrier-backbone",
+    "category": "中国电信精品国际承载网",
+    "summary": "中国电信 AS4809 骨干网中的最高优先级公网产品等级，提供双向或单向优先转发与较低晚高峰丢包率。",
+    "advantages": [
+      "独立于 163 骨干网，晚高峰拥塞概率显著低于 163 与 CN2 GT",
+      "三网优化场景中常作为电信用户回程或双程核心参考线路"
+    ],
+    "limitations": [
+      "国际出口带宽价格昂贵，部分商家仅在回程使用 CN2 GIA 或混用普通线路",
+      "仅靠单个节点的 AS4809 跳点不能推断全品牌所有节点均为全程 CN2 GIA"
+    ],
+    "relatedEntities": ["cn2-gt", "ct-163", "cu-9929"],
+    "url": "/network/carriers/cn2-gia/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "cn2-gt",
+    "name": "CN2 GT",
+    "fullName": "ChinaNet Next Carrying Network - Global Transit",
+    "layer": "carrier-backbone",
+    "category": "中国电信中端国际承载网",
+    "summary": "中国电信 AS4809 中定位低于 GIA 的产品线，国内段通常走 163 骨干网，在国际出口阶段接入 CN2。",
+    "advantages": [
+      "成本低于 CN2 GIA，白天及非高峰时段表现通常优于纯 163 线路"
+    ],
+    "limitations": [
+      "因国内段与部分出口仍与 163 共享资源，晚高峰仍可能出现延迟升高与丢包"
+    ],
+    "relatedEntities": ["cn2-gia", "ct-163"],
+    "url": "/network/carriers/cn2-gt/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "cu-9929",
+    "name": "联通 9929 (CUII)",
+    "fullName": "China Unicom Industrial Internet (AS9929)",
+    "layer": "carrier-backbone",
+    "category": "中国联通政企精品网",
+    "summary": "中国联通面向政企客户的高优先级国际承载网络（原网通宽带骨干网演进），在商业代理与建站圈常被类比为联通体系内的精品路线。",
+    "advantages": [
+      "负载明显低于民用 AS4837，晚高峰跨网丢包率通常较低"
+    ],
+    "limitations": [
+      "带宽资源稀缺且成本较高，部分产品仅覆盖去程或回程单向"
+    ],
+    "relatedEntities": ["cu-4837", "cn2-gia"],
+    "url": "/network/carriers/9929/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "cu-4837",
+    "name": "联通 4837",
+    "fullName": "China Unicom CHINA169 Backbone (AS4837)",
+    "layer": "carrier-backbone",
+    "category": "中国联通民用骨干网",
+    "summary": "中国联通规模最大的民用互联网骨干网。部分海外直连 VPS 采用 4837 接入，因其带宽充裕而常用于大流量中低价线路。",
+    "advantages": [
+      "带宽单价低，适合大流量传输与非极端高峰时段下载"
+    ],
+    "limitations": [
+      "晚高峰与跨网（电信/移动用户访问）时性能波动大于 AS9929"
+    ],
+    "relatedEntities": ["cu-9929", "cmi"],
+    "url": "/network/carriers/4837/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "cmi",
+    "name": "CMI 线路",
+    "fullName": "China Mobile International (AS58453)",
+    "layer": "carrier-backbone",
+    "category": "中国移动国际出口网络",
+    "summary": "中国移动国际有限公司运营的海外骨干网络（AS58453），在亚太及香港互联中拥有较大体量的直连与海缆资源。",
+    "advantages": [
+      "移动用户直连香港、新加坡节点延迟通常较低，带宽成本相对可控"
+    ],
+    "limitations": [
+      "民用高峰期存在跨省与国际出口拥塞风险，电信与联通用户绕行表现不一"
+    ],
+    "relatedEntities": ["cmin2", "three-net-optimization"],
+    "url": "/network/carriers/cmi/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "cmin2",
+    "name": "CMIN2 线路",
+    "fullName": "China Mobile International Network 2 (AS58807)",
+    "layer": "carrier-backbone",
+    "category": "中国移动精品国际承载网",
+    "summary": "中国移动推出的高优先级国际网络（AS58807），定位对标电信 CN2 GIA 与联通 AS9929。",
+    "advantages": [
+      "相比传统 AS58453 CMI 具备更高优先级与更低拥塞率"
+    ],
+    "limitations": [
+      "覆盖机房数量与公开节点规模仍在扩展中，跨运营商实际表现需分地区实测"
+    ],
+    "relatedEntities": ["cmi", "cn2-gia", "cu-9929"],
+    "url": "/network/carriers/cmin2/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "three-net-optimization",
+    "name": "三网优化",
+    "fullName": "Tri-Carrier Routing Optimization",
+    "layer": "architecture-strategy",
+    "category": "多运营商路径调度方案",
+    "summary": "针对中国电信、中国联通、中国移动三大基础运营商分别配置最优去程或回程路由（例如电信走CN2 GIA、联通走9929、移动走CMIN2/CMI）的组合策略。",
+    "advantages": [
+      "避免单一运营商优质线路导致另外两家运营商用户绕行美国或欧洲"
+    ],
+    "limitations": [
+      "“三网优化”属于营销和工程组合术语，不同服务商实际采用的去程/回程等级差异巨大，必须逐运营商验证"
+    ],
+    "relatedEntities": ["bgp", "cn2-gia", "cu-9929", "cmin2"],
+    "url": "/network/carriers/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "direct",
+    "name": "直连线路",
+    "fullName": "Direct Public Internet Routing",
+    "layer": "transmission-architecture",
+    "category": "公网直连传输架构",
+    "summary": "用户本地网络不经过第三方国内或跨境中转服务器，直接经由运营商国际公网连接至海外落地节点。",
+    "advantages": [
+      "架构简单，减少一次中转节点故障点与额外商业成本"
+    ],
+    "limitations": [
+      "极度依赖用户本地运营商国际出口质量，晚高峰普通公网直连容易丢包、限速或路由劣化"
+    ],
+    "relatedEntities": ["transit", "cn2-gia", "bgp"],
+    "url": "/routes/direct-vs-transit/",
+    "dataStatus": "documented"
+  },
+  {
+    "routeTypeId": "transit",
+    "name": "中转线路",
+    "fullName": "Relay / Transit Architecture",
+    "layer": "transmission-architecture",
+    "category": "中继转发传输架构",
+    "summary": "用户先连接至国内或近端高可用入口服务器（如广州/上海 BGP 入口），再由入口服务器通过优化路由、隧道或专线转发至海外落地节点。",
+    "advantages": [
+      "屏蔽用户家庭宽带对海外冷门地区的恶劣公网路由",
+      "可叠加 BGP 多线入口与 IEPL/IPLC 跨境电路，显著提升跨网稳定性"
+    ],
+    "limitations": [
+      "增加至少一跳转发节点，入口机房若发生带宽跑满或被攻击，会连带影响所有下游落地节点",
+      "部分隧道中转并非物理专线，容易在营销文案中被混称为专线"
+    ],
+    "relatedEntities": ["direct", "iepl", "bgp"],
+    "url": "/routes/direct-vs-transit/",
+    "dataStatus": "documented"
+  }
+]

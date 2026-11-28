@@ -1,0 +1,32 @@
+[
+  {
+    "brandId": "guangsu",
+    "date": "2026-08-11",
+    "event": "2026-08-11 14:32 CST MAI-TEST-BOT 测速图显示协议为 Shadowsocks",
+    "sourceId": "src-speedtest-2026-08-11"
+  },
+  {
+    "brandId": "guangsu",
+    "date": "2026-08-19",
+    "event": "归档两组截图：Shadowsocks 62节点三网测试 & VLESS/AnyTLS 70节点珠海联通测试",
+    "sourceId": "src-guangsu-2026-08-19"
+  },
+  {
+    "brandId": "wuyou",
+    "date": "2026-10",
+    "event": "原资料注 2026年10月起改用官方专属客户端（汇总表仍留存“订阅无需转换”历史描述）",
+    "sourceId": "src-brand-list"
+  },
+  {
+    "brandId": "firefly",
+    "date": "2026-10",
+    "event": "原资料注 2026年10月起采用官方专属客户端，不提供第三方订阅链接",
+    "sourceId": "src-brand-list"
+  },
+  {
+    "brandId": "lingmao",
+    "date": "2026-10",
+    "event": "原资料注 2026年10月起使用官方专属客户端",
+    "sourceId": "src-brand-list"
+  }
+]

@@ -1,0 +1,2309 @@
+[
+  {
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "aliases": [
+      "Guangsu",
+      "光速云机场"
+    ],
+    "slug": "guangsu",
+    "tier": "tier1-primary",
+    "displayOrder": 1,
+    "logo": "/logos/光速云主图.png",
+    "accentColor": "#3346A8",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2020,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+    "couponCode": "AMM",
+    "couponRestrictions": "致敬斯诺克147永久套餐与轻量版不打折；极速版及定制版资料标注半年9折/年付8折/两年75折/三年7折，优惠码与周期折扣能否叠加待核实。",
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "claimedNetworkTypes": [
+      "iepl",
+      "iplc",
+      "transit"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "资料并存“IEPL专线+企业级内网专线”、“极速版全球IPLC”、“定制版全IPLC专线”及“IPLC专线与隧道中转结合”多种表述。",
+    "carrierClaims": [
+      "多地区商宽/机房IP落地（2026-08-19截图观测含 AS32167、AS401243、AS398993、AS138415 等）"
+    ],
+    "protocols": [
+      "VLESS",
+      "Shadowsocks（2026-08-11/08-19实测图显示）",
+      "AnyTLS（2026-08-19 70节点图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states",
+      "southeast-asia",
+      "europe"
+    ],
+    "regionDetailsVendor": "香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2，以及英国、法国、德国、土耳其、泰国、巴西等",
+    "nodeCountClaim": "57+（列表计62+节点，实测图见62或70节点批次）",
+    "bandwidthClaim": "单节点最高 2.5Gbps（品牌资料声明，非实测承诺）",
+    "trafficMultiplier": "极速版全节点×1；定制版独享原生IP/独立带宽；其余套餐未完整标注",
+    "deviceLimit": "不限设备/不限客户端数量",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "Clash Verge Rev",
+      "Shadowrocket",
+      "FlClash",
+      "v2rayN"
+    ],
+    "ipTypeClaims": "品牌资料称“原生稳定节点”，定制版称“专属原生IP”；2026-08-19实测图 IPType 栏标注多为“商宽/机房IP”",
+    "introduction": "2020年起运营的综合型专线定位机场，也是本站第一商业主推品牌。同时提供自研客户端与第三方订阅导入（Clash/Shadowrocket），套餐跨度从 ¥99/年轻量版至 ¥680/月定制版，同时保留 2026-08-11 与 2026-08-19 多批次节点测速/解锁截图档案。",
+    "advantages": [
+      "运营起始年份较早（2020年资料记录）",
+      "同时具备自研客户端与第三方通用订阅兼容",
+      "保留有 2026-08-11 及 2026-08-19 多运营商（电信/移动/联通）实测截图档案",
+      "套餐覆盖一次性永久包、年付轻量、常规月付至高价定制"
+    ],
+    "limitations": [
+      "线路描述存在 IEPL、IPLC 与隧道中转混述，未公开端到端电路合同",
+      "轻量版月流量存在 59GB 与 69GB 冲突记录",
+      "2026-10-19 文字测速数据与小明Cloud完全雷同",
+      "香港节点在 2026-08-19 截图中 OpenAI 多为“仅APP(HK)”，Gemini 多节点失败"
+    ],
+    "riskNotes": [
+      "特殊商品/永久套餐不支持退款，建议先小额月付验证本地晚高峰表现",
+      "优惠码 AMM 与周期折扣叠加规则需下单前在官网结算页核实"
+    ],
+    "sources": [
+      "src-guangsu-info",
+      "src-brand-list",
+      "src-speedtest-2026-08-11",
+      "src-guangsu-2026-08-19"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "muguang",
+    "brandName": "暮光加速",
+    "aliases": [
+      "muguang",
+      "Twilight"
+    ],
+    "slug": "muguang",
+    "tier": "tier1-commercial",
+    "displayOrder": 2,
+    "logo": null,
+    "accentColor": "#4F46E5",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2023,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+    "couponCode": "muguang5555",
+    "couponRestrictions": "基础数据栏标注优惠码 muguang5555，正文描述又称“目前没有查到公开优惠码”，存在资料冲突待核实。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "bgp",
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "资料宣称“BGP 智能调度，专线级出口”，未披露具体底层专线采购商或 ASN。",
+    "carrierClaims": [
+      "BGP 智能调度（品牌声明）"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "全平台覆盖，文字测速表列出香港、台湾、新加坡、日本、美国",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "支持多设备同时在线（具体上限未标明）",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "clientSupport": [
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "Linux（具体客户端形式待核实）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2023年运营，定位个人与团队多设备场景，主打 BGP 智能调度与专线级出口，套餐涵盖 70GB 年付轻量版、120GB–1500GB 月付、三档不限时流量包及 ¥600/月独享定制。",
+    "advantages": [
+      "套餐梯度完整（含年付轻量、常规月付、不限时包与定制）",
+      "标明支持 7×24 小时客服及多设备同时在线"
+    ],
+    "limitations": [
+      "缺少 2026-08-11 原始测速截图",
+      "协议类型与具体客户端接入方式未在原资料中披露",
+      "优惠码是否存在与具体折扣力度存在文本冲突"
+    ],
+    "riskNotes": [
+      "未见独立实测截图，购买前宜优先月付测试基础版（¥20/120GB）"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "feimao",
+    "brandName": "飞猫云",
+    "aliases": [
+      "feimao",
+      "Flycat"
+    ],
+    "slug": "feimao",
+    "tier": "tier1-commercial",
+    "displayOrder": 3,
+    "logo": "/logos/飞猫云主图.png",
+    "accentColor": "#0284C7",
+    "productType": "专属客户端代理服务",
+    "foundedYear": 2023,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+    "couponCode": "flycat888",
+    "couponRestrictions": "汇总表标注 8 折，具体适用套餐待核实。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "transit"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "主打轻快连接与简单配置，未将顶级物理专线作为核心卖点；具备 2026-08-11 实测测速图。",
+    "carrierClaims": [
+      "亚太、欧美热门地区（品牌声明）"
+    ],
+    "protocols": [
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states",
+      "europe"
+    ],
+    "regionDetailsVendor": "亚太、欧美等热门地区",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "官方专属客户端（下载登录即用，不提供第三方订阅）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2023年运营的新手向专属客户端机场，主打“登录即用、免配订阅”，年付学生版 ¥84/年（50GB/月，折合¥7/月），另有星耀/星环/银河/宇宙、不限时与定制套餐。留有 2026-08-11 08:52 CST 实测截图。",
+    "advantages": [
+      "新手上手门槛低，无需配置 Clash 或转换订阅",
+      "保留 2026-08-11 原始测速截图证据"
+    ],
+    "limitations": [
+      "不支持第三方通用客户端（如 Clash Verge Rev、Shadowrocket），无法在 OpenWrt 常规订阅中使用",
+      "图表样式文件中的“飞猫云示例数据”仅为设计模板，不得混为真实评测"
+    ],
+    "riskNotes": [
+      "专属客户端封闭生态意味着更换客户端或软路由部署受限"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "weifeng",
+    "brandName": "微风网络",
+    "aliases": [
+      "weifeng",
+      "BreezeNet",
+      "微风"
+    ],
+    "slug": "weifeng",
+    "tier": "tier1-commercial",
+    "displayOrder": 4,
+    "logo": null,
+    "accentColor": "#0D9488",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2023,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+    "couponCode": "flat888",
+    "couponRestrictions": "汇总表标注 9 折；正文与基础数据分别出现 7 元/月 与 11 元/月 两种起步价表述，存在冲突。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "品牌资料宣称 IEPL 专线 + VLESS 协议；2026-08-11 实测截图显示协议为 Shadowsocks。",
+    "carrierClaims": [
+      "香港、新加坡、日本、美国原生 IP 节点声明"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、新加坡、日本、美国、台湾",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "clientSupport": [
+      "待核实（未明确是否仅专属客户端或支持第三方）"
+    ],
+    "ipTypeClaims": "品牌宣称“多地原生 IP 节点”",
+    "introduction": "2023年运营的入门级高性价比 IEPL 定位品牌，提供清风年付（¥137/100GB月）、乘风至御风月付（200G–1200G）及两档不限时包，并保留 2026-08-11 原始测速图（文件名：微风-节点测速实测.png）。",
+    "advantages": [
+      "保留 2026-08-11 原始测速截图",
+      "提供 270GB 与 570GB 两档一次性不限时流量包",
+      "标称 7×24 客服（夜间 AI 值守）"
+    ],
+    "limitations": [
+      "起步价文案（7元/月 vs 11元/月 vs 清风¥137/年）存在冲突",
+      "品牌声明 VLESS 与 2026-08-11 测速图 Shadowsocks 协议不一致",
+      "与 Firefly 等存在同系关联说明待核实"
+    ],
+    "riskNotes": [
+      "购买前需核实当前实际协议与是否支持第三方订阅"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "aliases": [
+      "dalaoyun"
+    ],
+    "slug": "dalaoyun",
+    "tier": "tier1-commercial",
+    "displayOrder": 5,
+    "logo": null,
+    "accentColor": "#3B82F6",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+    "couponCode": "dly888",
+    "couponRestrictions": "季付及以上 7 折，优惠码 dly888 具体限制未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "品牌资料仅声明 IEPL 专线 + VLESS 协议，无独立测速截图或路由观测。",
+    "carrierClaims": [],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "未明确列出完整地区节点表",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的 5.6 元/月档（年付折算，60GB/月）IEPL+VLESS 方案，与闪电鼠、云界线、榴莲云、环球梯参数规格高度重合。",
+    "advantages": [
+      "极低年付入门门槛（折合 ¥5.6/月）",
+      "同时支持自研客户端与第三方订阅导入"
+    ],
+    "limitations": [
+      "缺少完整月付/周期套餐表",
+      "缺少节点地区清单、实测测速图及 AI/流媒体实测数据",
+      "与同梯队4家品牌高度同质化"
+    ],
+    "riskNotes": [
+      "信息透明度偏低，未提供可独立验证的测速或节点覆盖数据"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "aliases": [
+      "xingdaomeng"
+    ],
+    "slug": "xingdaomeng",
+    "tier": "tier1-commercial",
+    "displayOrder": 6,
+    "logo": "/logos/xdm_logo.webp",
+    "accentColor": "#2563EB",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2020,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+    "couponCode": "nmw888",
+    "couponRestrictions": "优惠码具体折扣与适用限制未在清单正文详述。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "资料声明 IEPL 专线、1 倍流量、Trojan 协议；2026-08-11 实测图显示协议为 Shadowsocks。",
+    "carrierClaims": [
+      "海外技术团队维护"
+    ],
+    "protocols": [
+      "Trojan（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "united-states",
+      "singapore",
+      "korea",
+      "southeast-asia"
+    ],
+    "regionDetailsVendor": "香港、台湾、日本、美国、新加坡、韩国及东南亚等地区",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "全节点 1 倍流量（品牌声明）",
+    "deviceLimit": "不限设备使用",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "支持常见第三方订阅客户端（具体待核实）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2020年起运营的 IEPL 专线定位机场，强调 1 倍流量、不限设备与较广亚太节点覆盖（含韩国与东南亚），提供贴心小包年付、常规月付、三档永久不限时及 ¥680 定制套餐，并有 2026-08-11 01:48 CST 测速截图。",
+    "advantages": [
+      "2020年运营老牌记录",
+      "覆盖韩国与东南亚等较少见亚太区域",
+      "1倍流量不限设备，含3档永久不限时流量包",
+      "留有 2026-08-11 原始测速图"
+    ],
+    "limitations": [
+      "2026-08-11 测试时间为凌晨 01:48 CST，不能反映晚高峰表现",
+      "声明协议（Trojan）与测速图协议（Shadowsocks）存在差异"
+    ],
+    "riskNotes": [
+      "实际跨区解锁和晚高峰丢包仍需在用户本地时段实测"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "yinxingren",
+    "brandName": "隐形人",
+    "aliases": [
+      "yinxingren",
+      "Invisible"
+    ],
+    "slug": "yinxingren",
+    "tier": "tier1-commercial",
+    "displayOrder": 7,
+    "logo": "/logos/隐形人256x256.png",
+    "accentColor": "#475569",
+    "productType": "专属客户端代理服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+    "couponCode": "yxr888 / moon80（存在冲突）",
+    "couponRestrictions": "顶部标注 yxr888，基础信息栏标注 moon80（8折），两者冲突且限制未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iplc",
+      "direct"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "资料宣称“企业级 IPLC 专线直连，晚高峰零卡顿”；2026-10-19 表各项测速均为空值（—），无 2026-08-11 截图。",
+    "carrierClaims": [
+      "企业级 IPLC 专线直连（品牌声明）"
+    ],
+    "protocols": [
+      "未标注"
+    ],
+    "regions": [
+      "hong-kong",
+      "japan",
+      "united-states",
+      "singapore",
+      "taiwan"
+    ],
+    "regionDetailsVendor": "香港、日本、美国、新加坡、台湾（汇总表提及60+节点清单未附原表）",
+    "nodeCountClaim": "60+（仅汇总表提及）",
+    "bandwidthClaim": "不限速（品牌声明）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "多设备同时在线（以套餐而定）",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "仅自带专属客户端（不提供 Clash/Shadowrocket 等第三方订阅链接）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的高客单价专属客户端机场，宣称企业级 IPLC 直连、1小时修复承诺，月付白银纪元 ¥24/144GB 起（基础数据栏误写为 100GB），另有年付 ¥109/80GB 月及三档一次性流量包。",
+    "advantages": [
+      "套餐档位与一次性包覆盖全面"
+    ],
+    "limitations": [
+      "无任何 2026-08-11 或 2026-10-19 实测测速数据",
+      "不支持第三方订阅，无法用 Clash/Shadowrocket/软路由",
+      "优惠码（yxr888 vs moon80）及入门流量（100G vs 144G）存在文档冲突",
+      "“晚高峰零卡顿”“1小时修复承诺”属品牌单方声明，未经核实"
+    ],
+    "riskNotes": [
+      "缺乏实测证据且封闭客户端+较高起步价，购买前需充分权衡"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "xiaoming",
+    "brandName": "小明Cloud",
+    "aliases": [
+      "xiaoming",
+      "小明云"
+    ],
+    "slug": "xiaoming",
+    "tier": "tier1-commercial",
+    "displayOrder": 8,
+    "logo": null,
+    "accentColor": "#0EA5E9",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://gs.xiaomingtg.com",
+    "couponCode": "xm688",
+    "couponRestrictions": "注册链接为直链形式（无 code 参数），优惠码 xm688 具体限制未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "three-net-optimization",
+      "transit"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "宣称“内网穿透专线”+ 分地区三网精品优化（HK/SG Gomami、US DMIT、TW/JP NEBURST），但 2026-10-19 测速数据与光速云完全一致，属重复审计项。",
+    "carrierClaims": [
+      "香港/新加坡：Gomami 三网精品线路",
+      "美国：DMIT 三网精品线路",
+      "台湾/日本：NEBURST 三网精品线路"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、台湾、日本、新加坡、美国",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "Clash",
+      "Shadowrocket 等第三方订阅"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的极低单价大流量机场，月付 ¥5 享 600GB/月，并有 365天-600G（¥20）和 365天-2000G（¥40）年度总流量包（注意：非每月重置）。",
+    "advantages": [
+      "月付大流量单价极低（¥5/600GB，¥7.9/1500GB）",
+      "明确公开各落地地区对应的上游机房/线路商名称（Gomami/DMIT/NEBURST）",
+      "支持第三方客户端订阅导入"
+    ],
+    "limitations": [
+      "365天套餐为全年总流量（600G/2000G），极易被误解为每月重置",
+      "2026-10-19 文字测速数据与光速云逐数字完全一致，无法作为独立实测依据",
+      "缺少 2026-08-11 原始测速 PNG"
+    ],
+    "riskNotes": [
+      "极低流量单价伴随高复用风险，晚高峰实际吞吐与路由是否全程匹配上游精品线路有待独立 traceroute 核实"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "conflict"
+  },
+  {
+    "brandId": "wuyou",
+    "brandName": "无忧链接",
+    "aliases": [
+      "wuyou",
+      "WorryFree"
+    ],
+    "slug": "wuyou",
+    "tier": "tier1-commercial",
+    "displayOrder": 9,
+    "logo": null,
+    "accentColor": "#10B981",
+    "productType": "专属客户端代理服务",
+    "foundedYear": 2025,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+    "couponCode": "wuyou666",
+    "couponRestrictions": "优惠码适用范围未注明；2026年10月起转为专属客户端。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "transit"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "未明确标注底层属于 IEPL、IPLC 或公网中转，仅声明全线无倍率、不限速、支持 TikTok 跨区直连；附带两张原始 JPG 证据待核实细节。",
+    "carrierClaims": [],
+    "protocols": [
+      "待核实"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、新加坡、日本、美国（测速表另含台湾）",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "不限速（品牌声明）",
+    "trafficMultiplier": "全线 1 倍无倍率（品牌声明）",
+    "deviceLimit": "不限设备数量（品牌声明）",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "2026年10月起使用官方专属客户端（汇总表曾写“订阅无需转换”，客户端策略存在时序变更）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2025年运营、面向轻度与跨境电商用户的低门槛品牌，MINI 年付 ¥79/40GB月（折合约 ¥6.58/月），另有 ¥19–117 月付及两档永久不限时包。",
+    "advantages": [
+      "全线 1 倍无倍率与不限设备数量声明",
+      "入门年付门槛低，提供 100G/300G 永久不限时包"
+    ],
+    "limitations": [
+      "缺少 2026-08-11 标准化 MAI-TEST-BOT PNG 测速图（仅附两张未标注工具 JPG）",
+      "未公开底层线路类型（IEPL/IPLC/公网中转）与传输协议",
+      "2026年10月起改用专属客户端，与汇总表“订阅无需转换”表述存在阶段差异"
+    ],
+    "riskNotes": [
+      "40GB 年付小包仅适合极轻度文本浏览，不适合视频流媒体"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "aliases": [
+      "weitu",
+      "V2Yun"
+    ],
+    "slug": "weitu",
+    "tier": "tier1-commercial",
+    "displayOrder": 10,
+    "logo": "/logos/v2云主图.png",
+    "accentColor": "#8B5CF6",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2023,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+    "couponCode": "weitu666",
+    "couponRestrictions": "优惠码具体折扣未注明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iplc"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "正文声明 IPLC 专线 + Trojan 协议（汇总表错位写为“60+节点+三网优化+智能负载均衡”）；2026-08-11 实测图显示 Shadowsocks 协议。",
+    "carrierClaims": [
+      "海外技术团队维护"
+    ],
+    "protocols": [
+      "Trojan（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、台湾、新加坡、日本、美国",
+    "nodeCountClaim": "待核实（汇总表60+节点疑与宇宙云错位）",
+    "bandwidthClaim": "不限速（品牌声明）",
+    "trafficMultiplier": "1 倍流量（品牌声明）",
+    "deviceLimit": "不限设备连接（品牌声明）",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "待核实具体客户端清单"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2023年运营的 IPLC 专线定位机场，以 1 倍流量、不限设备与 ¥14.9 节假日限时月付（100GB）及三档永久不限时包为特色，留有 2026-08-11 13:55 CST 实测截图。",
+    "advantages": [
+      "保留 2026-08-11 原始测速图证据",
+      "10档完整套餐覆盖年付限量（¥79.9）、常规月付及3档永久包",
+      "1倍流量与不限设备策略"
+    ],
+    "limitations": [
+      "汇总表特性字段疑与宇宙云发生错位冲突",
+      "声明 Trojan 协议与实测图 Shadowsocks 协议不一致"
+    ],
+    "riskNotes": [
+      "节假日限时开启套餐存在时段限制，下单前需确认官方在售状态"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly（萤火虫）",
+    "aliases": [
+      "Firefly",
+      "Firefly 萤火虫",
+      "萤火虫"
+    ],
+    "slug": "firefly",
+    "tier": "tier1-commercial",
+    "displayOrder": 11,
+    "logo": "/logos/flyingbird.webp",
+    "accentColor": "#F59E0B",
+    "productType": "专属客户端代理服务",
+    "foundedYear": null,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+    "alternateAffiliateUrls": [
+      "https://vip02.fireflyaff.com/#/?code=jTp9wSgZ"
+    ],
+    "couponCode": "firefly",
+    "couponRestrictions": "新用户 8 折（年付版不适用）；2026-08-09历史记录另注季付9折/半年85折/年付8折，叠加最高约64折。",
+    "paymentMethods": [
+      "支付宝",
+      "USDT（历史资料注明无微信）"
+    ],
+    "claimedNetworkTypes": [
+      "iplc"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IPLC 专线 + VLESS 协议 + 原生 IP，资料提及“8年团队”及与微风/飞鸟/一云梯存在同系关系（未独立实测）。",
+    "carrierClaims": [
+      "海外技术团队（资料记录称8年团队）"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、新加坡、日本、美国（2026-10-19表含台湾）",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "全节点不限速（品牌声明）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "不限客户端及设备数量",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "官方专属客户端（2026年10月起下载登录即用，不提供订阅链接）"
+    ],
+    "ipTypeClaims": "原生 IP 节点（品牌声明）",
+    "introduction": "归并清单主条目与 2026-08-09 历史品牌库记录后的 Firefly 萤火虫完整档案。定位 IPLC + VLESS + 原生 IP，覆盖年付版、Lite/Plus/Blaze/Nova 从月付到三年付全周期，以及 ¥100/100G 不限时包。",
+    "advantages": [
+      "周期体系最完整（月/季/半/年/2年/3年及不限时）",
+      "汇总表注明可免翻墙访问官网"
+    ],
+    "limitations": [
+      "存在两个历史推广码版本（2n7VURre 与 jTp9wSgZ）",
+      "无 2026-08-11 原始测速 PNG",
+      "不提供第三方订阅链接"
+    ],
+    "riskNotes": [
+      "“8年团队”“不限速”属品牌方自述，缺少独立长期实测支撑"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "ermao",
+    "brandName": "二猫云",
+    "aliases": [
+      "ermao"
+    ],
+    "slug": "ermao",
+    "tier": "tier2-standard",
+    "displayOrder": 12,
+    "logo": "/logos/2mao_logo.webp",
+    "accentColor": "#EC4899",
+    "productType": "专属客户端代理服务",
+    "foundedYear": 2023,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+    "couponCode": "ermao5555",
+    "couponRestrictions": "具体折扣未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明全线 IEPL + VLESS；2026-08-11 实测图显示协议为 Shadowsocks。",
+    "carrierClaims": [
+      "海外技术团队主理"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "japan",
+      "united-states",
+      "taiwan",
+      "singapore"
+    ],
+    "regionDetailsVendor": "文本称覆盖香港、日本、美国（缺新加坡）；但2026-10-19测速表含台湾和新加坡",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "不限设备连接数",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "独家定制客户端（具体第三方兼容情况待核实）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2023年运营的全线 IEPL 定位品牌，主打长期稳定与不限设备连接数，月付白猫套餐 ¥20/130GB 起，另有年付小包 ¥89/60GB月 及 ¥99/100G 不限时包。留有 2026-08-11 10:45 CST 实测截图。",
+    "advantages": [
+      "保留 2026-08-11 原始测速图证据",
+      "不限设备连接数，提供不限时包"
+    ],
+    "limitations": [
+      "正文中“缺少新加坡节点”的描述与 2026-10-19 表含新加坡记录冲突",
+      "Claude 与 Gemini 解锁情况官方未给出确定承诺"
+    ],
+    "riskNotes": [
+      "定制客户端限制了软路由与开源代理工具的使用"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "yuzhou",
+    "brandName": "宇宙云",
+    "aliases": [
+      "yuzhou"
+    ],
+    "slug": "yuzhou",
+    "tier": "tier2-standard",
+    "displayOrder": 13,
+    "logo": "/logos/yuzhou_logo.webp",
+    "accentColor": "#6366F1",
+    "productType": "商业代理订阅服务",
+    "foundedYear": null,
+    "serviceStatus": "partial-historical",
+    "officialWebsite": null,
+    "affiliateUrl": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+    "couponCode": "YUZHOU553",
+    "couponRestrictions": "历史资料称新用户 8 折，当期有效性待核实。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "three-net-optimization",
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "历史资料标注 60+节点、三网优化、智能负载均衡（汇总表又记为 IEPL+VLESS+自研客户端）；2026-08-11 21:04 CST 晚间实测截图显示 VLESS 协议（珠海联通 9Gbps 后端）。",
+    "carrierClaims": [
+      "三网优化、智能负载均衡（历史资料）"
+    ],
+    "protocols": [
+      "VLESS（早期资料及2026-08-11实测图一致显示）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实（现期节点表缺失）",
+    "nodeCountClaim": "60+（历史资料）",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "clientSupport": [
+      "待核实（不默认专属客户端或订阅链接）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "具备 2026-08-11 21:04 CST 晚间 VLESS 实测截图的品牌，但当前文字资料缺口较大：仅保留 ¥96/年 历史起步价，完整月付套餐、精确月流量及当下官网规则均待核实。",
+    "advantages": [
+      "2026-08-11 21:04 CST 晚间 VLESS 实测截图可作为珍贵的晚高峰时段快照证据"
+    ],
+    "limitations": [
+      "缺少当前官方完整套餐表与月流量数据",
+      "正文与汇总表在客户端及线路名称上存在待对齐项"
+    ],
+    "riskNotes": [
+      "严禁将历史 ¥96/年 起价补全为现行套餐表"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "partial"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "aliases": [
+      "u1s1"
+    ],
+    "slug": "u1s1",
+    "tier": "tier2-standard",
+    "displayOrder": 14,
+    "logo": "/logos/u1s1主图.png",
+    "accentColor": "#14B8A6",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2025,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+    "couponCode": "akaka",
+    "couponRestrictions": "具体优惠规则未公开说明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iplc"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "宣传 2025 年起运营 IPLC 专线与 2000Mbps 带宽；2026-08-11 22:33 CST 晚间实测截图使用 Shadowsocks 协议。",
+    "carrierClaims": [
+      "IPLC 专线（品牌声明）"
+    ],
+    "protocols": [
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、台湾、新加坡、日本、美国",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "2000Mbps 高速带宽（品牌声明，须与单用户实测区分）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "不限设备同时连接",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "clientSupport": [
+      "待核实"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2025年新上线品牌，主打 IPLC 专线与 2000Mbps 带宽口径，月付 ¥20/120GB 起（另有年付 ¥96/60GB月 及 1500GB 大流量档），保留有 2026-08-11 22:33 CST 夜间原始测速图。",
+    "advantages": [
+      "保留 2026-08-11 22:33 CST 晚间实测截图",
+      "不限设备同时连接"
+    ],
+    "limitations": [
+      "2000Mbps 系后端带宽宣传，不能等同于个人终端实际可达下载速度",
+      "文案提及 1000GB 一次性包但价格表未列出该档",
+      "运营时间较短，长期稳定性待观察"
+    ],
+    "riskNotes": [
+      "新品牌建议从 ¥20/月 档起步测试，避免直接长期年付"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "lingmao",
+    "brandName": "灵猫网络",
+    "aliases": [
+      "lingmao",
+      "CivetNet"
+    ],
+    "slug": "lingmao",
+    "tier": "tier2-standard",
+    "displayOrder": 15,
+    "logo": null,
+    "accentColor": "#D97706",
+    "productType": "专属客户端代理服务",
+    "foundedYear": 2025,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://vip01.civetnet.com/#/?code=8MIAyxak",
+    "couponCode": "lmao888 / lingmao（存在冲突）",
+    "couponRestrictions": "顶部标注 lmao888，基础信息栏标注 lingmao（8折，年付小包不适用），存在冲突。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "transit"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "明确自述走中转优化线路（非虚标IEPL/IPLC）；2026-08-11 18:45 CST 实测截图显示 Shadowsocks 协议。",
+    "carrierClaims": [
+      "中转优化线路（品牌声明）"
+    ],
+    "protocols": [
+      "原文未标注（2026-08-11实测图显示 Shadowsocks）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、台湾、日本、美国、新加坡等亚欧美节点",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "不限速（品牌声明）",
+    "trafficMultiplier": "1 倍流量（品牌声明）",
+    "deviceLimit": "不限设备使用",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "官方专属客户端（下载登录即用，不提供订阅链接）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2025年运营的中转优化线路品牌，定位诚实清晰，主打 1 倍流量、不限速、不限设备与专属客户端，年付小包 ¥85/45GB月（折合约¥7.1/月），保留 2026-08-11 18:45 CST 实测图。",
+    "advantages": [
+      "保留 2026-08-11 18:45 CST 傍晚原始测速图",
+      "未夸大专线，定位中转优化且 1 倍流量"
+    ],
+    "limitations": [
+      "优惠码存在 lmao888 与 lingmao 冲突",
+      "月付 Small 为 ¥25/150GB 与头部“19元/月”描述存在冲突",
+      "不提供第三方订阅链接"
+    ],
+    "riskNotes": [
+      "专属客户端无法直接对接 Clash 或软路由"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "jilian",
+    "brandName": "极连云",
+    "aliases": [
+      "jilian"
+    ],
+    "slug": "jilian",
+    "tier": "tier2-standard",
+    "displayOrder": 16,
+    "logo": "/logos/极连云主图.png",
+    "accentColor": "#0284C7",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+    "couponCode": "ji8888",
+    "couponRestrictions": "具体折扣限制未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL 专线，未明写协议但 2026-08-11 22:46 CST 实测截图显示 Shadowsocks。",
+    "carrierClaims": [
+      "IEPL 专线（品牌声明）"
+    ],
+    "protocols": [
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实（未公布完整地区表）",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方客户端"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的 ¥18/月（100GB/月）IEPL 定位品牌，同时支持自研客户端与第三方客户端，明确声明“覆盖常见 AI 工具使用场景”，留有 2026-08-11 22:46 CST 晚间实测截图。",
+    "advantages": [
+      "保留 2026-08-11 22:46 CST 晚间原始测速图",
+      "支持自研与第三方双客户端"
+    ],
+    "limitations": [
+      "缺少多档位完整套餐明细与地区节点清单",
+      "同价格带（18元档）流量较光年梯少 10GB（100GB vs 110GB）"
+    ],
+    "riskNotes": [
+      "AI 工具可用性声明缺少独立逐节点解锁截图验证"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "guangnian",
+    "brandName": "光年梯",
+    "aliases": [
+      "guangnian",
+      "Lightyear"
+    ],
+    "slug": "guangnian",
+    "tier": "tier2-standard",
+    "displayOrder": 17,
+    "logo": "/logos/光年梯主图.png",
+    "accentColor": "#7C3AED",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2025,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+    "couponCode": "gnt6666",
+    "couponRestrictions": "具体折扣限制未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL 专线 + VLESS；2026-08-11 14:38 CST 实测截图显示 Shadowsocks 协议。",
+    "carrierClaims": [
+      "IEPL 专线（品牌声明）"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2025年成立的 ¥18/月（110GB/月）IEPL 方案，支持自研客户端和第三方订阅，保留 2026-08-11 14:38 CST 实测截图。",
+    "advantages": [
+      "保留 2026-08-11 原始测速截图",
+      "同为18元档，流量比极连云多10GB（110GB）",
+      "支持双客户端接入"
+    ],
+    "limitations": [
+      "2025年新品牌，长期稳定性待观察",
+      "完整套餐梯度及地区清单待补充"
+    ],
+    "riskNotes": [
+      "品牌方声明的 VLESS 与 2026-08-11 测试截图显示协议存在差异"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "yifan",
+    "brandName": "一翻云",
+    "aliases": [
+      "yifan",
+      "1fly"
+    ],
+    "slug": "yifan",
+    "tier": "tier2-standard",
+    "displayOrder": 18,
+    "logo": "/logos/1fly_logo.webp",
+    "accentColor": "#059669",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2025,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+    "couponCode": "yfy6666 / 1FLYYUN（存在冲突）",
+    "couponRestrictions": "顶部标注 yfy6666，介绍正文标注 1FLYYUN（9折），存在冲突。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "宣称全节点 IEPL 物理专线 + 原生住宅 IP + 单节点 2Gbps + 晚高峰 0 丢包；2026-08-11 00:21 CST 实测截图显示 Shadowsocks 协议。",
+    "carrierClaims": [
+      "IEPL 物理专线 + 原生住宅 IP（品牌声明）"
+    ],
+    "protocols": [
+      "Hysteria 2（声明）",
+      "VLESS-Reality（声明）",
+      "Shadowsocks（声明与2026-08-11实测图一致）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、日本、美国、新加坡、台湾五地",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "单节点 2Gbps（品牌声明，未独立核实）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "不限设备数量",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "支持 Hysteria2 / VLESS-Reality / SS 多客户端接入"
+    ],
+    "ipTypeClaims": "品牌宣称“原生住宅 IP”（需独立 ASN 与 IPType 库核实）",
+    "introduction": "2025年运营的多协议 IEPL 定位品牌，声明支持 Hysteria 2、VLESS-Reality 与 Shadowsocks，月付 ¥20/150GB 起至 1.2TB，含年付 ¥98/60GB月 及三档永久不限时包，留有 2026-08-11 00:21 CST 实测截图。",
+    "advantages": [
+      "保留 2026-08-11 原始测速截图",
+      "协议矩阵丰富（含 Hysteria 2 与 VLESS-Reality）",
+      "提供不限时一次性流量包，覆盖台湾地区"
+    ],
+    "limitations": [
+      "优惠码存在 yfy6666 与 1FLYYUN 冲突",
+      "“原生住宅 IP”“晚高峰 0 丢包”为品牌自述，未提供晚高峰连续监控与 ASN 证据",
+      "无试用"
+    ],
+    "riskNotes": [
+      "住宅 IP 与物理 IEPL 成本极高，实际是否全节点满足声明需按节点逐一排查"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "sogo",
+    "brandName": "SOGO云",
+    "aliases": [
+      "SOGO 云",
+      "sogo"
+    ],
+    "slug": "sogo",
+    "tier": "tier2-standard",
+    "displayOrder": 19,
+    "logo": "/logos/sogo.webp",
+    "accentColor": "#2563EB",
+    "productType": "专属客户端代理服务",
+    "foundedYear": 2026,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+    "couponCode": "SOGO10000 / sss777（存在冲突）",
+    "couponRestrictions": "正文标注 SOGO10000（9折），汇总表标注 sss777，存在冲突。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl",
+      "three-net-optimization",
+      "bgp"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "宣称全线 IEPL 专线 + 三网 BGP 优化 + VLESS + 15 国覆盖；2026-08-11 18:57 CST 傍晚实测图显示 Shadowsocks 协议。",
+    "carrierClaims": [
+      "三网 BGP 优化（品牌声明）"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states",
+      "korea",
+      "europe",
+      "southeast-asia"
+    ],
+    "regionDetailsVendor": "香港、台湾、日本、新加坡、美国、韩国等15个国家和地区",
+    "nodeCountClaim": "覆盖 15 个国家和地区（本站收录广度领先声明）",
+    "bandwidthClaim": "不限速（品牌声明）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "不限设备数量",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "自研客户端（覆盖 Windows/macOS/iOS/Android/主流软路由，不提供 Clash/Shadowrocket 订阅链接）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "海外团队运营（汇总表标注 2026 年新品牌），主打全线 IEPL + 三网 BGP 优化 + 15 个国家和地区覆盖，年付小包 ¥98/60GB月 起，另有 4 档月付与 4 档不限时包，留有 2026-08-11 18:57 CST 傍晚实测截图。",
+    "advantages": [
+      "保留 2026-08-11 18:57 CST 傍晚原始测速图",
+      "声称覆盖 15 个国家和地区，区域丰富",
+      "自研客户端宣称兼顾桌面/移动及软路由"
+    ],
+    "limitations": [
+      "不提供通用订阅链接，无法使用 Clash Verge Rev/Shadowrocket",
+      "优惠码（SOGO10000 vs sss777）及协议（VLESS vs 截图SS）存在冲突",
+      "无试用"
+    ],
+    "riskNotes": [
+      "软路由端所谓自研支持需向官方确认具体固件架构要求"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "kexin",
+    "brandName": "可信云",
+    "aliases": [
+      "kexin",
+      "Kosing"
+    ],
+    "slug": "kexin",
+    "tier": "tier2-standard",
+    "displayOrder": 20,
+    "logo": null,
+    "accentColor": "#0F766E",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+    "couponCode": "kkk333",
+    "couponRestrictions": "具体折扣限制未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL 专线 + VLESS；2026-08-11 15:32 CST 实测截图显示 Shadowsocks（注：可信云截图底部完整日期未清晰显示，按批次暂记 2026-08-11，待复核）。",
+    "carrierClaims": [
+      "IEPL 专线（品牌声明）"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "支持第三方客户端"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营、¥25/月（150GB/月）的 IEPL + VLESS 方案，最大特征是品牌资料诚实标注“AI 与流媒体目前缺乏统一实测数据，保持中性描述”。",
+    "advantages": [
+      "对 AI 与流媒体数据缺口保持透明诚实态度",
+      "支持第三方客户端",
+      "保留 2026-08-11 批次测速图"
+    ],
+    "limitations": [
+      "可信云测速截图底部完整日期未清晰显示（仅见 15:32:35），属 review-required 待复核项",
+      "缺少完整地区列表与多档周期套餐细节"
+    ],
+    "riskNotes": [
+      "不可将该品牌推导为全面解锁 ChatGPT 或 Netflix"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "review-required"
+  },
+  {
+    "brandId": "sujie",
+    "brandName": "速界",
+    "aliases": [
+      "sujie",
+      "SpeedWorld"
+    ],
+    "slug": "sujie",
+    "tier": "tier2-standard",
+    "displayOrder": 21,
+    "logo": "/logos/sujie_logo.webp",
+    "accentColor": "#3B82F6",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+    "couponCode": "sss1111",
+    "couponRestrictions": "具体折扣限制未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL 专线 + VLESS；2026-08-11 15:39 CST 实测截图显示 Shadowsocks 协议。",
+    "carrierClaims": [
+      "IEPL 专线（品牌声明）"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的 ¥25/月（150GB/月）IEPL 品牌，是 25 元档中明确围绕 ChatGPT/Claude/Gemini 生产力场景定位的服务，同时声明“AI 可用性受 IP、地区和平台规则影响，不承诺永久稳定”。留有 2026-08-11 15:39 CST 实测截图。",
+    "advantages": [
+      "保留 2026-08-11 原始测速图",
+      "AI 场景定位明确且附带合理免责说明",
+      "自研+第三方双客户端"
+    ],
+    "limitations": [
+      "缺少按地区划分的逐项 AI 解锁实测矩阵",
+      "完整套餐梯度与地区清单待补充"
+    ],
+    "riskNotes": [
+      "协议声明与测速图存在 VLESS/SS 差异，选购前需核实"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "shanyue",
+    "brandName": "闪跃",
+    "aliases": [
+      "shanyue",
+      "FlashLeap"
+    ],
+    "slug": "shanyue",
+    "tier": "tier2-standard",
+    "displayOrder": 22,
+    "logo": null,
+    "accentColor": "#6366F1",
+    "productType": "专属客户端代理服务",
+    "foundedYear": null,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+    "couponCode": "shanyue",
+    "couponRestrictions": "8折，仅限闪动/飞跃/瞬移/跃迁月付档，年付版不适用。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iplc"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "品牌声明“顶级 IPLC 纯专线 + 骨干网接入”，未公布协议，无 2026-08-11 原始测速图。",
+    "carrierClaims": [
+      "骨干网接入 + 纯 IPLC 专线（品牌声明）"
+    ],
+    "protocols": [
+      "原文未标注"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "香港、日本、美国、台湾、新加坡",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "官方专属客户端（下载登录即用，不提供订阅链接）"
+    ],
+    "ipTypeClaims": "原生 IP（品牌声明）",
+    "introduction": "定位偏高端的纯 IPLC 专线专属客户端机场，提供年付 ¥96/60GB月及闪动（¥24/150G）至跃迁（¥134/1000G）4档月付套餐，适用 8 折优惠码 shanyue（年付除外）。",
+    "advantages": [
+      "月付阶梯清晰，月付可使用8折优惠码"
+    ],
+    "limitations": [
+      "无 2026-08-11 原始测速截图",
+      "不提供第三方订阅链接",
+      "协议未知"
+    ],
+    "riskNotes": [
+      "2026-10-19 测速为非晚高峰文字记录，缺少晚高峰连续监控数据"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "quanqiu",
+    "brandName": "全球云",
+    "aliases": [
+      "quanqiu",
+      "GlobalCloud"
+    ],
+    "slug": "quanqiu",
+    "tier": "tier2-standard",
+    "displayOrder": 23,
+    "logo": "/logos/全球云主图.png",
+    "accentColor": "#0891B2",
+    "productType": "专属客户端代理服务",
+    "foundedYear": 2026,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+    "couponCode": "qq88 / qqy7777（存在冲突）",
+    "couponRestrictions": "正文标注 qq88（8折），汇总表标注 qqy7777，存在冲突。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iplc",
+      "iepl",
+      "bgp"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "同时使用“IPLC/IEPL专线中转”与“BGP智能优化”套餐命名；2026-08-11 15:50 CST 实测截图显示 Shadowsocks 协议。",
+    "carrierClaims": [
+      "2Gbps+ 带宽资源、BGP 智能优化（品牌声明）"
+    ],
+    "protocols": [
+      "Trojan（品牌声明）",
+      "Shadowsocks（品牌声明与2026-08-11实测图一致）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "号称覆盖全球 60+ 节点（详细地区全表待补）",
+    "nodeCountClaim": "60+（品牌声明）",
+    "bandwidthClaim": "2Gbps+ 带宽资源（品牌声明）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": false,
+    "clientSupport": [
+      "专属客户端（不提供订阅链接）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2026年新品牌（汇总表记录），主打 60+ 全球节点、Trojan/SS 双协议与 2Gbps+ 带宽声明，提供年付 ¥99/59G月、4档 BGP 智能优化月付、3档不限时包及 ¥680 独享定制，留有 2026-08-11 15:50 CST 实测截图。",
+    "advantages": [
+      "保留 2026-08-11 原始测速图",
+      "套餐体系齐全（含不限时与独享定制）"
+    ],
+    "limitations": [
+      "优惠码（qq88 vs qqy7777）存在冲突",
+      "起步价栏写 ¥20/月起，未计入 ¥99/年 轻量版",
+      "专属客户端不支持第三方订阅"
+    ],
+    "riskNotes": [
+      "60+ 节点的全地区明细与晚高峰稳定性待补充验证"
+    ],
+    "sources": [
+      "src-brand-list",
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "mixed-measured-and-vendor"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "aliases": [
+      "shandianshu"
+    ],
+    "slug": "shandianshu",
+    "tier": "tier2-standard",
+    "displayOrder": 24,
+    "logo": null,
+    "accentColor": "#EAB308",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+    "couponCode": "sd88",
+    "couponRestrictions": "季付及以上 7 折。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL + VLESS，属 5.6 元档极限平价规格，缺少实测截图与地区节点列表。",
+    "carrierClaims": [],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的极限平价档（年付约 ¥5.6/月、60GB/月）IEPL+VLESS 方案，支持自研与第三方订阅，但缺少完整套餐表与测速证据。",
+    "advantages": [
+      "极低年付入门成本",
+      "支持双客户端"
+    ],
+    "limitations": [
+      "无测速截图与地区列表",
+      "与大佬云、云界线、榴莲云、环球梯参数规格几乎完全重合"
+    ],
+    "riskNotes": [
+      "平价年付套餐缺乏单月试用档时，请充分评估长期稳定性风险"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "aliases": [
+      "yunjiexian"
+    ],
+    "slug": "yunjiexian",
+    "tier": "tier2-standard",
+    "displayOrder": 25,
+    "logo": null,
+    "accentColor": "#64748B",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+    "alternateAffiliateUrls": [
+      "https://qwerty.yunjiexianaff.com/?code=HBaZ91c6"
+    ],
+    "couponCode": "yjx888",
+    "couponRestrictions": "季付及以上 7 折；推广链接存在两版邀请码且均缺少 # 路由符号，打开前需核对跳转有效性。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL + VLESS，与 5.6 元档同组品牌规格一致，无实测证据。",
+    "carrierClaims": [],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的 ¥5.6/月档 IEPL+VLESS 品牌，显著特点是原始资料中出现两个不同推广码（aycnwNUi 与 HBaZ91c6）且 URL 均缺少 `#`，已于链接审计中完整保留并标注异常。",
+    "advantages": [
+      "年付折算价格极低",
+      "双客户端兼容"
+    ],
+    "limitations": [
+      "推广链接格式异常（缺 #）且存在双邀请码冲突",
+      "无测速截图与地区节点详情"
+    ],
+    "riskNotes": [
+      "注册前请确认推广链接可正常跳转落地页"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "conflict"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "aliases": [
+      "liulianyun"
+    ],
+    "slug": "liulianyun",
+    "tier": "tier2-standard",
+    "displayOrder": 26,
+    "logo": null,
+    "accentColor": "#CA8A04",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+    "couponCode": "ll88",
+    "couponRestrictions": "季付及以上 7 折；注意推广域名与 `#` 之间缺少 `/`。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL 专线，但品牌资料未统一提供传输协议类型。",
+    "carrierClaims": [],
+    "protocols": [
+      "未知（品牌资料未统一提供）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的 ¥5.6/月档 IEPL 品牌，是同规格组中唯一未明确标明协议类型的品牌，缺省协议与实测数据。",
+    "advantages": [
+      "极低年付门槛",
+      "支持自研与第三方订阅"
+    ],
+    "limitations": [
+      "协议类型未明",
+      "无实测截图、无地区节点清单"
+    ],
+    "riskNotes": [
+      "若需明确支持 VLESS/Mihomo 的客户端兼容性，建议优先核实后再购"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "aliases": [
+      "shenxing"
+    ],
+    "slug": "shenxing",
+    "tier": "tier2-standard",
+    "displayOrder": 27,
+    "logo": null,
+    "accentColor": "#0284C7",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+    "couponCode": "xs0077",
+    "couponRestrictions": "新用户 7 折。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL + VLESS，年付约 ¥14/月 120GB/月，定位介于 5.6元档与 20元档之间。",
+    "carrierClaims": [],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的中等流量年付方案（¥14/月折算，120GB/月，是5.6元档60GB的两倍），提供新用户 7 折优惠码 xs0077。",
+    "advantages": [
+      "中等流量档位（120GB/月）填充价格空白",
+      "双客户端兼容"
+    ],
+    "limitations": [
+      "缺少月付价格档与实测测速数据"
+    ],
+    "riskNotes": [
+      "缺少地区覆盖与实际延迟证据，建议购买前确认试用或月付选项"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "aliases": [
+      "huanqiuti"
+    ],
+    "slug": "huanqiuti",
+    "tier": "tier2-standard",
+    "displayOrder": 28,
+    "logo": null,
+    "accentColor": "#4F46E5",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2024,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+    "couponCode": "HQ66",
+    "couponRestrictions": "季付及以上 7 折；推广链接缺少 `#` 路由符号。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL + VLESS，规格与大佬云、闪电鼠等 5.6元档重合，无实测证据。",
+    "carrierClaims": [],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研客户端",
+      "第三方订阅导入"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2024年运营的 ¥5.6/月档 IEPL+VLESS 方案，同样存在推广链接缺少 `#` 的格式差异，缺省独立测速资料。",
+    "advantages": [
+      "低入门年付价格",
+      "双客户端兼容"
+    ],
+    "limitations": [
+      "推广链接格式异常（缺 #）",
+      "缺少测速与地区节点细节"
+    ],
+    "riskNotes": [
+      "同档位同质化严重，注意链接有效性"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云 (LadderCloud)",
+    "aliases": [
+      "tiziyun",
+      "LadderCloud",
+      "梯子云"
+    ],
+    "slug": "tiziyun",
+    "tier": "tier2-standard",
+    "displayOrder": 29,
+    "logo": "/logos/梯子云256x256.png",
+    "accentColor": "#2563EB",
+    "productType": "商业代理订阅与自研客户端服务",
+    "foundedYear": 2025,
+    "serviceStatus": "documented-vendor",
+    "officialWebsite": null,
+    "affiliateUrl": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+    "couponCode": "tiziyun",
+    "couponRestrictions": "具体折扣未标明。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "声明 IEPL + VLESS，60+节点、2Gbps+独立带宽与 500Mbps 级高峰冗余，同时支持自研一键客户端与通用订阅。",
+    "carrierClaims": [
+      "海外专业技术团队常驻维护、500Mbps 高峰冗余（品牌声明）"
+    ],
+    "protocols": [
+      "VLESS（品牌声明）"
+    ],
+    "regions": [
+      "hong-kong",
+      "japan",
+      "singapore",
+      "united-states",
+      "taiwan"
+    ],
+    "regionDetailsVendor": "香港、日本、新加坡、美国、台湾等核心枢纽（60+节点声明）",
+    "nodeCountClaim": "60+（品牌声明）",
+    "bandwidthClaim": "2Gbps+ 独立带宽含 500Mbps 高峰冗余（品牌声明，未独立实测）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": true,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "自研全平台客户端（一键登录）",
+      "通用订阅（Clash/Shadowrocket等）"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2025年运营、同时提供“全平台一键登录自研客户端”与“通用订阅”的双模式 IEPL 机场，起步年付约 ¥7.4/月（60GB/月），重点面向不想折腾但保留未来迁移到 Clash 自由度的新手。",
+    "advantages": [
+      "同时提供零门槛自研端与通用订阅",
+      "覆盖五大亚美核心枢纽且明确声明高峰冗余思路"
+    ],
+    "limitations": [
+      "缺少 2026-08-11 实测测速截图",
+      "“完美解锁”属于品牌宣传，应按未实测谨慎对待"
+    ],
+    "riskNotes": [
+      "2Gbps+ 独立带宽与高峰冗余缺乏第三方压力测试验证"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "vendor"
+  },
+  {
+    "brandId": "lingdong",
+    "brandName": "灵动云",
+    "aliases": [
+      "lingdong"
+    ],
+    "slug": "lingdong",
+    "tier": "tier3-supplement",
+    "displayOrder": 30,
+    "logo": "/logos/灵动云256x256.png",
+    "accentColor": "#0EA5E9",
+    "productType": "商业代理订阅服务",
+    "foundedYear": 2025,
+    "serviceStatus": "historical-record",
+    "officialWebsite": null,
+    "affiliateUrl": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+    "couponCode": null,
+    "couponRestrictions": "优惠码尚未核实；推广地址来自 2026-08-09 历史记录，不保证当前有效。",
+    "paymentMethods": [
+      "支付宝",
+      "USDT（微信需客服）"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "2025年开业专线机场；历史资料截图标注 IEPL，实际测试显示 VLESS（站点文案混提 VLESS/Trojan）。",
+    "carrierClaims": [
+      "珠海联通9Gbps测试后端记录"
+    ],
+    "protocols": [
+      "VLESS（2026-07-20/21实测）",
+      "Trojan（站点文案混提）"
+    ],
+    "regions": [
+      "hong-kong",
+      "taiwan",
+      "japan",
+      "singapore",
+      "united-states"
+    ],
+    "regionDetailsVendor": "含香港、台湾、新加坡、日本、美国等60节点测试记录",
+    "nodeCountClaim": "60节点（实测样本）",
+    "bandwidthClaim": "不限速（历史声明）",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "不限设备（历史声明）",
+    "proprietaryClient": null,
+    "thirdPartySubscription": true,
+    "clientSupport": [
+      "待核实具体第三方软件列表"
+    ],
+    "ipTypeClaims": "台湾落地实测被识别偏欧（NF/D+ 识别为 ES 西班牙）",
+    "introduction": "来自 2026-08-09 历史品牌库记录的补充品牌。完整保留 29 项多周期套餐（拂风/驭浪/破晓/凌霄月付至三年付、穿云年付、三档一次性包及 ¥620 定制流量遮挡项），以及 2026-07-20/21 珠海联通 9Gbps 60节点测速与解锁真实异常记录。",
+    "advantages": [
+      "具备罕见的60测速/60解锁真实异常记录（OpenAI 各区基本全解锁）",
+      "完整多付费周期（月/季/半/年/2年/3年）"
+    ],
+    "limitations": [
+      "TikTok 多节点失败、新加坡/台湾 YouTube 送中、美国01整节点失败、台湾 NF/D+ 误识为 ES",
+      "HTTPS 延迟偏高",
+      "至尊私人定制流量被截图遮挡",
+      "历史资料（2026-08-09）后尚缺近期复测"
+    ],
+    "riskNotes": [
+      "必须如实披露其流媒体与个别节点失败历史记录，不得仅展示 OpenAI 亮点"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-08-09",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "historical"
+  },
+  {
+    "brandId": "langwang",
+    "brandName": "浪网 (WaveNet)",
+    "aliases": [
+      "langwang",
+      "WaveNet",
+      "浪网"
+    ],
+    "slug": "langwang",
+    "tier": "tier3-supplement",
+    "displayOrder": 31,
+    "logo": null,
+    "accentColor": "#1E40AF",
+    "productType": "商业代理订阅服务",
+    "foundedYear": null,
+    "serviceStatus": "historical-record",
+    "officialWebsite": null,
+    "affiliateUrl": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+    "couponCode": null,
+    "couponRestrictions": "优惠码尚未核实；推广链接来自 2026-08-09 历史资料。",
+    "paymentMethods": [
+      "待核实"
+    ],
+    "claimedNetworkTypes": [
+      "iepl"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "历史截图标注 IEPL 专线，未提供可比的逐地区测速，也缺协议与客户端字段。",
+    "carrierClaims": [],
+    "protocols": [
+      "待核实"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实（未提供节点地区列表）",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "clientSupport": [
+      "待核实"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2026-08-09 历史资料收录品牌，截图定位 IEPL 专线，覆盖入门、进阶、高端、商业（月付至三年付）、年付标准、三档一次性流量包及定制线路。入门档流量字段标注“截150G”（原截图部分遮挡）。",
+    "advantages": [
+      "套餐覆盖个人入门至 2000GB/月 商业与定制线路"
+    ],
+    "limitations": [
+      "入门档流量存在截图遮挡（标注“截150G”）",
+      "缺少逐地区测速、AI/流媒体解锁、协议、设备限制及支付方式"
+    ],
+    "riskNotes": [
+      "未实测品牌严禁自行补写速度或延迟数字"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-08-09",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "historical"
+  },
+  {
+    "brandId": "edgenova",
+    "brandName": "边缘节点 (EdgeNova)",
+    "aliases": [
+      "edgenova",
+      "EdgeNova",
+      "边缘节点"
+    ],
+    "slug": "edgenova",
+    "tier": "tier3-supplement",
+    "displayOrder": 32,
+    "logo": "/logos/edgenova_logo.webp",
+    "accentColor": "#0F172A",
+    "productType": "商业代理订阅服务",
+    "foundedYear": null,
+    "serviceStatus": "historical-record",
+    "officialWebsite": null,
+    "affiliateUrl": "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG",
+    "couponCode": "TH888",
+    "couponRestrictions": "8 折（2026-08-09 历史记录）。",
+    "paymentMethods": [
+      "支付宝",
+      "微信",
+      "USDT"
+    ],
+    "claimedNetworkTypes": [
+      "direct",
+      "iplc"
+    ],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "历史资料定位“高速直连 / IPLC / 多线路自动分配”，无逐地区测速及 AI/流媒体独立测试。",
+    "carrierClaims": [
+      "多线路自动分配（品牌声明）"
+    ],
+    "protocols": [
+      "待核实"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "待核实",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "clientSupport": [
+      "待核实"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "2026-08-09 历史记录收录品牌，定位高速直连与 IPLC 多线路自动分配，提供限时月付/年付及极界·标准/进阶/高级/极限（月/季/半/年付共 18 个价格档）。",
+    "advantages": [
+      "支持支付宝、微信及 USDT 支付",
+      "多档位周期选择清晰"
+    ],
+    "limitations": [
+      "未提供逐地区测速数据",
+      "未提供 AI 与流媒体逐项测试结果，不能自动推断支持"
+    ],
+    "riskNotes": [
+      "高速直连与 IPLC 混述且无独立测速，建议补充核实后再长期订阅"
+    ],
+    "sources": [
+      "src-brand-list"
+    ],
+    "verifiedAt": "2026-08-09",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "historical"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "aliases": [
+      "kuaili"
+    ],
+    "slug": "kuaili",
+    "tier": "tier3-archive-only",
+    "displayOrder": 33,
+    "logo": "/logos/kuaili_logo.png",
+    "accentColor": "#EA580C",
+    "productType": "历史测速档案品牌（无商业资料）",
+    "foundedYear": null,
+    "serviceStatus": "archive-only",
+    "officialWebsite": null,
+    "affiliateUrl": null,
+    "couponCode": null,
+    "couponRestrictions": "推广清单未收录本品牌，无注册推广链接，仅保留纯技术档案页。",
+    "paymentMethods": [],
+    "claimedNetworkTypes": [],
+    "verifiedNetworkTypes": [],
+    "routeClaimSummary": "仅在 2026-08-11 实测资料包中存在节点测速截图（19:52:22 CST，VLESS，珠海联通 9Gbps 后端），缺少商家宣传线路与套餐文档。",
+    "carrierClaims": [
+      "测试后端：珠海联通 9Gbps"
+    ],
+    "protocols": [
+      "VLESS（2026-08-11实测图显示）"
+    ],
+    "regions": [],
+    "regionDetailsVendor": "以原始测速截图内节点为准，未整理地区文字清单",
+    "nodeCountClaim": "待核实",
+    "bandwidthClaim": "待核实",
+    "trafficMultiplier": "待核实",
+    "deviceLimit": "待核实",
+    "proprietaryClient": null,
+    "thirdPartySubscription": null,
+    "clientSupport": [
+      "待核实"
+    ],
+    "ipTypeClaims": "待核实",
+    "introduction": "在 2026-08-11 实测资料包中留存有原始 PNG 测速截图（19:52:22 CST，VLESS 协议）及 Logo 素材，但未出现在推广机场品牌清单中。本站遵循资料真实性原则保留其纯档案页，不编造价格或假跳转链接。",
+    "advantages": [
+      "保留 2026-08-11 19:52 CST 晚间时段 VLESS 实测截图"
+    ],
+    "limitations": [
+      "缺少套餐价格、官网入口、运营年份、客服规则与线路声明"
+    ],
+    "riskNotes": [
+      "纯档案记录，不构成购买推荐"
+    ],
+    "sources": [
+      "src-speedtest-2026-08-11"
+    ],
+    "verifiedAt": "2026-08-11",
+    "updatedAt": "2026-11-28",
+    "dataStatus": "partial"
+  }
+]

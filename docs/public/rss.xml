@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>网络线路｜IEPL/IPLC专线、全球节点与机场评测</title>
+  <link>https://wangluoxianlu.biz/</link>
+  <description>网络线路技术百科、全球节点数据库与机场品牌透明度档案</description>
+  <language>zh-CN</language>
+  <lastBuildDate>Sat, 28 Nov 2026 09:58:38 GMT</lastBuildDate>
+  <item>
+    <title>2026 机场品牌独立深度评测中心｜商业展示与独立实测分离档案库</title>
+    <link>https://wangluoxianlu.biz/reviews/</link>
+    <guid>https://wangluoxianlu.biz/reviews/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>集中索引全站 11 家第一梯队已完成独立深度评测的机场品牌（含光速云万字级档案），严格分离商业推广展示顺序与客观网络实测证据，清晰列示其余 22 家待扩展品牌的真实档案状态。</description>
+  </item>
+  <item>
+    <title>大佬云怎么样？2026 独立深度评测｜¥5.6极限平价 IEPL 规格群、跨品牌重合度与零截图风险</title>
+    <link>https://wangluoxianlu.biz/reviews/dalaoyun/</link>
+    <guid>https://wangluoxianlu.biz/reviews/dalaoyun/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度独立评测大佬云（2024年记录）：拆解其年付 ¥67.2（折合 ¥5.6/月 60GB）+ 季度起 7 折低门槛特性，重点审计其与闪电鼠、云界线、榴莲云、环球梯参数高度雷同现象及“0 张截图/缺独立月付”潜在风险。</description>
+  </item>
+  <item>
+    <title>飞猫云怎么样？2026 独立深度评测｜专属客户端模式边界、08-11 测速异常与防样图混用说明</title>
+    <link>https://wangluoxianlu.biz/reviews/feimao/</link>
+    <guid>https://wangluoxianlu.biz/reviews/feimao/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度独立评测飞猫云（2023年记录）：优先拆解其“仅专属官方客户端（无第三方Clash订阅）”操作限制，审计 2026-08-11 08:52 测速原图速度列异常，严正划清设计示例 UI 模板与真测速数据边界，解析 7 档套餐与适用人群。</description>
+  </item>
+  <item>
+    <title>Firefly 萤火虫怎么样？2026 独立深度评测｜26项全周期价格归并、双邀请码与专属端限制</title>
+    <link>https://wangluoxianlu.biz/reviews/firefly/</link>
+    <guid>https://wangluoxianlu.biz/reviews/firefly/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度独立评测 Firefly（萤火虫）：归并品牌清单主条与 2026-08-09 历史记录全部资料，详析 Lite/Plus/Blaze/Nova 月付至三年付共 26 项透明周期定价及支付特征（不含微信），重点剖析 2026-10 转为仅限官方专属端且缺失实测截图的风险边界。</description>
+  </item>
+  <item>
+    <title>光速云怎么样？2026 万字级独立深度评测｜三网62/70节点实测拆解、套餐性价比、协议冲突与选购建议</title>
+    <link>https://wangluoxianlu.biz/reviews/guangsu/</link>
+    <guid>https://wangluoxianlu.biz/reviews/guangsu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>对第一商业主推品牌光速云进行全面独立深度评测（约1万字）：客观披露自2020年运营背景、7档套餐每GB精确成本与AMM优惠条件、IEPL/IPLC/隧道中转及SS/VLESS混述真相、2026-08-19三网62节点与70节点原图优缺点、Gemini与送中漂移限制及同价位横向对比。</description>
+  </item>
+  <item>
+    <title>暮光加速怎么样？2026 独立深度评测｜9档套餐架构、BGP智能调度与“零实测截图”风险剖析</title>
+    <link>https://wangluoxianlu.biz/reviews/muguang/</link>
+    <guid>https://wangluoxianlu.biz/reviews/muguang/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>独立评测暮光加速（2023年记录）：详尽解构其从基础版 ¥20/120G 至至尊版 ¥180/1500G、永久包及 ¥600 独享定制的 9 项完整套餐体系，并实事求是揭露当前存在“0 张原始测速图片、协议/第三方兼容未披露、优惠码 muguang5555 文档矛盾”三大待核实项。</description>
+  </item>
+  <item>
+    <title>微风网络怎么样？2026 独立深度评测｜07-19 VLESS 实测解析、起价冲突与不限时档分析</title>
+    <link>https://wangluoxianlu.biz/reviews/weifeng/</link>
+    <guid>https://wangluoxianlu.biz/reviews/weifeng/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>独立评测微风网络（2023年记录）：核验原始“微风-节点测速实测.png”（2026-07-19 18:38 珠海联通 9Gbps VLESS 50 节点全记录），澄清起价 ¥7 与 ¥11 摘要冲突，对比清风年付至御风月付及信风/长风不限时套餐，评估其真实适配人群。</description>
+  </item>
+  <item>
+    <title>唯兔云怎么样？2026 独立深度评测｜全线 1× 不限设备、BGP-IEPL 实测与文档错位修正</title>
+    <link>https://wangluoxianlu.biz/reviews/weitu/</link>
+    <guid>https://wangluoxianlu.biz/reviews/weitu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度独立评测唯兔云（2023年记录）：核实其 10 项高性价比套餐（¥19.9/150G 月付、¥79.9 限量年付及三档永久包）、第三方客户端支持与全线 1 倍流量规则，剖析 2026-08-11 截图节点命名 BGP-IEPL 与原表与宇宙云错位填入的历史修正记录。</description>
+  </item>
+  <item>
+    <title>无忧链接怎么样？2026 独立深度评测｜07-18 晚高峰双截图实证与 2026-10 专属端重大变更</title>
+    <link>https://wangluoxianlu.biz/reviews/wuyou/</link>
+    <guid>https://wangluoxianlu.biz/reviews/wuyou/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>独立深度评测无忧链接（2025年记录）：重点还原全站极其稀缺的“2026-07-18 21:40 晚高峰实测 + 21:47 50节点御三家全解锁双截图”，深度评估全线 1× 不限设备、¥19 起月付优势，并重点警告 2026-10 转为仅限官方专属端对软路由用户的影响。</description>
+  </item>
+  <item>
+    <title>小明Cloud怎么样？2026 独立深度评测｜超低价三网声明、365天总量陷阱与重复数据警示</title>
+    <link>https://wangluoxianlu.biz/reviews/xiaoming/</link>
+    <guid>https://wangluoxianlu.biz/reviews/xiaoming/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>独立深度评测小明Cloud（2024年记录）：拆解其极低价月付 ¥5/600GB 与上游三网线路宣传（Gomami/DMIT/NEBURST），严正揭露“365天-600G/2000G 全年总流量池非月重置”机制及“2026-10-19 文字测速表与光速云 100% 雷同 + 0 张独立截图”核心审计警示。</description>
+  </item>
+  <item>
+    <title>星岛梦怎么样？2026 独立深度评测｜2020同期老牌、韩国/东南亚覆盖与 01:48 凌晨实测分析</title>
+    <link>https://wangluoxianlu.biz/reviews/xingdaomeng/</link>
+    <guid>https://wangluoxianlu.biz/reviews/xingdaomeng/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>独立深度评测星岛梦（2020年记录）：对比其与光速云同期老牌运营历史、罕见涵盖韩国及东南亚地区、全节点 1× 流量不限设备与第三方订阅支持，实事求是拆解 2026-08-11 01:48 凌晨实测截图局限及 SS vs Trojan 协议文本差异。</description>
+  </item>
+  <item>
+    <title>隐形人怎么样？2026 独立深度评测｜高价企业 IPLC 宣传、专属端限制与双文档冲突审计</title>
+    <link>https://wangluoxianlu.biz/reviews/yinxingren/</link>
+    <guid>https://wangluoxianlu.biz/reviews/yinxingren/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>独立评测隐形人（2024年记录）：深度审查其主打企业级 IPLC（月付白银 ¥24 起至王者定制 ¥680）的真实价目与 1 小时修复承诺，严正披露当前“0 张测速截图 + 仅专属客户端 + 入门流量(100G/144G)及优惠码(yxr888/moon80)双冲突”问题。</description>
+  </item>
+  <item>
+    <title>自研专属客户端 vs 第三方通用订阅：新手易用性与长期自由度深度比较（2026）</title>
+    <link>https://wangluoxianlu.biz/brands/articles/proprietary-client-vs-third-party-pros-cons/</link>
+    <guid>https://wangluoxianlu.biz/brands/articles/proprietary-client-vs-third-party-pros-cons/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面解剖商业机场生态中“仅官方专属客户端（免配即用）”与“支持 Clash/Shadowrocket 第三方通用订阅”两大路线的核心利弊、跨平台限制、迁移锁定成本及全库代表品牌划分。</description>
+  </item>
+  <item>
+    <title>如何核实机场官网真伪与运营年限？五步防钓鱼与历史档案验证（2026）</title>
+    <link>https://wangluoxianlu.biz/brands/articles/verify-founded-year-and-official-domain/</link>
+    <guid>https://wangluoxianlu.biz/brands/articles/verify-founded-year-and-official-domain/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>揭秘高仿山寨机场官网（克隆页面、搜狗/谷歌竞价钓鱼）的识别破绽，解释为什么在库部分品牌缺少可靠一级根域名而只能标注“待核实”，并教用户用历史快照与证据对照辨别真假运营年限。</description>
+  </item>
+  <item>
+    <title>Clash Verge Rev TUN 模式与 Service Mode 开启排障教程（2026）</title>
+    <link>https://wangluoxianlu.biz/clients/articles/clash-verge-rev-tun-setup/</link>
+    <guid>https://wangluoxianlu.biz/clients/articles/clash-verge-rev-tun-setup/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>详细实操指引如何在 Windows 与 macOS 上正确安装 Clash Verge Rev 系统服务模式（Service Mode）、开启 TUN 虚拟网卡以接管命令行终端与非代理兼容客户端，以及权限报错全套恢复步骤。</description>
+  </item>
+  <item>
+    <title>Mihomo 与停更原版 Clash 核心有何区别？（2026）｜协议支持、安全风险与平滑迁移指南</title>
+    <link>https://wangluoxianlu.biz/clients/articles/mihomo-vs-legacy-clash-migration/</link>
+    <guid>https://wangluoxianlu.biz/clients/articles/mihomo-vs-legacy-clash-migration/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>梳理自原版 Clash / Clash for Windows 删库停更以来的核心演进，对比现代继承内核 Mihomo (Clash.Meta) 对 VLESS-Reality、Hysteria 2 与多核路由的支持差异，并提供按操作系统平替的安全迁移方案（含 Mihomo Party 维护状态提醒）。</description>
+  </item>
+  <item>
+    <title>订阅更新成功但节点列表为空或仅有提示节点怎么办？（2026）｜五项排查与恢复流程</title>
+    <link>https://wangluoxianlu.biz/guides/articles/subscription-update-empty-nodes-fix/</link>
+    <guid>https://wangluoxianlu.biz/guides/articles/subscription-update-empty-nodes-fix/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>解决机场订阅返回 HTTP 200 未报错却“节点列表空白、全变广告提示行或仅剩到期提醒”的高发痛点，拆解格式错配、User-Agent 识别、套餐到期及浏览器打开返回 Base64 等五类原因。</description>
+  </item>
+  <item>
+    <title>如何确认代理与分流设置已经真正生效？（2026）｜Connections 日志与双 IP 验证四步法</title>
+    <link>https://wangluoxianlu.biz/guides/articles/verify-proxy-effective-checklist/</link>
+    <guid>https://wangluoxianlu.biz/guides/articles/verify-proxy-effective-checklist/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>新手配完 Clash Verge Rev、Shadowrocket 或 sing-box 后，如何不靠主观感觉、通过客户端实时 Connections 连接追踪和“国内直连/海外节点”双边 IP 核验确认分流 rules 已真实准确工作。</description>
+  </item>
+  <item>
+    <title>为什么电信、联通、移动测试同一条机场线路结果差距巨大？（2026）</title>
+    <link>https://wangluoxianlu.biz/network/articles/carrier-differences-telecom-unicom-cmcc/</link>
+    <guid>https://wangluoxianlu.biz/network/articles/carrier-differences-telecom-unicom-cmcc/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>用光速云 2026-08-19 长沙电信、广西移动、河北联通三网同批 62 节点真实对比截图，剖析国内“第一段省网跨网接入”、“BGP 入口覆盖缺失”与运营商国际特性对体验产生的决定性反差。</description>
+  </item>
+  <item>
+    <title>延迟低是否一定下载速度快？从 BDP 带宽延迟积、隐性丢包与并发线程数拆解真相</title>
+    <link>https://wangluoxianlu.biz/network/articles/latency-vs-throughput-bandwidth/</link>
+    <guid>https://wangluoxianlu.biz/network/articles/latency-vs-throughput-bandwidth/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>用物理网络通信原理讲解为什么“延迟（RTT ms）”和“最大带宽（Mbps）”并非正比关系，拆解高延迟环境下 2% 隐性丢包如何通过 BDP 瞬间腰斩 1000M 宽带，以及 32 线程测速图与真实单线程 4K 看片的差异。</description>
+  </item>
+  <item>
+    <title>100GB、300GB 与 500GB 套餐够用多久？（2026）｜真实上网耗流模型与倍率成本换算</title>
+    <link>https://wangluoxianlu.biz/pricing/articles/100gb-vs-300gb-vs-500gb/</link>
+    <guid>https://wangluoxianlu.biz/pricing/articles/100gb-vs-300gb-vs-500gb/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>通过客观数据测算日常办公、AI 编程对话、YouTube 1080p/4K 视频播放及多设备家庭共享的实际月消耗流量，帮用户精准匹配 100GB 入门、300GB 中档还是 500GB+ 大流量档位，避免“买大浪费”或“月初断流”。</description>
+  </item>
+  <item>
+    <title>20元以内月付机场怎么选？（2026）｜门槛条件、真月付清单与低价防坑指南</title>
+    <link>https://wangluoxianlu.biz/pricing/articles/under-20-yuan-monthly-guide/</link>
+    <guid>https://wangluoxianlu.biz/pricing/articles/under-20-yuan-monthly-guide/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>严格剥离“年付折合月均”的伪月付干扰，盘点全库真正支持单月付款且控制在 ¥20 以内的在库品牌（唯兔云、极连云、光年梯、无忧链接、暮光加速、一翻云、小明Cloud），解析各自取舍条件与避坑要点。</description>
+  </item>
+  <item>
+    <title>同价位机场怎么比较？从单GB成本、倍率、实测与设备数四步对比（2026）</title>
+    <link>https://wangluoxianlu.biz/recommend/articles/how-to-compare-same-price-airports/</link>
+    <guid>https://wangluoxianlu.biz/recommend/articles/how-to-compare-same-price-airports/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>当面临两家均在 ¥18–¥25/月 同等预算区间的机场品牌时，手把手教你用“实算每GB净价、流量倍率、有效实测截图时点与设备并发自由度”四步剔除水分、客观二选一。</description>
+  </item>
+  <item>
+    <title>机场节点数量越多越好吗？（2026）｜从 23 条原始实测图剖析有效可用率与凑数陷阱</title>
+    <link>https://wangluoxianlu.biz/recommend/articles/node-count-vs-actual-quality/</link>
+    <guid>https://wangluoxianlu.biz/recommend/articles/node-count-vs-actual-quality/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>结合全库 23 条标准原始测速快照，用事实数据揭开“80个全绿节点 vs 20个稳健骨干”的真相——看懂凑数冷门边缘国家 0B 失效率、1号节点过载现象及如何评估真正的路线冗余能力。</description>
+  </item>
+  <item>
+    <title>机场官网或面板打不开怎么办？（2026）｜区分临时维护、域名被墙与疑似停运判断框架</title>
+    <link>https://wangluoxianlu.biz/risk/articles/airport-maintenance-vs-exit-scam/</link>
+    <guid>https://wangluoxianlu.biz/risk/articles/airport-maintenance-vs-exit-scam/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>当购买的机场网站官网打不开或登录出错时，教用户不慌不盲信小道消息，通过“数据通道与控制面板解耦核验”、“订阅接口返回值检测”与“应急备用切换动作”精准分辨临时维护、域名阻断与真实停止运营。</description>
+  </item>
+  <item>
+    <title>机场订阅链接泄露有什么安全风险？（2026）｜即时重置步骤与消费凭证保留规范</title>
+    <link>https://wangluoxianlu.biz/risk/articles/subscription-leak-and-payment-records/</link>
+    <guid>https://wangluoxianlu.biz/risk/articles/subscription-leak-and-payment-records/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>详尽拆解把带 Token 密钥的机场订阅 URL 随手发群、贴在 GitHub 或传进未核实“在线免费订阅转换网站”引发的三大严重后果（流量偷跑、设备超限封号、账号关联泄密），并附一分钟后台重置防漏及预付凭证留档准则。</description>
+  </item>
+  <item>
+    <title>Netflix 原创自制剧 vs 地区完整剧库：解锁判定标准与 2026 跨区漂移异常实录</title>
+    <link>https://wangluoxianlu.biz/services/articles/netflix-originals-vs-full-library/</link>
+    <guid>https://wangluoxianlu.biz/services/articles/netflix-originals-vs-full-library/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>详细区别 Netflix“仅限原生自制剧 (Originals Only)”与“完整解锁本地非自制版权剧集 (Full Unlock)”的核心判定边界，解析 Disney+、YouTube 地区标识及台湾变英/西班牙漂移现象。</description>
+  </item>
+  <item>
+    <title>为什么同一品牌不同节点的 ChatGPT / Gemini 与流媒体解锁结果截然不同？（2026）</title>
+    <link>https://wangluoxianlu.biz/services/articles/why-same-brand-nodes-differ-ai/</link>
+    <guid>https://wangluoxianlu.biz/services/articles/why-same-brand-nodes-differ-ai/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>用 2026-07 与 2026-08 真实多品牌解锁截图数据（光速云、无忧链接、灵动云）拆解同一机场内部为何香港不可用而新加坡通过、为什么同一地区 01 送中而 05 正常的四大核心底层机制。</description>
+  </item>
+  <item>
+    <title>电脑正常代理但手机端连不上或频繁断线怎么办？（2026）｜权限、并发与系统差异全查</title>
+    <link>https://wangluoxianlu.biz/troubleshooting/articles/pc-works-phone-fails-diff/</link>
+    <guid>https://wangluoxianlu.biz/troubleshooting/articles/pc-works-phone-fails-diff/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面排查“同一份订阅在 Windows/Mac 电脑丝滑流畅，转到 iPhone 或 Android 手机却完全打不开、秒断或节点失效”的六大元凶：并发设备数踢下线、订阅版本差异、安卓杀后台与 iOS VPN 配置冲突。</description>
+  </item>
+  <item>
+    <title>Wi-Fi 下全部节点超时但移动流量正常怎么办？（2026）｜局域网环境、IPv6 与防火墙排障</title>
+    <link>https://wangluoxianlu.biz/troubleshooting/articles/wifi-fails-mobile-works-fix/</link>
+    <guid>https://wangluoxianlu.biz/troubleshooting/articles/wifi-fails-mobile-works-fix/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>快速诊断“同一台手机/笔记本连家里或公司 Wi-Fi 节点全部全红 Timeout，切到手机 4G/5G 热点瞬间畅通”的常见本地环境故障：涵盖校园网/企业网防火墙阻断、光猫残废 IPv6、DNS 劫持与路由器 MTU 分片修复。</description>
+  </item>
+  <item>
+    <title>VPN、游戏加速器与代理客户端能同时开吗？（2026）｜虚拟网卡路由冲突机制与共存方法</title>
+    <link>https://wangluoxianlu.biz/vpn/articles/vpn-and-proxy-coexistence-conflict/</link>
+    <guid>https://wangluoxianlu.biz/vpn/articles/vpn-and-proxy-coexistence-conflict/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度解析同时启动公司内网 VPN（Cisco AnyConnect / WireGuard）、UU/雷神游戏加速器及 Clash Verge Rev TUN 模式导致全网瘫痪的根本原因，给出进程排除与端口分工共存方案。</description>
+  </item>
+  <item>
+    <title>WireGuard、OpenVPN 与 VLESS/Shadowsocks 协议层核心差异全解（2026）</title>
+    <link>https://wangluoxianlu.biz/vpn/articles/vpn-protocols-comparison/</link>
+    <guid>https://wangluoxianlu.biz/vpn/articles/vpn-protocols-comparison/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>从加密架构、隧道握手、抗深度检测识别与跨平台兼容度四大角度，彻底拆解传统商业 VPN 主推协议（WireGuard / OpenVPN / IKEv2）与现代代理协议（VLESS / Trojan / Shadowsocks / Hysteria 2）的底层区别。</description>
+  </item>
+  <item>
+    <title>飞猫云与星岛梦对比（2026）｜专属客户端极简新手 vs 2020 老牌多区域开放订阅</title>
+    <link>https://wangluoxianlu.biz/compare/feimao-vs-xingdaomeng/</link>
+    <guid>https://wangluoxianlu.biz/compare/feimao-vs-xingdaomeng/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>同口径双边对比同在 ¥25/150G 常规起步档位的飞猫云（2023·仅专属端）与星岛梦（2020老牌·开放第三方1×不限设备+韩国东南亚覆盖），剖析双方价格阶梯、实测原图局限与选型边界。</description>
+  </item>
+  <item>
+    <title>光速云与二猫云对比（2026）｜双模式开放订阅 vs 定制专属端、新加坡节点实图证伪矛盾</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-ermao/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-ermao/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面对比光速云与二猫云：解析二猫云独家定制客户端模式限制与 2026-08-11 截图证明其“实际包含 SG01–10 新加坡节点（反证文案矛盾）”的关键发现，并就双端兼容、测速与适用边界同光速云做直接对标。</description>
+  </item>
+  <item>
+    <title>光速云与飞猫云对比（2026）｜双端 Clash 自由度 vs 专属极简上手、定价与实测深比</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-feimao/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-feimao/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全维度同口径对比光速云与飞猫云：从月付 ¥25 同门门槛（168G 1× vs 150G）、学生年付（¥99 vs ¥84）、客户端自由度（双模式 vs 仅专属端）及 6张跨三网截图 vs 1张早晨异常图深入比较。</description>
+  </item>
+  <item>
+    <title>光速云与 Firefly 萤火虫对比（2026）｜周期丰富度 vs 双客户端兼容性、支付方式与实测证据</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-firefly/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-firefly/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面同口径对比光速云与 Firefly（萤火虫）：解析 Firefly 归并历史后拥有的 26 项极规范全周期价目体系、支付宝/USDT 支付特征，与光速云在第三方 Clash/小火箭兼容、微信支付及 6 张三网原始截图上的本质差别。</description>
+  </item>
+  <item>
+    <title>光速云与暮光加速对比（2026）｜实测证据完整度、全谱系定价与双端可用性对照</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-muguang/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-muguang/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>同口径对比光速云与暮光加速：对比两者极其相似的全谱系档位结构（年付/月付/永久/定制），重点审视光速云 6 张原始图片与双模式端对比暮光加速“0 张原始图+协议兼容未知+高价永久包”核心差异。</description>
+  </item>
+  <item>
+    <title>光速云与梯子云对比（2026）｜双模式客户端、2Gbps+ 冗余声明与实测证据深度比对</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-tiziyun/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-tiziyun/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>同口径对比光速云（2020老牌·6张原图）与梯子云 LadderCloud（2025·年付¥88.8双模式客户端）：剖析双方共同具备的“官方自研一键+通用订阅双兼容”，以及在运营资历、套餐多样性与实测截图完整性上的实质差。</description>
+  </item>
+  <item>
+    <title>光速云与微风网络对比（2026）｜IEPL/IPLC 套餐阶梯、07-19 VLESS 实测与永久包比较</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-weifeng/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-weifeng/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全口径对比光速云与微风网络：比较两家均支持 Clash/Shadowrocket 第三方通用订阅且留存真 VLESS 测速截图的优质选手（极速版 ¥25/168G vs 乘风 ¥27/200G、永久 247G/¥147 vs 信风 270G/¥200），清晰提示测试端口与起价冲突差异。</description>
+  </item>
+  <item>
+    <title>光速云与唯兔云对比（2026）｜全线 1× 不限设备、¥19.9 月付 vs 6 张三网原图全面对决</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-weitu/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-weitu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度横比光速云（¥25/168G · 6张跨省及解锁原图）与唯兔云（¥19.9/150G · ¥79.9年付 · 三档永久包），分析两家极少数同时做到“1×扣费 + 不限设备 + 开放Clash第三方订阅 + 留有实测原图”的品牌各自真实长短板。</description>
+  </item>
+  <item>
+    <title>光速云与无忧链接对比（2026）｜全库最全解锁截图双强：通用订阅 vs 专属端与 ¥25/¥19 对比</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-wuyou/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-wuyou/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度横比全站流媒体与测速证据最为充沛的两家品牌——光速云（6张原图含三网及70节点解锁）与无忧链接（07-18 21:40晚高峰+50节点全区解锁双图），对比双方在2026-10后的客户端分道（双兼容 vs 仅专属端）、1×不限设备及永久包性价比差异。</description>
+  </item>
+  <item>
+    <title>光速云与小明Cloud对比（2026）｜实测证据可信度 vs 极致低价大流量对比与防坑指南</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-xiaoming/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-xiaoming/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>从数据透明性、定价经济学与风险风控角度对比光速云与小明Cloud：深度剖析小明Cloud ¥5/600GB 与 365天全年总量池机制、跨品牌 100% 雷同文字测速表警示，与光速云 6 张独立原始图证同口径比对。</description>
+  </item>
+  <item>
+    <title>光速云与星岛梦对比（2026）｜两大2020同期老牌在地区覆盖、永久包与实测证据上的差异</title>
+    <link>https://wangluoxianlu.biz/compare/guangsu-vs-xingdaomeng/</link>
+    <guid>https://wangluoxianlu.biz/compare/guangsu-vs-xingdaomeng/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度横向对比全站唯二均溯源至 2020 年的老牌服务商——光速云与星岛梦：拆解两者全线 1×、不限设备、第三方订阅的共同优势，以及在韩国/东南亚覆盖、¥100 vs ¥147 永久包和 6 张三网截图 vs 凌晨 01:48 截图的显著分工。</description>
+  </item>
+  <item>
+    <title>IEPL 与 BGP 有什么区别？为什么高端机场往往同时出现“BGP + IEPL”？</title>
+    <link>https://wangluoxianlu.biz/compare/iepl-vs-bgp/</link>
+    <guid>https://wangluoxianlu.biz/compare/iepl-vs-bgp/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>彻底消除“IEPL 和 BGP 二选一”的技术概念混淆：解析三层动态路由协议 BGP 与二层传输管道 IEPL 如何各司其职、协同组成“前端多线 BGP 入口 + 后端 IEPL 专线”的商业混合架构。</description>
+  </item>
+  <item>
+    <title>IEPL 与 IPLC 有什么区别？（2026）｜二层以太网与物理私有电路原理、成本与选型对照</title>
+    <link>https://wangluoxianlu.biz/compare/iepl-vs-iplc/</link>
+    <guid>https://wangluoxianlu.biz/compare/iepl-vs-iplc/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统对比 IEPL（国际以太网专线）与 IPLC（国际私有租用线路）的传输技术本质、弹性扩展成本差异、商业个人机场宣传中的真实用法及各自适用场景。</description>
+  </item>
+  <item>
+    <title>中国联通 9929 与 4837 区别（2026）｜CUII 政企网 vs CHINA169 骨干对比</title>
+    <link>https://wangluoxianlu.biz/compare/network/9929-vs-4837/</link>
+    <guid>https://wangluoxianlu.biz/compare/network/9929-vs-4837/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>同口径对比中国联通两张国际出境网：AS9929（CUII 政企精品网）与 AS4837（CHINA169 民用骨干网）在路由IP段指纹、带宽充裕度、晚高峰丢包率、欧亚美方向表现及租用成本差距。</description>
+  </item>
+  <item>
+    <title>移动 CMI 与 CMIN2 有什么区别？（2026）｜AS58453 亚太主力 vs AS58807 精品网络对比</title>
+    <link>https://wangluoxianlu.biz/compare/network/cmi-vs-cmin2/</link>
+    <guid>https://wangluoxianlu.biz/compare/network/cmi-vs-cmin2/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>同口径对比中国移动两条国际承载线：AS58453（CMI 普通国际网）与 AS58807（CMIN2 精品国际网）在港新近海与美西欧洲远洋的晚高峰性能差异、成本差价及选择边界。</description>
+  </item>
+  <item>
+    <title>CN2 GT 与 CN2 GIA 区别（2026）｜半程 202.97 vs 全程 59.43 路由对比</title>
+    <link>https://wangluoxianlu.biz/compare/network/cn2-gt-vs-gia/</link>
+    <guid>https://wangluoxianlu.biz/compare/network/cn2-gt-vs-gia/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>详细对比中国电信 AS4809 旗下的两条产品线：CN2 GT（Global Transit 半程混合）与 CN2 GIA（Global Internet Access 全程精品），帮助电信用户彻底区分两者的跃点指纹、晚高峰丢包及真实性价比。</description>
+  </item>
+  <item>
+    <title>香港节点与日本节点怎么选？（2026）｜延迟、AI可用性与流媒体实测对比选型</title>
+    <link>https://wangluoxianlu.biz/compare/regions/hk-vs-jp/</link>
+    <guid>https://wangluoxianlu.biz/compare/regions/hk-vs-jp/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>基于 2026 多品牌真实测速及解锁截图实证，全维度对比中国用户最常用的两大节点地区——香港（HK）与日本（JP）在物理延迟、ChatGPT/Claude/Gemini 封控政策、流媒体解锁及跨省网稳定度差异。</description>
+  </item>
+  <item>
+    <title>香港节点与新加坡节点怎么选？（2026）｜延迟、Gemini 可用性与移动宽带实测比较</title>
+    <link>https://wangluoxianlu.biz/compare/regions/hk-vs-sg/</link>
+    <guid>https://wangluoxianlu.biz/compare/regions/hk-vs-sg/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全方位对比香港（HK）与新加坡（SG）两大亚太顶级枢纽：剖析移动宽带在新加坡节点的实测高光（53MB/s）、Gemini 解锁稀缺优势与新加坡局部 `0B`/送中故障规律。</description>
+  </item>
+  <item>
+    <title>无忧链接与唯兔云对比（2026）｜全线1×不限设备、¥19专属流媒体强实证 vs ¥19.9开放订阅高性价比</title>
+    <link>https://wangluoxianlu.biz/compare/wuyou-vs-weitu/</link>
+    <guid>https://wangluoxianlu.biz/compare/wuyou-vs-weitu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深度对决 ¥20 以内最具关注度的两大 1× 不限设备品牌——无忧链接（2025·¥19/100G·2026-10起仅专属端·含21:47 50节点NF/D+全解图）与唯兔云（2023·¥19.9/150G·开放第三方订阅·08-11午后图）。</description>
+  </item>
+  <item>
+    <title>网络线路与代理使用教程中心｜从选线、选客户端到订阅导入与分流实战</title>
+    <link>https://wangluoxianlu.biz/guides/</link>
+    <guid>https://wangluoxianlu.biz/guides/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>面向新手与进阶用户的分步骤任务型教程中心，完整串联准备工作、五大系统客户端选择、订阅导入、规则/全局模式切换、系统代理与TUN清理恢复及AI分流配置流程。</description>
+  </item>
+  <item>
+    <title>ASN 查询与 IP 归属地验证指南｜为什么查到海外 ASN 也无法证明真 IEPL 专线？</title>
+    <link>https://wangluoxianlu.biz/guides/asn-lookup/</link>
+    <guid>https://wangluoxianlu.biz/guides/asn-lookup/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>手把手教你查询海外落地服务器的 ASN 编号、IP 归属类型（IDC机房/商宽/家宽）与 BFD/PeeringDB 路由路径，揭示技术验证边界与“以单段 ASN 冒充物理 IEPL 专线”的常见宣传误区。</description>
+  </item>
+  <item>
+    <title>2026 Clash 配置与 Clash Verge Rev 完整指南｜Rule规则、策略组、测速与脚本覆写</title>
+    <link>https://wangluoxianlu.biz/guides/clash-config/</link>
+    <guid>https://wangluoxianlu.biz/guides/clash-config/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统讲解 Clash YAML 配置结构、Rule/Global/Direct 三大工作模式、手动选节点 vs 自动测速策略组区别、全局扩展覆写以及常见解析报错修复。</description>
+  </item>
+  <item>
+    <title>2026 代理客户端安装指南｜全系统安装包格式、权限放行、运行库与安装失败排查</title>
+    <link>https://wangluoxianlu.biz/guides/client-install/</link>
+    <guid>https://wangluoxianlu.biz/guides/client-install/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>一站式解决 Windows、macOS、Android、iOS、Linux 与 OpenWrt 代理客户端下载安装时的包体选择、系统安全拦截、macOS 已损坏、缺少 WebView2/With-Core 及外区账号避坑问题。</description>
+  </item>
+  <item>
+    <title>2026 Clash 与代理 DNS 配置全解｜防污染、nameserver/fallback、DoH与浏览器冲突</title>
+    <link>https://wangluoxianlu.biz/guides/dns-config/</link>
+    <guid>https://wangluoxianlu.biz/guides/dns-config/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深入浅出讲解网络代理中的 DNS 污染与本地解析延迟根源，拆解 Mihomo/sing-box 国内直连 DNS 与加密境外 DNS（DoH/DoT）分离机制、浏览器安全 DNS 冲突与 AI 地区泄漏修补。</description>
+  </item>
+  <item>
+    <title>如何选择适合自己的网络线路？2026 需求、客户端、宽带与预算四步法</title>
+    <link>https://wangluoxianlu.biz/guides/how-to-choose-route/</link>
+    <guid>https://wangluoxianlu.biz/guides/how-to-choose-route/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统拆解普通用户如何按客户端自由度（专属端vs第三方Clash）、目标业务地区（AI/流媒体/办公）、本地三网运营商与月付试错原则选择合适网络线路与机场服务。</description>
+  </item>
+  <item>
+    <title>如何看懂机场测速截图与网络性能报告？TLS RTT、HTTPS 延迟、速率与异常识别全解</title>
+    <link>https://wangluoxianlu.biz/guides/how-to-read-speedtest/</link>
+    <guid>https://wangluoxianlu.biz/guides/how-to-read-speedtest/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面拆解 MiaoKo 喵速、MAI-TEST-BOT 测速截图的每一列指标：Ping vs TLS RTT vs HTTPS 延迟、Mean Speed vs Max Speed 倒挂异常、6线程与32线程对比陷阱、IPType 与 NAT 类型含义。</description>
+  </item>
+  <item>
+    <title>2026 机场多设备使用与家庭共享指南｜设备数限制核查、跨端同步与路由器共享</title>
+    <link>https://wangluoxianlu.biz/guides/multi-device/</link>
+    <guid>https://wangluoxianlu.biz/guides/multi-device/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面盘点 33 家机场“不限设备” vs “上限待核实”名单，对比电脑、手机、平板同时共用订阅的规则与跨城市合租封号风控，详解电脑“允许局域网共享”与 OpenWrt 软路由无感多端接入。</description>
+  </item>
+  <item>
+    <title>2026 代理分流规则与 AI 策略组配置指南｜从Rule匹配逻辑到OpenAI/Gemini独立分流</title>
+    <link>https://wangluoxianlu.biz/guides/routing-rules/</link>
+    <guid>https://wangluoxianlu.biz/guides/routing-rules/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深入解释 Clash/Mihomo 与 sing-box 分流规则的“从上到下首次命中”匹配顺序，详解 DOMAIN/GEOIP/RULE-SET/no-resolve 用法，示范如何精准把 ChatGPT、Claude、Gemini、香港流媒体与国内网银彻底隔离开。</description>
+  </item>
+  <item>
+    <title>sing-box 配置文件核心结构入门（2026）｜SFA/SFI/SFM 与 Karing 精讲</title>
+    <link>https://wangluoxianlu.biz/guides/sing-box-config/</link>
+    <guid>https://wangluoxianlu.biz/guides/sing-box-config/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>深入浅出讲解新一代代理内核 sing-box 配置文件核心对象（log/dns/inbounds/outbounds/route）逻辑，解析 1.12+ 规则集取代旧 GeoIP 的变化及 SFA/SFI/SFM、Hiddify/Karing 接入注意事项。</description>
+  </item>
+  <item>
+    <title>2026 机场订阅教程与链接导入指南｜Base64、Clash YAML、sing-box JSON与更新验证</title>
+    <link>https://wangluoxianlu.biz/guides/subscription/</link>
+    <guid>https://wangluoxianlu.biz/guides/subscription/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面讲解什么是机场订阅链接、三种主流订阅格式区别、不同客户端导入与转换逻辑、如何防止订阅Token泄露以及订阅无法刷新时的快速排查步骤。</description>
+  </item>
+  <item>
+    <title>2026 TUN 模式与 Fake-IP 原理详解｜系统代理区别、开启条件与断网恢复实操</title>
+    <link>https://wangluoxianlu.biz/guides/tun-and-fake-ip/</link>
+    <guid>https://wangluoxianlu.biz/guides/tun-and-fake-ip/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>彻底搞清“系统代理”和“TUN 虚拟网卡模式”区别、Fake-IP（198.18.0.0/16）vs Redir-Host 机制与内网冲突，并提供强制退出软件后电脑全盘断网的 Windows/macOS/Linux 秒级恢复步骤。</description>
+  </item>
+  <item>
+    <title>网络线路技术百科｜IEPL、IPLC、BGP、直连与中转架构体系</title>
+    <link>https://wangluoxianlu.biz/routes/</link>
+    <guid>https://wangluoxianlu.biz/routes/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统讲解 IEPL 国际以太网专线、IPLC 国际私人租用线路、BGP 多线路由与直连中转架构，严格区分传输电路、路由协议与应用代理协议。</description>
+  </item>
+  <item>
+    <title>BGP 线路是什么？多线接入原理、ASN 自治系统与机场“BGP 入口”真相全解</title>
+    <link>https://wangluoxianlu.biz/routes/bgp/</link>
+    <guid>https://wangluoxianlu.biz/routes/bgp/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>从网络层原理讲解 BGP（Border Gateway Protocol）动态路由协议与商用多线机房关系，厘清普通 BGP 与三网优化 BGP、IEPL + BGP 混合接入的区别及选购验证要点。</description>
+  </item>
+  <item>
+    <title>直连线路与中转线路的区别（2026）｜为什么绕道国内中转反而更快更稳？</title>
+    <link>https://wangluoxianlu.biz/routes/direct-vs-transit/</link>
+    <guid>https://wangluoxianlu.biz/routes/direct-vs-transit/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>对比国际直连线路与国内加密中转线路在路由跳数、跨国骨干抖动、运营商优化及成本结构的本质区别，解析为什么“多一跳中转”在跨境访问中反而大幅降低丢包和提速。</description>
+  </item>
+  <item>
+    <title>企业级专线与 SD-WAN、MPLS、云专线技术架构解析（2026）｜与个人订阅核心边界</title>
+    <link>https://wangluoxianlu.biz/routes/enterprise/</link>
+    <guid>https://wangluoxianlu.biz/routes/enterprise/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统解析企业级跨境网络（SD-WAN、MPLS VPN、IPLC/IEPL 合规专线、云企业网 CEN）的技术架构、SLA 合同约束与费用口径，严明与个人代理订阅服务不可混淆的定价与合规边界。</description>
+  </item>
+  <item>
+    <title>IEPL 专线是什么？工作原理、费用结构、真伪核实边界与机场应用全解</title>
+    <link>https://wangluoxianlu.biz/routes/iepl/</link>
+    <guid>https://wangluoxianlu.biz/routes/iepl/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统讲解 IEPL 国际以太网专线（MEF E-Line 二层透传）的技术架构、与 IPLC/BGP/公网中转的核心区别、企业专网 vs 个人订阅价格差异，以及如何核查商家 IEPL 声明。</description>
+  </item>
+  <item>
+    <title>IEPL 线路声明如何核实？（2026）｜有效可观测证据边界与“伪实证”常见误区</title>
+    <link>https://wangluoxianlu.biz/routes/iepl/evidence/</link>
+    <guid>https://wangluoxianlu.biz/routes/iepl/evidence/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>制定系统化的 IEPL/IPLC 专线声明核实标准，严格区分“品牌方自述”、“ASN 与落地IP观测”、“MTR/晚高峰实测证据”及不可公开的二层电路合同证明，防止被假证误导。</description>
+  </item>
+  <item>
+    <title>IEPL 工作原理详解（2026）｜二层以太网透传、入口调度与商业共享复用三段链路剖析</title>
+    <link>https://wangluoxianlu.biz/routes/iepl/how-it-works/</link>
+    <guid>https://wangluoxianlu.biz/routes/iepl/how-it-works/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面解剖 IEPL（国际以太网专线）工作在 OSI 第二层的透明转发机制，揭示面向个人订阅的商业服务如何通过“第一段国内入口 + 第二段二层电路 + 第三段海外落地”串联工作与瓶颈所在。</description>
+  </item>
+  <item>
+    <title>IEPL 专线价格构成解析（2026）｜企业物理电路月租 vs 个人订阅 ¥15–¥35 定价拆解</title>
+    <link>https://wangluoxianlu.biz/routes/iepl/price/</link>
+    <guid>https://wangluoxianlu.biz/routes/iepl/price/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>详细对比运营商端到端企业级 IEPL 物理电路报价模式（按Mbps带宽/公里计费）与个人机场订阅套餐（¥5.6年付到¥25/168GB月付/¥680独享定制）之间的成本转换机制、超售比逻辑与防踩坑区间。</description>
+  </item>
+  <item>
+    <title>IPLC 专线是什么？国际私人租用线路原理、成本差异与机场品牌核实边界</title>
+    <link>https://wangluoxianlu.biz/routes/iplc/</link>
+    <guid>https://wangluoxianlu.biz/routes/iplc/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>解析 ITU-T 国际私人租用线路（IPLC）一层点对点电路原理、IPLC 与 IEPL/BGP 本质区别，以及商业机场中 8 家 IPLC 品牌混称与实证核查现状。</description>
+  </item>
+  <item>
+    <title>关于本站｜网络线路 (Network Route Atlas)</title>
+    <link>https://wangluoxianlu.biz/about/</link>
+    <guid>https://wangluoxianlu.biz/about/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>介绍网络线路（wangluoxianlu.biz）的技术分层架构、评测与商业入口分离机制、数据可追溯承诺及零虚构内容原则。</description>
+  </item>
+  <item>
+    <title>推广关系与商业利益披露｜网络线路</title>
+    <link>https://wangluoxianlu.biz/affiliate-disclosure/</link>
+    <guid>https://wangluoxianlu.biz/affiliate-disclosure/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>透明说明 wangluoxianlu.biz 的推广链接规范、佣金披露原则及商业展示与客观评测分离机制。</description>
+  </item>
+  <item>
+    <title>机场品牌大全与评测数据库（33家）｜档案检索、线路证据、官网与优惠码核实</title>
+    <link>https://wangluoxianlu.biz/brands/</link>
+    <guid>https://wangluoxianlu.biz/brands/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>集中检索并筛选33家机场品牌档案（含主推光速云、第一与第二梯队、3家历史补充及快狸纯档案），核实数据完整度、客户端支持、优惠码冲突与替代关系。</description>
+  </item>
+  <item>
+    <title>2026 机场优惠码大全与折扣冲突核查｜33家品牌可用优惠券、排除套餐与失效预警</title>
+    <link>https://wangluoxianlu.biz/brands/coupons/</link>
+    <guid>https://wangluoxianlu.biz/brands/coupons/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>完整整理 33 家机场品牌的最新登记优惠码、明确不打折套餐限制（如光速云147永久/轻量版、Firefly年付版），并首次公开披露 5 家品牌双优惠码冲突与结算核对标准。</description>
+  </item>
+  <item>
+    <title>大佬云套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/dalaoyun/</link>
+    <guid>https://wangluoxianlu.biz/brands/dalaoyun/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理大佬云的品牌档案、1项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>边缘节点 (EdgeNova)评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/edgenova/</link>
+    <guid>https://wangluoxianlu.biz/brands/edgenova/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理边缘节点 (EdgeNova)的品牌档案、18项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>二猫云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/ermao/</link>
+    <guid>https://wangluoxianlu.biz/brands/ermao/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理二猫云的品牌档案、6项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>飞猫云套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/feimao/</link>
+    <guid>https://wangluoxianlu.biz/brands/feimao/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理飞猫云的品牌档案、7项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>Firefly（萤火虫）套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/firefly/</link>
+    <guid>https://wangluoxianlu.biz/brands/firefly/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理Firefly（萤火虫）的品牌档案、26项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>光年梯评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/guangnian/</link>
+    <guid>https://wangluoxianlu.biz/brands/guangnian/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理光年梯的品牌档案、1项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>光速云套餐价格、优惠码 AMM 与官方注册入口（2026）｜7档资费对比与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/guangsu/</link>
+    <guid>https://wangluoxianlu.biz/brands/guangsu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>整理光速云当前 7 档可核实商业套餐价格（年付¥99轻量/¥147永久/¥25极速至¥680定制）、优惠码 AMM 适用规则、全平台客户端接入入口及受控官方推广链接，附独立深度评测入口。</description>
+  </item>
+  <item>
+    <title>光速云线路证据档案｜三网 62 节点、VLESS 70 节点与跨批次实测深度核查</title>
+    <link>https://wangluoxianlu.biz/brands/guangsu/route-report/</link>
+    <guid>https://wangluoxianlu.biz/brands/guangsu/route-report/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>专项剖析光速云（Guangsu）的 IEPL/IPLC/隧道文案并存冲突、2026-08-11 54节点 SS 快照、2026-08-19 电信/移动/联通 62节点观测 ASN（AS32167/AS401243/AS138415）及 9Gbps VLESS 70节点实测与异常点。</description>
+  </item>
+  <item>
+    <title>环球梯评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/huanqiuti/</link>
+    <guid>https://wangluoxianlu.biz/brands/huanqiuti/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理环球梯的品牌档案、1项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>极连云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/jilian/</link>
+    <guid>https://wangluoxianlu.biz/brands/jilian/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理极连云的品牌档案、1项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>可信云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/kexin/</link>
+    <guid>https://wangluoxianlu.biz/brands/kexin/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理可信云的品牌档案、1项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>快狸评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/kuaili/</link>
+    <guid>https://wangluoxianlu.biz/brands/kuaili/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理快狸的品牌档案、0项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>浪网 (WaveNet)评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/langwang/</link>
+    <guid>https://wangluoxianlu.biz/brands/langwang/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理浪网 (WaveNet)的品牌档案、29项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>灵动云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/lingdong/</link>
+    <guid>https://wangluoxianlu.biz/brands/lingdong/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理灵动云的品牌档案、29项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>灵猫网络评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/lingmao/</link>
+    <guid>https://wangluoxianlu.biz/brands/lingmao/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理灵猫网络的品牌档案、6项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>榴莲云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/liulianyun/</link>
+    <guid>https://wangluoxianlu.biz/brands/liulianyun/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理榴莲云的品牌档案、1项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>暮光加速套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/muguang/</link>
+    <guid>https://wangluoxianlu.biz/brands/muguang/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理暮光加速的品牌档案、9项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>2026 机场品牌官网核实、缺失根域清单与防钓鱼入口识别指南</title>
+    <link>https://wangluoxianlu.biz/brands/official-sites/</link>
+    <guid>https://wangluoxianlu.biz/brands/official-sites/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>解答“XX机场官网、官方入口在哪里”，透明公开全库 33 家品牌独立根域名待补充核查现状、已知推广直连异常（如缺少#/斜杠与直链差异），并教授官方发布页验证与防仿冒下载核查方法。</description>
+  </item>
+  <item>
+    <title>全球云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/quanqiu/</link>
+    <guid>https://wangluoxianlu.biz/brands/quanqiu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理全球云的品牌档案、9项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>2026 机场品牌深度评测总览｜33家实测档案、评测方法论与全站独立测评入口</title>
+    <link>https://wangluoxianlu.biz/brands/reviews/</link>
+    <guid>https://wangluoxianlu.biz/brands/reviews/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统说明网络线路（wangluoxianlu.biz）对 33 家机场品牌的六维独立评测规范，汇总 20 家有实测截图品牌、9 家无图品牌及 4 家历史补充/纯档案条目直达目录。</description>
+  </item>
+  <item>
+    <title>闪电鼠评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/shandianshu/</link>
+    <guid>https://wangluoxianlu.biz/brands/shandianshu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理闪电鼠的品牌档案、1项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>闪跃评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/shanyue/</link>
+    <guid>https://wangluoxianlu.biz/brands/shanyue/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理闪跃的品牌档案、5项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>神行加速评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/shenxing/</link>
+    <guid>https://wangluoxianlu.biz/brands/shenxing/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理神行加速的品牌档案、1项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>SOGO云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/sogo/</link>
+    <guid>https://wangluoxianlu.biz/brands/sogo/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理SOGO云的品牌档案、9项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>速界评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/sujie/</link>
+    <guid>https://wangluoxianlu.biz/brands/sujie/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理速界的品牌档案、1项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>梯子云 (LadderCloud)评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/tiziyun/</link>
+    <guid>https://wangluoxianlu.biz/brands/tiziyun/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理梯子云 (LadderCloud)的品牌档案、1项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>U1S1评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/u1s1/</link>
+    <guid>https://wangluoxianlu.biz/brands/u1s1/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理U1S1的品牌档案、5项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>微风网络套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/weifeng/</link>
+    <guid>https://wangluoxianlu.biz/brands/weifeng/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理微风网络的品牌档案、6项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>唯兔云套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/weitu/</link>
+    <guid>https://wangluoxianlu.biz/brands/weitu/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理唯兔云的品牌档案、10项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>无忧链接套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/wuyou/</link>
+    <guid>https://wangluoxianlu.biz/brands/wuyou/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理无忧链接的品牌档案、7项套餐价格、线路声明与2张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>小明Cloud套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/xiaoming/</link>
+    <guid>https://wangluoxianlu.biz/brands/xiaoming/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理小明Cloud的品牌档案、5项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>星岛梦套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/xingdaomeng/</link>
+    <guid>https://wangluoxianlu.biz/brands/xingdaomeng/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理星岛梦的品牌档案、9项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>一翻云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/yifan/</link>
+    <guid>https://wangluoxianlu.biz/brands/yifan/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理一翻云的品牌档案、8项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>隐形人套餐价格、优惠码与官方注册入口（2026）｜全周期资费与客户端说明</title>
+    <link>https://wangluoxianlu.biz/brands/yinxingren/</link>
+    <guid>https://wangluoxianlu.biz/brands/yinxingren/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理隐形人的品牌档案、9项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>云界线评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/yunjiexian/</link>
+    <guid>https://wangluoxianlu.biz/brands/yunjiexian/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理云界线的品牌档案、1项套餐价格、线路声明与0张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>宇宙云评测与线路档案（2026）｜套餐价格、实测证据与客户端兼容</title>
+    <link>https://wangluoxianlu.biz/brands/yuzhou/</link>
+    <guid>https://wangluoxianlu.biz/brands/yuzhou/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面整理宇宙云的品牌档案、1项套餐价格、线路声明与1张实测截图观测明细、客户端兼容性及购买风险提示。</description>
+  </item>
+  <item>
+    <title>2026 代理客户端软件大全｜六大系统软件选型与安全兼容指南</title>
+    <link>https://wangluoxianlu.biz/clients/</link>
+    <guid>https://wangluoxianlu.biz/clients/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>完整整理 Clash Verge Rev、v2rayN、v2rayNG、FlClash、Shadowrocket、Hiddify、Karing、Mihomo、sing-box 与 OpenWrt 软路由客户端及 33 家机场订阅兼容矩阵。</description>
+  </item>
+  <item>
+    <title>2026 Android 安卓代理客户端大全｜FlClash、v2rayNG、Hiddify与NekoBox避坑</title>
+    <link>https://wangluoxianlu.biz/clients/android/</link>
+    <guid>https://wangluoxianlu.biz/clients/android/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>完整梳理 Android 手机及平板代理客户端（FlClash、v2rayNG、Clash Meta for Android、Hiddify、Karing、Clash Mi、原生SFA），重点警告 Google Play 假冒 NekoBox 风险及安卓保活/分应用技巧。</description>
+  </item>
+  <item>
+    <title>2026 Clash Verge Rev 使用与配置指南｜Mihomo内核、系统兼容、订阅与TUN设置</title>
+    <link>https://wangluoxianlu.biz/clients/clash-verge-rev/</link>
+    <guid>https://wangluoxianlu.biz/clients/clash-verge-rev/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面介绍桌面主力代理客户端 Clash Verge Rev（基于 Mihomo 内核），涵盖 Windows/macOS/Linux 平台包选择、一键导入 Clash YAML、Rule 分流与 TUN 权限排障及与 Clash Nyanpasu / FlClash 区别。</description>
+  </item>
+  <item>
+    <title>2026 FlClash 与多端现代客户端指南｜Flutter跨平台、Clash Mi与Karing对比</title>
+    <link>https://wangluoxianlu.biz/clients/flclash/</link>
+    <guid>https://wangluoxianlu.biz/clients/flclash/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面解读开源客户端 FlClash（基于 Mihomo 内核覆盖 Windows/Android/macOS/Linux）、macOS 芯片区分与 Linux 安装包格式，并横向对比 Clash Mi 与 Karing 等跨端选择。</description>
+  </item>
+  <item>
+    <title>2026 Hiddify 客户端使用指南｜全五大平台、sing-box多协议与极简导入体验</title>
+    <link>https://wangluoxianlu.biz/clients/hiddify/</link>
+    <guid>https://wangluoxianlu.biz/clients/hiddify/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>全面介绍免费开源的跨全平台客户端 Hiddify（覆盖 Windows/Android/iOS/macOS/Linux），解析其 sing-box 核心、VLESS/Hysteria2/TUIC/SSH 多协议兼容性、Clash 订阅直读及地区商店限制。</description>
+  </item>
+  <item>
+    <title>2026 iOS 代理客户端大全｜Shadowrocket、Stash、QX 与外区指南</title>
+    <link>https://wangluoxianlu.biz/clients/ios/</link>
+    <guid>https://wangluoxianlu.biz/clients/ios/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>完整对比 iPhone 与 iPad 主流第三方代理客户端（Shadowrocket、Stash、Quantumult X、Surge 5、Streisand、Hiddify、Karing、Clash Mi、SFI、Potatso），提供外区 App Store 安全下载规范与规则内存防闪退技巧。</description>
+  </item>
+  <item>
+    <title>2026 Linux 代理客户端指南｜桌面版与 v2rayA/sing-box 部署</title>
+    <link>https://wangluoxianlu.biz/clients/linux/</link>
+    <guid>https://wangluoxianlu.biz/clients/linux/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>面向 Ubuntu、Debian、Fedora、Arch Linux 及无桌面服务器/容器环境，对比 Clash Verge Rev、FlClash、v2rayN、Hiddify、v2rayA（Web UI）与 sing-box 原生 CLI 的安装包格式与代理接管方法。</description>
+  </item>
+  <item>
+    <title>2026 macOS 苹果电脑代理客户端指南｜Apple Silicon与Intel区分及Gatekeeper放行</title>
+    <link>https://wangluoxianlu.biz/clients/macos/</link>
+    <guid>https://wangluoxianlu.biz/clients/macos/</guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    <description>系统梳理 macOS 桌面平台支持的开源及商业代理客户端（Clash Verge Rev、FlClash、v2rayN、Hiddify、Karing、Clash Mi、SFM、Surge Mac），详解 M 系列芯片与 Intel 安装包区分及常见安全放行步骤。</description>
+  </item>
+</channel>
+</rss>

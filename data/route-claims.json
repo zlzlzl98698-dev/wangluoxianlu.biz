@@ -1,0 +1,586 @@
+[
+  {
+    "routeId": "route-guangsu",
+    "brandId": "guangsu",
+    "claimedRouteTypes": [
+      "iepl",
+      "iplc",
+      "transit"
+    ],
+    "routeDescription": "资料并存“IEPL专线+企业级内网专线”、“极速版全球IPLC”、“定制版全IPLC专线”及“IPLC专线与隧道中转结合”多种表述。",
+    "protocolsClaimed": [
+      "VLESS",
+      "Shadowsocks（2026-08-11/08-19实测图显示）",
+      "AnyTLS（2026-08-19 70节点图显示）"
+    ],
+    "bandwidthClaim": "单节点最高 2.5Gbps（品牌资料声明，非实测承诺）",
+    "ipTypeClaim": "品牌资料称“原生稳定节点”，定制版称“专属原生IP”；2026-08-19实测图 IPType 栏标注多为“商宽/机房IP”",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "observed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-muguang",
+    "brandId": "muguang",
+    "claimedRouteTypes": [
+      "bgp",
+      "iepl"
+    ],
+    "routeDescription": "资料宣称“BGP 智能调度，专线级出口”，未披露具体底层专线采购商或 ASN。",
+    "protocolsClaimed": [
+      "待核实"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-feimao",
+    "brandId": "feimao",
+    "claimedRouteTypes": [
+      "transit"
+    ],
+    "routeDescription": "主打轻快连接与简单配置，未将顶级物理专线作为核心卖点；具备 2026-08-11 实测测速图。",
+    "protocolsClaimed": [
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-weifeng",
+    "brandId": "weifeng",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "品牌资料宣称 IEPL 专线 + VLESS 协议；2026-08-11 实测截图显示协议为 Shadowsocks。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "品牌宣称“多地原生 IP 节点”",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-dalaoyun",
+    "brandId": "dalaoyun",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "品牌资料仅声明 IEPL 专线 + VLESS 协议，无独立测速截图或路由观测。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-xingdaomeng",
+    "brandId": "xingdaomeng",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "资料声明 IEPL 专线、1 倍流量、Trojan 协议；2026-08-11 实测图显示协议为 Shadowsocks。",
+    "protocolsClaimed": [
+      "Trojan（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-yinxingren",
+    "brandId": "yinxingren",
+    "claimedRouteTypes": [
+      "iplc",
+      "direct"
+    ],
+    "routeDescription": "资料宣称“企业级 IPLC 专线直连，晚高峰零卡顿”；2026-10-19 表各项测速均为空值（—），无 2026-08-11 截图。",
+    "protocolsClaimed": [
+      "未标注"
+    ],
+    "bandwidthClaim": "不限速（品牌声明）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-xiaoming",
+    "brandId": "xiaoming",
+    "claimedRouteTypes": [
+      "three-net-optimization",
+      "transit"
+    ],
+    "routeDescription": "宣称“内网穿透专线”+ 分地区三网精品优化（HK/SG Gomami、US DMIT、TW/JP NEBURST），但 2026-10-19 测速数据与光速云完全一致，属重复审计项。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "conflict",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-wuyou",
+    "brandId": "wuyou",
+    "claimedRouteTypes": [
+      "transit"
+    ],
+    "routeDescription": "未明确标注底层属于 IEPL、IPLC 或公网中转，仅声明全线无倍率、不限速、支持 TikTok 跨区直连；附带两张原始 JPG 证据待核实细节。",
+    "protocolsClaimed": [
+      "待核实"
+    ],
+    "bandwidthClaim": "不限速（品牌声明）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-weitu",
+    "brandId": "weitu",
+    "claimedRouteTypes": [
+      "iplc"
+    ],
+    "routeDescription": "正文声明 IPLC 专线 + Trojan 协议（汇总表错位写为“60+节点+三网优化+智能负载均衡”）；2026-08-11 实测图显示 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "Trojan（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "不限速（品牌声明）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-firefly",
+    "brandId": "firefly",
+    "claimedRouteTypes": [
+      "iplc"
+    ],
+    "routeDescription": "声明 IPLC 专线 + VLESS 协议 + 原生 IP，资料提及“8年团队”及与微风/飞鸟/一云梯存在同系关系（未独立实测）。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "全节点不限速（品牌声明）",
+    "ipTypeClaim": "原生 IP 节点（品牌声明）",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-ermao",
+    "brandId": "ermao",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明全线 IEPL + VLESS；2026-08-11 实测图显示协议为 Shadowsocks。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-yuzhou",
+    "brandId": "yuzhou",
+    "claimedRouteTypes": [
+      "three-net-optimization",
+      "iepl"
+    ],
+    "routeDescription": "历史资料标注 60+节点、三网优化、智能负载均衡（汇总表又记为 IEPL+VLESS+自研客户端）；2026-08-11 21:04 CST 晚间实测截图显示 VLESS 协议（珠海联通 9Gbps 后端）。",
+    "protocolsClaimed": [
+      "VLESS（早期资料及2026-08-11实测图一致显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-u1s1",
+    "brandId": "u1s1",
+    "claimedRouteTypes": [
+      "iplc"
+    ],
+    "routeDescription": "宣传 2025 年起运营 IPLC 专线与 2000Mbps 带宽；2026-08-11 22:33 CST 晚间实测截图使用 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "2000Mbps 高速带宽（品牌声明，须与单用户实测区分）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-lingmao",
+    "brandId": "lingmao",
+    "claimedRouteTypes": [
+      "transit"
+    ],
+    "routeDescription": "明确自述走中转优化线路（非虚标IEPL/IPLC）；2026-08-11 18:45 CST 实测截图显示 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "原文未标注（2026-08-11实测图显示 Shadowsocks）"
+    ],
+    "bandwidthClaim": "不限速（品牌声明）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-jilian",
+    "brandId": "jilian",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL 专线，未明写协议但 2026-08-11 22:46 CST 实测截图显示 Shadowsocks。",
+    "protocolsClaimed": [
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-guangnian",
+    "brandId": "guangnian",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL 专线 + VLESS；2026-08-11 14:38 CST 实测截图显示 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-yifan",
+    "brandId": "yifan",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "宣称全节点 IEPL 物理专线 + 原生住宅 IP + 单节点 2Gbps + 晚高峰 0 丢包；2026-08-11 00:21 CST 实测截图显示 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "Hysteria 2（声明）",
+      "VLESS-Reality（声明）",
+      "Shadowsocks（声明与2026-08-11实测图一致）"
+    ],
+    "bandwidthClaim": "单节点 2Gbps（品牌声明，未独立核实）",
+    "ipTypeClaim": "品牌宣称“原生住宅 IP”（需独立 ASN 与 IPType 库核实）",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-sogo",
+    "brandId": "sogo",
+    "claimedRouteTypes": [
+      "iepl",
+      "three-net-optimization",
+      "bgp"
+    ],
+    "routeDescription": "宣称全线 IEPL 专线 + 三网 BGP 优化 + VLESS + 15 国覆盖；2026-08-11 18:57 CST 傍晚实测图显示 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "不限速（品牌声明）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-kexin",
+    "brandId": "kexin",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL 专线 + VLESS；2026-08-11 15:32 CST 实测截图显示 Shadowsocks（注：可信云截图底部完整日期未清晰显示，按批次暂记 2026-08-11，待复核）。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-sujie",
+    "brandId": "sujie",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL 专线 + VLESS；2026-08-11 15:39 CST 实测截图显示 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）",
+      "Shadowsocks（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-shanyue",
+    "brandId": "shanyue",
+    "claimedRouteTypes": [
+      "iplc"
+    ],
+    "routeDescription": "品牌声明“顶级 IPLC 纯专线 + 骨干网接入”，未公布协议，无 2026-08-11 原始测速图。",
+    "protocolsClaimed": [
+      "原文未标注"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "原生 IP（品牌声明）",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-quanqiu",
+    "brandId": "quanqiu",
+    "claimedRouteTypes": [
+      "iplc",
+      "iepl",
+      "bgp"
+    ],
+    "routeDescription": "同时使用“IPLC/IEPL专线中转”与“BGP智能优化”套餐命名；2026-08-11 15:50 CST 实测截图显示 Shadowsocks 协议。",
+    "protocolsClaimed": [
+      "Trojan（品牌声明）",
+      "Shadowsocks（品牌声明与2026-08-11实测图一致）"
+    ],
+    "bandwidthClaim": "2Gbps+ 带宽资源（品牌声明）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-shandianshu",
+    "brandId": "shandianshu",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL + VLESS，属 5.6 元档极限平价规格，缺少实测截图与地区节点列表。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-yunjiexian",
+    "brandId": "yunjiexian",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL + VLESS，与 5.6 元档同组品牌规格一致，无实测证据。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "conflict",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-liulianyun",
+    "brandId": "liulianyun",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL 专线，但品牌资料未统一提供传输协议类型。",
+    "protocolsClaimed": [
+      "未知（品牌资料未统一提供）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-shenxing",
+    "brandId": "shenxing",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL + VLESS，年付约 ¥14/月 120GB/月，定位介于 5.6元档与 20元档之间。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-huanqiuti",
+    "brandId": "huanqiuti",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL + VLESS，规格与大佬云、闪电鼠等 5.6元档重合，无实测证据。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-tiziyun",
+    "brandId": "tiziyun",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "声明 IEPL + VLESS，60+节点、2Gbps+独立带宽与 500Mbps 级高峰冗余，同时支持自研一键客户端与通用订阅。",
+    "protocolsClaimed": [
+      "VLESS（品牌声明）"
+    ],
+    "bandwidthClaim": "2Gbps+ 独立带宽含 500Mbps 高峰冗余（品牌声明，未独立实测）",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-lingdong",
+    "brandId": "lingdong",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "2025年开业专线机场；历史资料截图标注 IEPL，实际测试显示 VLESS（站点文案混提 VLESS/Trojan）。",
+    "protocolsClaimed": [
+      "VLESS（2026-07-20/21实测）",
+      "Trojan（站点文案混提）"
+    ],
+    "bandwidthClaim": "不限速（历史声明）",
+    "ipTypeClaim": "台湾落地实测被识别偏欧（NF/D+ 识别为 ES 西班牙）",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-langwang",
+    "brandId": "langwang",
+    "claimedRouteTypes": [
+      "iepl"
+    ],
+    "routeDescription": "历史截图标注 IEPL 专线，未提供可比的逐地区测速，也缺协议与客户端字段。",
+    "protocolsClaimed": [
+      "待核实"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-edgenova",
+    "brandId": "edgenova",
+    "claimedRouteTypes": [
+      "direct",
+      "iplc"
+    ],
+    "routeDescription": "历史资料定位“高速直连 / IPLC / 多线路自动分配”，无逐地区测速及 AI/流媒体独立测试。",
+    "protocolsClaimed": [
+      "待核实"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "vendor-provided",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "routeId": "route-kuaili",
+    "brandId": "kuaili",
+    "claimedRouteTypes": [],
+    "routeDescription": "仅在 2026-08-11 实测资料包中存在节点测速截图（19:52:22 CST，VLESS，珠海联通 9Gbps 后端），缺少商家宣传线路与套餐文档。",
+    "protocolsClaimed": [
+      "VLESS（2026-08-11实测图显示）"
+    ],
+    "bandwidthClaim": "待核实",
+    "ipTypeClaim": "待核实",
+    "sourceType": "archive-only",
+    "verificationStatus": "claimed",
+    "limitations": "品牌宣称采用 IEPL/IPLC/BGP 属于商业声明，除非具备运营商端电路证明与多跳端到端测量，否则不能直接认定整条路径为独享物理专线。",
+    "updatedAt": "2026-11-28"
+  }
+]

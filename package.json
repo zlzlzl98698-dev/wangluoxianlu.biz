@@ -1,0 +1,40 @@
+{
+  "name": "wangluoxianlu-biz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "wangluoxianlu.biz - 网络线路百科、全球节点数据库、网络拓扑分析、品牌深度评测与商业转化平台",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "node scripts/generate-rss.mjs && vitepress build docs && npx pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "build:fast": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "typecheck": "tsc --noEmit",
+    "brands:import": "node scripts/import-brands.mjs",
+    "clients:import": "node scripts/import-clients.mjs",
+    "pricing:import": "node scripts/import-pricing.mjs",
+    "pricing:normalize": "node scripts/normalize-pricing.mjs",
+    "routes:import": "node scripts/import-route-claims.mjs && node scripts/import-route-evidence.mjs",
+    "regions:import": "node scripts/import-regions.mjs",
+    "tests:import": "node scripts/import-test-records.mjs",
+    "metrics:normalize": "node scripts/normalize-network-metrics.mjs",
+    "keywords:import": "node scripts/import-keywords.mjs",
+    "keywords:cluster": "node scripts/cluster-keywords.mjs",
+    "keywords:map": "node scripts/map-keywords.mjs",
+    "keywords:conflicts": "node scripts/detect-keyword-conflicts.mjs",
+    "brands:audit": "node scripts/audit-brand-conflicts.mjs",
+    "routes:audit": "node scripts/audit-route-claims.mjs && node scripts/audit-route-evidence.mjs",
+    "tests:audit": "node scripts/audit-test-records.mjs && node scripts/audit-performance-comparability.mjs",
+    "audit": "node scripts/audit-route-claims.mjs && node scripts/audit-route-evidence.mjs && node scripts/audit-brand-conflicts.mjs && node scripts/audit-test-records.mjs && node scripts/audit-performance-comparability.mjs && node scripts/audit-content-gaps.mjs && node scripts/detect-keyword-conflicts.mjs && node scripts/audit-seo.mjs && node scripts/audit-schema.mjs && node scripts/audit-links.mjs && node scripts/audit-images.mjs && node scripts/audit-affiliate-links.mjs && node scripts/audit-stage3.mjs",
+    "stage3:audit": "node scripts/audit-stage3.mjs",
+    "stage3:reports": "node scripts/generate-stage3-reports.mjs",
+    "report": "node scripts/generate-report.mjs"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "pagefind": "^1.3.0",
+    "typescript": "^5.7.2",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

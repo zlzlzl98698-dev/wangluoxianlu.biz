@@ -1,0 +1,1011 @@
+[
+  {
+    "testId": "test-20260811-sogo",
+    "brandId": "sogo",
+    "brandName": "SOGO云",
+    "testDate": "2026-08-11T18:57:59+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/SOGO云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 63,
+    "latencyNote": "香港 RTT 14–23ms（HK11 0ms）；台湾 72–124ms；新加坡 51–82ms（SG10 HTTP 1823ms）；日本 78–89ms（JP01 HTTP 1999ms）；美国 171–179ms",
+    "speedNote": "香港平均 44.00–60.76 MB/s（HK11 为 0B）；日本 71.50–106.22 MB/s；新加坡 47.22–98.66 MB/s；美国 50.21–85.59 MB/s；马来01/02 为 0B；欧土泰韩 2.14–7.89 MB/s；UDP 全项 Unknown",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 18,
+        "speedMBs": 54
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 65,
+        "speedMBs": 78
+      },
+      {
+        "region": "日本",
+        "rttMs": 82,
+        "speedMBs": 92
+      },
+      {
+        "region": "台湾",
+        "rttMs": 100,
+        "speedMBs": 45
+      },
+      {
+        "region": "美国",
+        "rttMs": 175,
+        "speedMBs": 78
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-u1s1",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "testDate": "2026-08-11T22:33:29+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": true,
+    "evidence": "/reports/speedtest-2026-08-11/U1S1-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 62,
+    "latencyNote": "香港专线 RTT 15–20ms（HK16 92ms, HK20 191ms/HTTP 3561ms）；新加坡 53–70ms；日本 152–200ms（JP08 955ms）；美国 161–166ms",
+    "speedNote": "香港专线平均 96.14–106.84 MB/s；新加坡 17.35–107.52 MB/s；日本 80.83–110.16 MB/s；美国两极分化（5.37–67.63 MB/s）；韩国01 仅 61.34 KB/s；UDP 全项 Unknown",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 18,
+        "speedMBs": 101
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 56,
+        "speedMBs": 94
+      },
+      {
+        "region": "日本",
+        "rttMs": 185,
+        "speedMBs": 97
+      },
+      {
+        "region": "台湾",
+        "rttMs": 135,
+        "speedMBs": 77
+      },
+      {
+        "region": "美国",
+        "rttMs": 163,
+        "speedMBs": 21
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-ermao",
+    "brandId": "ermao",
+    "brandName": "二猫云",
+    "testDate": "2026-08-11T10:45:27+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/二猫云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 63,
+    "latencyNote": "香港 RTT 24–31ms；台湾 100–132ms；新加坡 63–82ms；日本 77–90ms；美国 170–176ms",
+    "speedNote": "香港平均 66.94–91.19 MB/s；台湾 60.92–79.92 MB/s；图内明确含新加坡-01至10（72.49–88.44 MB/s）；日本 54.15–87.65 MB/s；美国 20.65–74.31 MB/s；英国01 483.00B、土耳其01 0B、泰国01 45.31KB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 27,
+        "speedMBs": 85
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 72,
+        "speedMBs": 82
+      },
+      {
+        "region": "日本",
+        "rttMs": 81,
+        "speedMBs": 76
+      },
+      {
+        "region": "台湾",
+        "rttMs": 121,
+        "speedMBs": 71
+      },
+      {
+        "region": "美国",
+        "rttMs": 173,
+        "speedMBs": 61
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-feimao",
+    "brandId": "feimao",
+    "brandName": "飞猫云",
+    "testDate": "2026-08-11T08:52:30+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/飞猫云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 62,
+    "latencyNote": "香港专线 RTT 16–82ms；台湾 45–130ms；新加坡 51–163ms；日本 60–212ms；美国 162–174ms",
+    "speedNote": "最大速度列：香港 59.57–81.00 MB/s、新加坡 60.98–86.47 MB/s、日本 55.28–86.16 MB/s、美国 62.62–80.48 MB/s、泰国01 6.42 MB/s；注：原图平均速度列出现 561–735MB 高于最大速度的明显排版/小数位显示异常，需如实披露不得改写",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 25,
+        "speedMBs": 67
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 92,
+        "speedMBs": 73
+      },
+      {
+        "region": "日本",
+        "rttMs": 85,
+        "speedMBs": 67
+      },
+      {
+        "region": "台湾",
+        "rttMs": 81,
+        "speedMBs": 73
+      },
+      {
+        "region": "美国",
+        "rttMs": 165,
+        "speedMBs": 70
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-guangnian",
+    "brandId": "guangnian",
+    "brandName": "光年梯",
+    "testDate": "2026-08-11T14:38:04+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/光年梯-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 63,
+    "latencyNote": "香港 RTT 25–30ms（HK05 151ms）；台湾 101–244ms；新加坡 63–72ms（SG01/08 HTTP 1813/1821ms）；日本 76–101ms；美国 160–164ms",
+    "speedNote": "香港平均 43.14–95.57 MB/s；新加坡 87.40–95.69 MB/s；日本 15.27–90.16 MB/s；美国 1.16–38.23 MB/s；马来01/德国01 为 0B、马来02 52.65KB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 28,
+        "speedMBs": 80
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 66,
+        "speedMBs": 91
+      },
+      {
+        "region": "日本",
+        "rttMs": 82,
+        "speedMBs": 76
+      },
+      {
+        "region": "台湾",
+        "rttMs": 146,
+        "speedMBs": 48
+      },
+      {
+        "region": "美国",
+        "rttMs": 161,
+        "speedMBs": 15
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-guangsu",
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "testDate": "2026-08-11T14:32:56+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/光速云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 54,
+    "latencyNote": "香港 RTT 14–33ms（HK20 201ms）；台湾 82–120ms；新加坡 51–138ms；日本 69–74ms；美国 161–163ms",
+    "speedNote": "HK02 为 0B；HK03–19 平均 54.43–75.07 MB/s；台湾 8.40–61.07 MB/s；新加坡 55.35–73.13 MB/s；日本 60.15–67.56 MB/s；美国 54.20–71.58 MB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 20,
+        "speedMBs": 64
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 67,
+        "speedMBs": 62
+      },
+      {
+        "region": "日本",
+        "rttMs": 72,
+        "speedMBs": 63
+      },
+      {
+        "region": "台湾",
+        "rttMs": 98,
+        "speedMBs": 48
+      },
+      {
+        "region": "美国",
+        "rttMs": 162,
+        "speedMBs": 59
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-jilian",
+    "brandId": "jilian",
+    "brandName": "极连云",
+    "testDate": "2026-08-11T22:46:50+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": true,
+    "evidence": "/reports/speedtest-2026-08-11/极连云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 63,
+    "latencyNote": "香港专线 RTT 24–290ms；台湾 89–230ms；新加坡 61–175ms；日本 172–316ms；美国 158–1787ms（22:46 CST 晚间）",
+    "speedNote": "香港专线01 为 0B，02–20 平均 34.87–98.95 MB/s；台湾 7.50–73.73 MB/s；新加坡 11.50–83.72 MB/s；日本 1.39–67.65 MB/s；美国 5.19–73.05 MB/s；德国01 42.50KB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 82,
+        "speedMBs": 81
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 108,
+        "speedMBs": 59
+      },
+      {
+        "region": "日本",
+        "rttMs": 215,
+        "speedMBs": 25
+      },
+      {
+        "region": "台湾",
+        "rttMs": 142,
+        "speedMBs": 33
+      },
+      {
+        "region": "美国",
+        "rttMs": 331,
+        "speedMBs": 37
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-kexin",
+    "brandId": "kexin",
+    "brandName": "可信云",
+    "testDate": "2026-08-11T15:32:35+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/可信云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "review-required",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 55,
+    "latencyNote": "香港 RTT 24–34ms（HK01 104ms）；台湾 117–238ms；新加坡 63–89ms（SG03 HTTP 1829ms）；日本 87–201ms；美国 133–176ms",
+    "speedNote": "香港平均 28.64–53.40 MB/s；台湾 3.86–27.49 MB/s；新加坡 36.86–47.75 MB/s；日本 5.90–43.13 MB/s（JP07 12.61KB/s）；美国 688.93KB/s–20.28 MB/s；注：截图底部缺完整年月日，标为 review-required",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 28,
+        "speedMBs": 39
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 71,
+        "speedMBs": 43
+      },
+      {
+        "region": "日本",
+        "rttMs": 121,
+        "speedMBs": 30
+      },
+      {
+        "region": "台湾",
+        "rttMs": 166,
+        "speedMBs": 19
+      },
+      {
+        "region": "美国",
+        "rttMs": 169,
+        "speedMBs": 15
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-kuaili",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "testDate": "2026-08-11T19:52:22+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+    "protocol": "VLESS",
+    "testTool": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": true,
+    "evidence": "/reports/speedtest-2026-08-11/快狸-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 50,
+    "latencyNote": "TLS RTT：香港 98–202ms；新加坡 90–125ms；日本 131–146ms；台湾 152–391ms；美国 243–249ms（9Gbps 32线程 VLESS）",
+    "speedNote": "香港平均 505.02–550.88 MB/s（FullCone）；新加坡 145.87–419.59 MB/s（SG08 9.60KB/s）；日本 106.71–189.69 MB/s；台湾 47.48–90.39 MB/s；美国 8.63–13.89 MB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 117,
+        "speedMBs": 532
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 108,
+        "speedMBs": 315
+      },
+      {
+        "region": "日本",
+        "rttMs": 136,
+        "speedMBs": 135
+      },
+      {
+        "region": "台湾",
+        "rttMs": 225,
+        "speedMBs": 74
+      },
+      {
+        "region": "美国",
+        "rttMs": 245,
+        "speedMBs": 11
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-lingmao",
+    "brandId": "lingmao",
+    "brandName": "灵猫网络",
+    "testDate": "2026-08-11T18:45:40+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/灵猫网络-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 55,
+    "latencyNote": "香港 RTT 13–203ms；美国 161–674ms；日本 66–265ms；新加坡 50–164ms；台湾 128–181ms",
+    "speedNote": "香港01 为 0B，02–20 平均 17.91–33.22 MB/s；美国 16.40–23.59 MB/s；日本 19.31–24.26 MB/s；新加坡 1.74–71.36 MB/s；台湾 11.04–62.72 MB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 39,
+        "speedMBs": 27
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 73,
+        "speedMBs": 54
+      },
+      {
+        "region": "日本",
+        "rttMs": 89,
+        "speedMBs": 22
+      },
+      {
+        "region": "台湾",
+        "rttMs": 147,
+        "speedMBs": 45
+      },
+      {
+        "region": "美国",
+        "rttMs": 230,
+        "speedMBs": 20
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-quanqiu",
+    "brandId": "quanqiu",
+    "brandName": "全球云",
+    "testDate": "2026-08-11T15:50:43+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/全球云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 63,
+    "latencyNote": "香港 RTT 14–22ms（HK05 89ms）；台湾 73–128ms；新加坡 49–63ms；日本 200–219ms；美国 158–165ms",
+    "speedNote": "香港平均 73.41–91.42 MB/s；台湾 72.86–80.12 MB/s；新加坡 13.81–83.44 MB/s；日本 64.16–83.79 MB/s（JP08 80.52KB/s）；美国 45.73–67.90 MB/s；泰国01 3.41KB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 17,
+        "speedMBs": 82
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 54,
+        "speedMBs": 67
+      },
+      {
+        "region": "日本",
+        "rttMs": 205,
+        "speedMBs": 74
+      },
+      {
+        "region": "台湾",
+        "rttMs": 104,
+        "speedMBs": 76
+      },
+      {
+        "region": "美国",
+        "rttMs": 161,
+        "speedMBs": 59
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-sujie",
+    "brandId": "sujie",
+    "brandName": "速界",
+    "testDate": "2026-08-11T15:39:36+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/速界-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 63,
+    "latencyNote": "香港 RTT 13–29ms；台湾 103–148ms；新加坡 48–77ms；日本 78–279ms；美国 165–175ms",
+    "speedNote": "香港20 为 0B，香港01–19 平均 41.24–68.80 MB/s；台湾 27.87–37.48 MB/s；新加坡 7.44–48.35 MB/s；日本 30.93–48.80 MB/s；美国 35.51–51.70 MB/s；英国01 0B",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 22,
+        "speedMBs": 51
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 62,
+        "speedMBs": 40
+      },
+      {
+        "region": "日本",
+        "rttMs": 118,
+        "speedMBs": 43
+      },
+      {
+        "region": "台湾",
+        "rttMs": 136,
+        "speedMBs": 33
+      },
+      {
+        "region": "美国",
+        "rttMs": 171,
+        "speedMBs": 44
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-weitu",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "testDate": "2026-08-11T13:55:08+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/唯兔云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 52,
+    "latencyNote": "香港BGP-IEPL RTT 19–30ms；台湾 110–215ms；日本 75–169ms；新加坡 60–282ms；美国 168–336ms",
+    "speedNote": "节点统一命名 ss-地区-BGP-IEPL；香港平均 40.75–65.38 MB/s；台湾 39.90–52.61 MB/s；日本 45.48–61.80 MB/s；新加坡 26.41–63.34 MB/s（SG07 0B）；美国 31.61–60.82 MB/s；马来01/02 为 0B",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 24,
+        "speedMBs": 57
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 92,
+        "speedMBs": 42
+      },
+      {
+        "region": "日本",
+        "rttMs": 91,
+        "speedMBs": 53
+      },
+      {
+        "region": "台湾",
+        "rttMs": 138,
+        "speedMBs": 45
+      },
+      {
+        "region": "美国",
+        "rttMs": 187,
+        "speedMBs": 50
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-xingdaomeng",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "testDate": "2026-08-11T01:48:13+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/星岛梦-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 55,
+    "latencyNote": "香港 RTT 25–107ms；台湾 129–259ms；新加坡 62–145ms；日本 79–107ms；美国 170–349ms（凌晨 01:48 CST）",
+    "speedNote": "HK01 为 0B；HK02–20 平均 54.87–69.76 MB/s；台湾 5.89–46.25 MB/s；新加坡 8.22–65.87 MB/s；日本 25.91–53.87 MB/s；美国 14.20–33.64 MB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 42,
+        "speedMBs": 63
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 74,
+        "speedMBs": 49
+      },
+      {
+        "region": "日本",
+        "rttMs": 89,
+        "speedMBs": 45
+      },
+      {
+        "region": "台湾",
+        "rttMs": 202,
+        "speedMBs": 28
+      },
+      {
+        "region": "美国",
+        "rttMs": 191,
+        "speedMBs": 22
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-yifan",
+    "brandId": "yifan",
+    "brandName": "一翻云",
+    "testDate": "2026-08-11T00:21:30+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "MAI-TEST-BOT 2.0.0-dev",
+    "protocol": "Shadowsocks",
+    "testTool": "MAI-TEST-BOT 2.0.0-dev",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/一翻云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 55,
+    "latencyNote": "香港 RTT 16–24ms（HK09 101ms）；台湾 69–121ms；新加坡 54–59ms；日本 66–118ms；美国 160–162ms",
+    "speedNote": "HK01 为 0B；HK02–20 平均 42.70–92.27 MB/s；台湾 25.82–82.81 MB/s；新加坡 29.08–89.00 MB/s；日本 26.45–86.53 MB/s；美国 61.12–81.67 MB/s；UDP 全项 Unknown",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 21,
+        "speedMBs": 86
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 56,
+        "speedMBs": 53
+      },
+      {
+        "region": "日本",
+        "rttMs": 74,
+        "speedMBs": 55
+      },
+      {
+        "region": "台湾",
+        "rttMs": 96,
+        "speedMBs": 55
+      },
+      {
+        "region": "美国",
+        "rttMs": 161,
+        "speedMBs": 74
+      }
+    ]
+  },
+  {
+    "testId": "test-20260811-yuzhou",
+    "brandId": "yuzhou",
+    "brandName": "宇宙云",
+    "testDate": "2026-08-11T21:04:24+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海（部分另注后端）",
+    "isp": "珠海联通",
+    "baselineBandwidth": "5Gbps",
+    "clientVersion": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+    "protocol": "VLESS",
+    "testTool": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+    "sampleNote": "单日多时段快照截图（Ping 5次 / 32线程）；含 0B/KB/异常延迟节点属原始记录一部份",
+    "peakPeriod": true,
+    "evidence": "/reports/speedtest-2026-08-11/宇宙云-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "单日单次快照，各品牌测试时刻不同，不可直接生成跨品牌绝对性能排名。",
+    "sampleCount": 50,
+    "latencyNote": "TLS RTT：香港 91–121ms；台湾 151–179ms；新加坡 86–184ms；日本 137–144ms；美国 241–247ms（9Gbps 32线程 VLESS）",
+    "speedNote": "香港01 0.00B，香港02–15 平均 470.34–550.00 MB/s（FullCone）；新加坡 331–523 MB/s（SG07 9.60KB/s）；日本 22.38–169.86 MB/s；台湾 29.17–77.48 MB/s；美国 8.33–12.36 MB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 108,
+        "speedMBs": 530
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 106,
+        "speedMBs": 386
+      },
+      {
+        "region": "日本",
+        "rttMs": 140,
+        "speedMBs": 103
+      },
+      {
+        "region": "台湾",
+        "rttMs": 163,
+        "speedMBs": 54
+      },
+      {
+        "region": "美国",
+        "rttMs": 243,
+        "speedMBs": 11
+      }
+    ]
+  },
+  {
+    "testId": "test-20260819-guangsu-ct",
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "testDate": "2026-08-19（归档）",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "长沙",
+    "isp": "中国电信",
+    "baselineBandwidth": "2Gbps",
+    "clientVersion": "主端 4.3.3 (697) 喵速 SC-2.3.1",
+    "protocol": "Shadowsocks",
+    "testTool": "MiaoKo 自定义测试 normalspeed",
+    "sampleCount": 62,
+    "latencyNote": "香港专线 TLS RTT 20ms–31ms（HTTPS 81ms–111ms）；日本 71ms–86ms；新加坡 58ms–65ms；美国 205ms–219ms；台湾 81ms–124ms",
+    "speedNote": "日本/新加坡/香港专线平均速度多在 35–49 MB/s（最高55.72 MB/s）；美国 29.81–34.85 MB/s；欧洲/东南亚边缘节点 4.32–15.31 MB/s",
+    "peakPeriod": null,
+    "evidence": "/reports/guangsu-2026-08-19/photo_2026-08-19_12-13-01.jpg",
+    "source": "src-guangsu-2026-08-19",
+    "dataStatus": "measured",
+    "limitations": "6线程并发测速快照；图片水印归档于 2026-08-19，测试具体钟点未在底栏印出。",
+    "regionBars": [
+      {
+        "region": "香港专线",
+        "rttMs": 26,
+        "speedMBs": 40
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 62,
+        "speedMBs": 39
+      },
+      {
+        "region": "日本",
+        "rttMs": 76,
+        "speedMBs": 43
+      },
+      {
+        "region": "台湾",
+        "rttMs": 109,
+        "speedMBs": 34
+      },
+      {
+        "region": "美国",
+        "rttMs": 213,
+        "speedMBs": 33
+      }
+    ]
+  },
+  {
+    "testId": "test-20260819-guangsu-cm",
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "testDate": "2026-08-19（归档）",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "广西",
+    "isp": "中国移动",
+    "baselineBandwidth": "2Gbps",
+    "clientVersion": "主端 4.3.3 (697) 喵速 SC-2.3.1",
+    "protocol": "Shadowsocks",
+    "testTool": "MiaoKo 自定义测试 normalspeed",
+    "sampleCount": 62,
+    "latencyNote": "香港专线 TLS RTT 22ms–32ms；新加坡 59ms–69ms；日本 71ms–80ms；美国 204ms–221ms；德国01异常低速 43.08KB/s",
+    "speedNote": "最高新加坡01平均 53.12 MB/s（峰值 58.94 MB/s）；德国01 平均仅 43.08 KB/s",
+    "peakPeriod": null,
+    "evidence": "/reports/guangsu-2026-08-19/photo_2026-08-19_12-13-50.jpg",
+    "source": "src-guangsu-2026-08-19",
+    "dataStatus": "measured",
+    "limitations": "6线程并发测速；保留德国01极低速异常记录，不得删改。"
+  },
+  {
+    "testId": "test-20260819-guangsu-cu",
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "testDate": "2026-08-19（归档）",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "河北",
+    "isp": "中国联通",
+    "baselineBandwidth": "2Gbps",
+    "clientVersion": "主端 4.3.3 (697) 喵速 SC-2.3.1",
+    "protocol": "Shadowsocks",
+    "testTool": "MiaoKo 自定义测试 normalspeed",
+    "sampleCount": 62,
+    "latencyNote": "河北联通至香港专线 TLS RTT 53ms–102ms（HTTPS延迟多在 1200ms 左右，提示跨境握手或并发压力）；新加坡01 113ms；日本 111ms–157ms；美国 235ms–580ms",
+    "speedNote": "新加坡01 平均 41.85 MB/s，香港/日本/新加坡多数 22–37 MB/s，美国05降至 9.36 MB/s，台湾01降至 4.79 MB/s",
+    "peakPeriod": null,
+    "evidence": "/reports/guangsu-2026-08-19/photo_2026-08-19_12-13-58.jpg",
+    "source": "src-guangsu-2026-08-19",
+    "dataStatus": "measured",
+    "limitations": "清楚反映了北方联通出口至南方/香港入口后的额外国内路由延迟与 HTTPS 请求波动。"
+  },
+  {
+    "testId": "test-20260819-guangsu-vless",
+    "brandId": "guangsu",
+    "brandName": "光速云",
+    "testDate": "2026-08-19（归档）",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海",
+    "isp": "中国联通",
+    "baselineBandwidth": "9Gbps",
+    "clientVersion": "主端 4.3.3 (696) 喵速 4.7.0 ([A14-1] 9Gbps单线程)",
+    "protocol": "VLESS",
+    "testTool": "MiaoKo speed 订阅速度单线程",
+    "sampleCount": 60,
+    "latencyNote": "该批次节点 TLS RTT 明显高于 62节点批次：香港 108ms–217ms，日本 172ms–522ms，美国 276ms–290ms",
+    "speedNote": "单线程下香港平均 375–424 MB/s（峰值500.78 MB/s），美国多节点 313–358 MB/s，但美国02 仅 1.60 KB/s 异常失败",
+    "peakPeriod": null,
+    "evidence": "/reports/guangsu-2026-08-19/photo_2026-08-19_12-20-10.jpg",
+    "source": "src-guangsu-2026-08-19",
+    "dataStatus": "measured",
+    "limitations": "单线程高吞吐环境（9Gbps后端），且美国02存在极低速故障，不可用平均值掩盖失败节点。"
+  },
+  {
+    "testId": "test-20260720-lingdong",
+    "brandId": "lingdong",
+    "brandName": "灵动云",
+    "testDate": "2026-07-20/21",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海",
+    "isp": "中国联通",
+    "baselineBandwidth": "9Gbps",
+    "protocol": "VLESS",
+    "testTool": "60 测速 / 60 解锁记录",
+    "sampleCount": 60,
+    "speedNote": "20–80 MB/s 够用级；HTTPS 延迟偏高；美国01 整节点失败",
+    "evidence": null,
+    "source": "src-brand-list",
+    "dataStatus": "historical",
+    "limitations": "仅保存历史摘要，原图未附入资料包。"
+  },
+  {
+    "testId": "test-20260719-weifeng",
+    "brandId": "weifeng",
+    "brandName": "微风网络",
+    "testDate": "2026-07-19T18:38:20+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海",
+    "isp": "珠海联通",
+    "baselineBandwidth": "9Gbps",
+    "clientVersion": "主端=4.3.3 (696) 喵速=4.7.0 ([A11-32])",
+    "protocol": "VLESS",
+    "testTool": "MiaoKo speed 32线程",
+    "sampleCount": 50,
+    "latencyNote": "TLS RTT：香港 97–211ms；台湾 151–213ms；新加坡 78–96ms；日本 135–143ms；美国 243–250ms",
+    "speedNote": "香港平均 468.91–546.20 MB/s（FullCone）；台湾02 0.00B、其余 73.28–103.00 MB/s；新加坡 135.34–401.25 MB/s；日本05 8.00KB/s、其余 79.73–257.97 MB/s；美国 9.90–21.03 MB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 113,
+        "speedMBs": 526
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 86,
+        "speedMBs": 277
+      },
+      {
+        "region": "日本",
+        "rttMs": 138,
+        "speedMBs": 147
+      },
+      {
+        "region": "台湾",
+        "rttMs": 182,
+        "speedMBs": 72
+      },
+      {
+        "region": "美国",
+        "rttMs": 247,
+        "speedMBs": 14
+      }
+    ],
+    "peakPeriod": false,
+    "evidence": "/reports/speedtest-2026-08-11/微风-节点测速实测.png",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "图片底栏实际测试时间为 2026-07-19 18:38:20 CST（早于 08-11 批次）；含台湾02 0B 与日本05 8.00KB 异常记录。"
+  },
+  {
+    "testId": "test-20260718-wuyou",
+    "brandId": "wuyou",
+    "brandName": "无忧链接",
+    "testDate": "2026-07-18T21:40:48+08:00",
+    "timezone": "Asia/Shanghai",
+    "testLocation": "珠海",
+    "isp": "珠海联通",
+    "baselineBandwidth": "9Gbps",
+    "clientVersion": "主端=4.3.3 (696) 喵速=4.7.0 ([A11-32])",
+    "protocol": "VLESS",
+    "testTool": "MiaoKo speed 32线程",
+    "sampleCount": 50,
+    "latencyNote": "TLS RTT：香港 100–130ms；新加坡 102–172ms；日本 134–155ms；台湾 143–269ms；美国 240–253ms",
+    "speedNote": "晚间 21:40 实测：香港平均 392.62–547.22 MB/s（多为 FullCone）；新加坡SIN-02 仅 17.59KB/s，其余 94.83–352.70 MB/s；日本 60.17–198.31 MB/s；台湾 65.74–94.72 MB/s；美国LAX 12.13–18.13 MB/s",
+    "regionBars": [
+      {
+        "region": "香港",
+        "rttMs": 108,
+        "speedMBs": 521
+      },
+      {
+        "region": "新加坡",
+        "rttMs": 125,
+        "speedMBs": 171
+      },
+      {
+        "region": "日本",
+        "rttMs": 141,
+        "speedMBs": 112
+      },
+      {
+        "region": "台湾",
+        "rttMs": 185,
+        "speedMBs": 78
+      },
+      {
+        "region": "美国",
+        "rttMs": 246,
+        "speedMBs": 14
+      }
+    ],
+    "peakPeriod": true,
+    "evidence": "/reports/speedtest-2026-08-11/无忧链接.jpg",
+    "source": "src-speedtest-2026-08-11",
+    "dataStatus": "measured",
+    "limitations": "2026-07-18 晚间 21:40 CST VLESS 测试快照，含新加坡SIN-02 17.59KB/s 异常记录；另无忧链接自 2026-10 起改为专属客户端。"
+  }
+]

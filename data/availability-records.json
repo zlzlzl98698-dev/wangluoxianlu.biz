@@ -1,0 +1,54 @@
+[
+  {
+    "brandId": "guangsu",
+    "source": "src-guangsu-2026-08-19 (photo_2026-08-19_12-13-01/50/58.jpg, SS 62节点)",
+    "testedAt": "2026-08-19（归档）",
+    "dataStatus": "measured",
+    "summary": {
+      "OpenAI": "JP/SG/TW/US/FR/GB/TR/MY/TH/DE 多数节点解锁；HK 专线 20节点均标注“仅APP(HK)”",
+      "Gemini": "仅 SG 新加坡节点显示解锁(SG)，以及 MY/TR 解锁；HK/JP/TW/US/FR/GB/TH/DE 节点均显示失败",
+      "Netflix": "HK/JP/SG/TW/US/FR/GB/TR/MY/DE 绝大多数解锁；TH 泰国01 失败",
+      "DisneyPlus": "HK/JP/SG/US/MY 解锁；TW 台湾01-05 与欧洲/泰国节点显示失败",
+      "YouTube": "HK/JP/SG/FR/GB/TR/MY 解锁；TW/US 节点多识别为 US/HK"
+    },
+    "conflictWithVendorClaim": "品牌文案宣称支持 Gemini 与全节点流畅解锁，实测截图中 Gemini 仅新加坡等少数节点可用，香港/日本/美国均失败；台湾 Disney+ 亦失败。"
+  },
+  {
+    "brandId": "guangsu",
+    "source": "src-guangsu-2026-08-19 (photo_2026-08-19_12-18-40.jpg, VLESS/AnyTLS 70节点)",
+    "testedAt": "2026-08-19（归档）",
+    "dataStatus": "measured",
+    "summary": {
+      "OpenAI": "JP/SG/US/TW/HK 多数节点显示解锁（部分 HK 识别为 US/JP）",
+      "YouTube": "JP/US/HK 多解锁；SG 与 TW 多数节点出现“送中(CN)”提示",
+      "Netflix": "JP/SG/US/HK 解锁；TW 多识别为 GB（英国）",
+      "TikTok": "部分节点解锁，部分失败（如 JP01/04/05/08/10、TW05-10、HK04/06/10/15/16 等失败）"
+    },
+    "conflictWithVendorClaim": "与 62节点批次不同，70节点 VLESS 批次出现新加坡/台湾 YouTube 送中及台湾 Netflix 识别为 GB 的情况。"
+  },
+  {
+    "brandId": "lingdong",
+    "source": "src-brand-list (2026-07-20/21 珠海联通9Gbps 60解锁)",
+    "testedAt": "2026-07-20/21",
+    "dataStatus": "historical",
+    "summary": {
+      "OpenAI": "各地区基本全解锁",
+      "TikTok": "多次失败",
+      "YouTube": "新加坡与台湾节点出现送中（CN）",
+      "Netflix_Disney": "台湾落地识别偏欧（NF/D+ 识别为 ES 西班牙）；美国01 整节点失败"
+    }
+  },
+  {
+    "brandId": "wuyou",
+    "source": "src-speedtest-2026-08-11 (无忧链接2.jpg, VLESS 50节点)",
+    "testedAt": "2026-07-18 21:47:23 CST",
+    "dataStatus": "measured",
+    "summary": {
+      "YouTube": "美国/新加坡/台湾/日本及多数香港节点按当地地区解锁；香港HKG-01 显示“送中(CN)”",
+      "Netflix": "50 节点按所属地区（US/SG/TW/JP/HK）显示解锁",
+      "DisneyPlus": "50 节点按所属地区（US/SG/TW/JP/HK）显示解锁",
+      "AI_Services": "该截图仅测试御三家流媒体，未包含 OpenAI / Claude / Gemini（Not Tested）"
+    },
+    "conflictWithVendorClaim": "注：2026-07-18 截图测试时尚支持 VLESS 订阅测试，而 2026-10 起无忧链接资料注明已切换为官方专属客户端。"
+  }
+]

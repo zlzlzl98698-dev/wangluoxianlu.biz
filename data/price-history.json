@@ -1,0 +1,26 @@
+[
+  {
+    "brandId": "guangsu",
+    "recordedAt": "2026-11-28",
+    "note": "轻量版99元/年存在59GB（摘要）与69GB（明细表）两版记录并存",
+    "sourceId": "src-guangsu-info"
+  },
+  {
+    "brandId": "firefly",
+    "recordedAt": "2026-08-09",
+    "note": "历史库保存Lite/Plus/Blaze/Nova季付至三年付完整价格阶梯",
+    "sourceId": "src-brand-list"
+  },
+  {
+    "brandId": "lingdong",
+    "recordedAt": "2026-08-09",
+    "note": "历史库保存6周期价格；定制版流量截图遮挡",
+    "sourceId": "src-brand-list"
+  },
+  {
+    "brandId": "langwang",
+    "recordedAt": "2026-08-09",
+    "note": "历史库保存6周期价格；入门版流量显示“截150G”",
+    "sourceId": "src-brand-list"
+  }
+]

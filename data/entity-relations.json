@@ -1,0 +1,26 @@
+[
+  {
+    "from": "route:iepl",
+    "relation": "contrasted_with",
+    "to": "route:iplc",
+    "note": "二层以太网透传 vs 传统点对点电路"
+  },
+  {
+    "from": "route:bgp",
+    "relation": "orthogonal_layer_to",
+    "to": "route:iepl",
+    "note": "BGP 是三层路由协议，IEPL 是二层传输电路，分属不同技术栈层级"
+  },
+  {
+    "from": "brand:guangsu",
+    "relation": "claims_route",
+    "to": "route:iepl",
+    "note": "品牌声明与套餐文案并存 IEPL/IPLC"
+  },
+  {
+    "from": "brand:guangsu",
+    "relation": "observed_in",
+    "to": "region:hong-kong",
+    "note": "2026-08-19 截图观测 AS32167 20个香港节点"
+  }
+]

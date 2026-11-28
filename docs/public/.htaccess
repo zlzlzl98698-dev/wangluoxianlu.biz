@@ -1,0 +1,67 @@
+# wangluoxianlu.biz Apache Static Deployment Configuration
+Options -Indexes +FollowSymLinks
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS and canonical bare domain (wangluoxianlu.biz)
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.wangluoxianlu\.biz$ [NC]
+  RewriteRule ^ https://wangluoxianlu.biz%{REQUEST_URI} [R=301,L]
+
+  # Strip duplicate trailing index.html to clean URL
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+  RewriteRule ^(.*)index\.html$ https://wangluoxianlu.biz/$1 [R=301,L]
+
+  # Redirect missing trailing slash to canonical directory URL when index.html exists
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+  RewriteRule ^(.+?[^/])$ https://wangluoxianlu.biz/$1/ [R=301,L]
+
+  # VitePress cleanUrls support: serve foo.html when requesting /foo or /foo/
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} ^/(.+?)/?$
+  RewriteCond %{DOCUMENT_ROOT}/%1.html -f
+  RewriteRule ^(.+?)/?$ /$1.html [L]
+
+  # Serve directory index.html cleanly
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.*?)/?$ /$1/index.html [L]
+</IfModule>
+
+# Proper 404 status (never redirect missing URLs to homepage)
+ErrorDocument 404 /404.html
+
+# MIME Types for modern static & Pagefind assets
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType application/wasm .wasm
+  AddType application/xml .xml
+  AddType application/rss+xml .rss
+  AddType image/webp .webp
+  AddType text/plain .txt
+</IfModule>
+
+# Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json application/xml application/rss+xml image/svg+xml
+</IfModule>
+
+# Cache-Control
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|mjs|wasm|png|jpg|jpeg|webp|svg|woff2)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+
+  # Security Headers
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
